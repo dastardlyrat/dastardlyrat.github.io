@@ -1,0 +1,652 @@
+{
+  "schema": "dastardlyrat.public-research-index.v1",
+  "snapshot_date": "2026-11-28",
+  "owner": "dastardlyrat",
+  "scope": "Public repository entry points only. Private repositories, credentials, unpublished materials and personal information outside already-public source records are excluded.",
+  "coverage": "Curated public entry-point directory, not exhaustive of every object, branch, commit, or release.",
+  "research_ethics": "Read source and applicable licenses; preserve provenance; public availability is not consent to build person-level fingerprints, methodological profiles or unauthorized derivatives.",
+  "authority": "No discovery record, source mention, author profile or AI/tooling blueprint grants execution authority or verifies production deployment.",
+  "relation_to_alia_june": "The dastardlyrat and alia-june repositories may contain distinct versions of similarly named theory. Do not silently treat one as a synchronized copy of the other.",
+  "repositories": [
+    {
+      "repository": "dastardlyrat/ai-collaborator-self-profile",
+      "repository_url": "https://github.com/dastardlyrat/ai-collaborator-self-profile",
+      "title": "AI Collaborator Self-Profile",
+      "group": "ai",
+      "evidence_boundary": "Published collaborator profiles and conceptual history; not identity certification.",
+      "public": true,
+      "entries": [
+        {
+          "title": "Project overview",
+          "path": "README.md",
+          "url": "https://github.com/dastardlyrat/ai-collaborator-self-profile/blob/main/README.md"
+        },
+        {
+          "title": "Vesper profile",
+          "path": "vesper/README.md",
+          "url": "https://github.com/dastardlyrat/ai-collaborator-self-profile/blob/main/vesper/README.md"
+        },
+        {
+          "title": "Collaboration method",
+          "path": "collaboration/README.md",
+          "url": "https://github.com/dastardlyrat/ai-collaborator-self-profile/blob/main/collaboration/README.md"
+        },
+        {
+          "title": "Three Magi study",
+          "path": "three-magi/README.md",
+          "url": "https://github.com/dastardlyrat/ai-collaborator-self-profile/blob/main/three-magi/README.md"
+        }
+      ],
+      "source_commit": "f24ac2ef32368527299d32a4ac317b7aaa39278d",
+      "source_checked_on": "2026-11-28"
+    },
+    {
+      "repository": "dastardlyrat/ethical-and-intellectual-theory",
+      "repository_url": "https://github.com/dastardlyrat/ethical-and-intellectual-theory",
+      "title": "Ethical & Intellectual Theory",
+      "group": "ai",
+      "evidence_boundary": "Author-defined doctrine and legal terminology; this repository has its own version history distinct from alia-june.",
+      "public": true,
+      "entries": [
+        {
+          "title": "Research ethics",
+          "path": "README.md",
+          "url": "https://github.com/dastardlyrat/ethical-and-intellectual-theory/blob/main/README.md"
+        },
+        {
+          "title": "Legal-theory index",
+          "path": "legal-theory/README.md",
+          "url": "https://github.com/dastardlyrat/ethical-and-intellectual-theory/blob/main/legal-theory/README.md"
+        },
+        {
+          "title": "Extended self-doctrine",
+          "path": "research-ethics/SELF_DOCTRINE_EXTENDED.md",
+          "url": "https://github.com/dastardlyrat/ethical-and-intellectual-theory/blob/main/research-ethics/SELF_DOCTRINE_EXTENDED.md"
+        },
+        {
+          "title": "ReShade research ethics",
+          "path": "outreach/reshade/README.md",
+          "url": "https://github.com/dastardlyrat/ethical-and-intellectual-theory/blob/main/outreach/reshade/README.md"
+        }
+      ],
+      "source_commit": "ba124d54fe7abcb1c67644919660c6ce7f950c09",
+      "source_checked_on": "2026-11-28"
+    },
+    {
+      "repository": "dastardlyrat/identity-atomic-cataloger",
+      "repository_url": "https://github.com/dastardlyrat/identity-atomic-cataloger",
+      "title": "Identity Atomic Cataloger",
+      "group": "ai",
+      "evidence_boundary": "Structured agent-definition extraction and non-activating candidate composition; consent and data boundaries apply.",
+      "public": true,
+      "entries": [
+        {
+          "title": "Project overview",
+          "path": "README.md",
+          "url": "https://github.com/dastardlyrat/identity-atomic-cataloger/blob/main/README.md"
+        },
+        {
+          "title": "Source index",
+          "path": "catalogs/source_index.json",
+          "url": "https://github.com/dastardlyrat/identity-atomic-cataloger/blob/main/catalogs/source_index.json"
+        },
+        {
+          "title": "Lattice candidate overview",
+          "path": "agents/lattice/README.md",
+          "url": "https://github.com/dastardlyrat/identity-atomic-cataloger/blob/main/agents/lattice/README.md"
+        },
+        {
+          "title": "Vera Sol candidate overview",
+          "path": "agents/vera_sol/README.md",
+          "url": "https://github.com/dastardlyrat/identity-atomic-cataloger/blob/main/agents/vera_sol/README.md"
+        }
+      ],
+      "source_commit": "2c1fe9d8c7a4164cc1df9f842c253d073c555f25",
+      "source_checked_on": "2026-11-28"
+    },
+    {
+      "repository": "dastardlyrat/m.A.R.S.-Persistent-Tool-less-Amorphous-Workspace",
+      "repository_url": "https://github.com/dastardlyrat/m.A.R.S.-Persistent-Tool-less-Amorphous-Workspace",
+      "title": "m.A.R.S. Workspace",
+      "group": "ai",
+      "evidence_boundary": "Tool-less non-executing workspace template and proposed error/lesson registry.",
+      "public": true,
+      "entries": [
+        {
+          "title": "Workspace overview",
+          "path": "README.md",
+          "url": "https://github.com/dastardlyrat/m.A.R.S.-Persistent-Tool-less-Amorphous-Workspace/blob/main/README.md"
+        },
+        {
+          "title": "Workspace seed",
+          "path": "seed/WORKSPACE_SEED.json",
+          "url": "https://github.com/dastardlyrat/m.A.R.S.-Persistent-Tool-less-Amorphous-Workspace/blob/main/seed/WORKSPACE_SEED.json"
+        },
+        {
+          "title": "Error-and-lesson registry proposal",
+          "path": "resources/EXTERNAL_ERROR_LESSON_REGISTRY.md",
+          "url": "https://github.com/dastardlyrat/m.A.R.S.-Persistent-Tool-less-Amorphous-Workspace/blob/main/resources/EXTERNAL_ERROR_LESSON_REGISTRY.md"
+        }
+      ],
+      "source_commit": "286a373d5cd8fd6e7ae4f38eb538c386f0a08377",
+      "source_checked_on": "2026-11-28"
+    },
+    {
+      "repository": "dastardlyrat/this-repository-machine-interface",
+      "repository_url": "https://github.com/dastardlyrat/this-repository-machine-interface",
+      "title": "Repository Machine Interface",
+      "group": "ai",
+      "evidence_boundary": "Standalone source-index and Lattice-style machine reference; not a running ingestion service.",
+      "public": true,
+      "entries": [
+        {
+          "title": "Interface overview",
+          "path": "README.md",
+          "url": "https://github.com/dastardlyrat/this-repository-machine-interface/blob/main/README.md"
+        },
+        {
+          "title": "Audited JSON map",
+          "path": ".ai.system.logic/human.PROJECT_JSON_MAP.md",
+          "url": "https://github.com/dastardlyrat/this-repository-machine-interface/blob/main/.ai.system.logic/human.PROJECT_JSON_MAP.md"
+        },
+        {
+          "title": "Heuristic landing pad",
+          "path": "ai.landing.pad.json",
+          "url": "https://github.com/dastardlyrat/this-repository-machine-interface/blob/main/ai.landing.pad.json"
+        },
+        {
+          "title": "Compact AI germ",
+          "path": "ai.landing.pad.low-mem.json",
+          "url": "https://github.com/dastardlyrat/this-repository-machine-interface/blob/main/ai.landing.pad.low-mem.json"
+        },
+        {
+          "title": "Ingress",
+          "path": "ai.ingress.json",
+          "url": "https://github.com/dastardlyrat/this-repository-machine-interface/blob/main/ai.ingress.json"
+        },
+        {
+          "title": "Launch",
+          "path": "ai.launch.pad.json",
+          "url": "https://github.com/dastardlyrat/this-repository-machine-interface/blob/main/ai.launch.pad.json"
+        },
+        {
+          "title": "Egress",
+          "path": "ai.egress.json",
+          "url": "https://github.com/dastardlyrat/this-repository-machine-interface/blob/main/ai.egress.json"
+        }
+      ],
+      "source_commit": "c679b8f6607ef48f6bd9882feb2cb6b48a437f49",
+      "source_checked_on": "2026-11-28"
+    },
+    {
+      "repository": "dastardlyrat/lexicon-atlas",
+      "repository_url": "https://github.com/dastardlyrat/lexicon-atlas",
+      "title": "Lexicon Atlas",
+      "group": "language",
+      "evidence_boundary": "Source-aware lexical tool; third-party datasets and rights remain external.",
+      "public": true,
+      "entries": [
+        {
+          "title": "Project and build status",
+          "path": "README.md",
+          "url": "https://github.com/dastardlyrat/lexicon-atlas/blob/main/README.md"
+        },
+        {
+          "title": "Data installation",
+          "path": "DATA_INSTALLATION.md",
+          "url": "https://github.com/dastardlyrat/lexicon-atlas/blob/main/DATA_INSTALLATION.md"
+        },
+        {
+          "title": "Lexical source ledger",
+          "path": "dist/resources.html",
+          "url": "https://github.com/dastardlyrat/lexicon-atlas/blob/main/dist/resources.html"
+        }
+      ],
+      "source_commit": "f12962e420149f477665d7eb6bc892ad62f18e59",
+      "source_checked_on": "2026-11-28"
+    },
+    {
+      "repository": "dastardlyrat/modular-recursive-plugin-pipeline",
+      "repository_url": "https://github.com/dastardlyrat/modular-recursive-plugin-pipeline",
+      "title": "Modular Recursive Plugin Pipeline",
+      "group": "language",
+      "evidence_boundary": "Browser-based JavaScript workflow workbench; execution is local to the declared interface.",
+      "public": true,
+      "entries": [
+        {
+          "title": "Project overview",
+          "path": "README.md",
+          "url": "https://github.com/dastardlyrat/modular-recursive-plugin-pipeline/blob/main/README.md"
+        },
+        {
+          "title": "Browser application",
+          "path": "source/index.html",
+          "url": "https://github.com/dastardlyrat/modular-recursive-plugin-pipeline/blob/main/source/index.html"
+        },
+        {
+          "title": "Source guidance",
+          "path": "source/README.md",
+          "url": "https://github.com/dastardlyrat/modular-recursive-plugin-pipeline/blob/main/source/README.md"
+        }
+      ],
+      "source_commit": "3edd70485007d1b5456fc8f93ffd04cd508fe4ac",
+      "source_checked_on": "2026-11-28"
+    },
+    {
+      "repository": "dastardlyrat/multiplex",
+      "repository_url": "https://github.com/dastardlyrat/multiplex",
+      "title": "Multiplex / URL Forensics Workbench",
+      "group": "language",
+      "evidence_boundary": "Unsigned Firefox development extension; provider compatibility and permissions need independent review.",
+      "public": true,
+      "entries": [
+        {
+          "title": "Project overview",
+          "path": "README.md",
+          "url": "https://github.com/dastardlyrat/multiplex/blob/main/README.md"
+        },
+        {
+          "title": "Extension installation",
+          "path": "release-extension/README.md",
+          "url": "https://github.com/dastardlyrat/multiplex/blob/main/release-extension/README.md"
+        },
+        {
+          "title": "Firefox extension manifest",
+          "path": "lab/firefox-extension/manifest.json",
+          "url": "https://github.com/dastardlyrat/multiplex/blob/main/lab/firefox-extension/manifest.json"
+        }
+      ],
+      "source_commit": "280872ad9bce40c0cb23db4502ce9524524e37c7",
+      "source_checked_on": "2026-11-28"
+    },
+    {
+      "repository": "dastardlyrat/Lazara-Reshade-Revival-Package",
+      "repository_url": "https://github.com/dastardlyrat/Lazara-Reshade-Revival-Package",
+      "title": "Lazara ReShade Revival",
+      "group": "rendering",
+      "evidence_boundary": "ReShade effect and preset collection with documented evidence and third-party shader attribution.",
+      "public": true,
+      "entries": [
+        {
+          "title": "Project overview",
+          "path": "README.md",
+          "url": "https://github.com/dastardlyrat/Lazara-Reshade-Revival-Package/blob/main/README.md"
+        },
+        {
+          "title": "Image evidence ledger",
+          "path": "docs/images/README.md",
+          "url": "https://github.com/dastardlyrat/Lazara-Reshade-Revival-Package/blob/main/docs/images/README.md"
+        }
+      ],
+      "source_commit": "647168446ab91ca229e92fb99ada263b522de094",
+      "source_checked_on": "2026-11-28"
+    },
+    {
+      "repository": "dastardlyrat/miXSR_hexer",
+      "repository_url": "https://github.com/dastardlyrat/miXSR_hexer",
+      "title": "miXSR Hexer",
+      "group": "rendering",
+      "evidence_boundary": "Restricted-preview shader cabinet; read LICENSE.md before any reuse.",
+      "public": true,
+      "entries": [
+        {
+          "title": "Project overview",
+          "path": "README.md",
+          "url": "https://github.com/dastardlyrat/miXSR_hexer/blob/main/README.md"
+        },
+        {
+          "title": "Usage restrictions",
+          "path": "LICENSE.md",
+          "url": "https://github.com/dastardlyrat/miXSR_hexer/blob/main/LICENSE.md"
+        },
+        {
+          "title": "Shared-mask orchestrator",
+          "path": "Orchestrator/miXSR_FC_shared_mask_orchestrator.fx",
+          "url": "https://github.com/dastardlyrat/miXSR_hexer/blob/main/Orchestrator/miXSR_FC_shared_mask_orchestrator.fx"
+        }
+      ],
+      "source_commit": "02933336b636739578d88df3fd948a647f97e72a",
+      "source_checked_on": "2026-11-28"
+    },
+    {
+      "repository": "dastardlyrat/Occult-Box",
+      "repository_url": "https://github.com/dastardlyrat/Occult-Box",
+      "title": "Occult Box",
+      "group": "rendering",
+      "evidence_boundary": "ReShade FX families with stated validation limits; source claims require direct examination.",
+      "public": true,
+      "entries": [
+        {
+          "title": "Complete shader catalog",
+          "path": "README.md",
+          "url": "https://github.com/dastardlyrat/Occult-Box/blob/main/README.md"
+        },
+        {
+          "title": "Black Wand example",
+          "path": "black_wand/effects/BlackWand_01_SmartAA_EdgeClean.fx",
+          "url": "https://github.com/dastardlyrat/Occult-Box/blob/main/black_wand/effects/BlackWand_01_SmartAA_EdgeClean.fx"
+        },
+        {
+          "title": "Book of Death example",
+          "path": "book_of_death/effects/BlueSmoke.fx",
+          "url": "https://github.com/dastardlyrat/Occult-Box/blob/main/book_of_death/effects/BlueSmoke.fx"
+        }
+      ],
+      "source_commit": "e382d9487600b718289257b8c58f92a8c89b858d",
+      "source_checked_on": "2026-11-28"
+    },
+    {
+      "repository": "dastardlyrat/OpenSurface-CameraObscura-GuidedDetail",
+      "repository_url": "https://github.com/dastardlyrat/OpenSurface-CameraObscura-GuidedDetail",
+      "title": "Camera Obscura Guided Detail",
+      "group": "rendering",
+      "evidence_boundary": "Guided-detail and ink-line source-staging unit; runtime tests are environment-specific.",
+      "public": true,
+      "entries": [
+        {
+          "title": "Project overview",
+          "path": "README.md",
+          "url": "https://github.com/dastardlyrat/OpenSurface-CameraObscura-GuidedDetail/blob/main/README.md"
+        },
+        {
+          "title": "Image provenance",
+          "path": "docs/images/README.md",
+          "url": "https://github.com/dastardlyrat/OpenSurface-CameraObscura-GuidedDetail/blob/main/docs/images/README.md"
+        }
+      ],
+      "source_commit": "70b8d84c9c70b09a6b78aafda759605ca461e21f",
+      "source_checked_on": "2026-11-28"
+    },
+    {
+      "repository": "dastardlyrat/OpenSurface",
+      "repository_url": "https://github.com/dastardlyrat/OpenSurface",
+      "title": "OpenSurface Camera Obscura",
+      "group": "rendering",
+      "evidence_boundary": "Public Camera Obscura distribution and validated-scope records; not an unrestricted workshop mirror.",
+      "public": true,
+      "entries": [
+        {
+          "title": "Project overview",
+          "path": "README.md",
+          "url": "https://github.com/dastardlyrat/OpenSurface/blob/main/README.md"
+        },
+        {
+          "title": "Publishing boundary",
+          "path": "PUBLISHING.md",
+          "url": "https://github.com/dastardlyrat/OpenSurface/blob/main/PUBLISHING.md"
+        },
+        {
+          "title": "Validation ledger",
+          "path": "docs/VALIDATION.md",
+          "url": "https://github.com/dastardlyrat/OpenSurface/blob/main/docs/VALIDATION.md"
+        }
+      ],
+      "source_commit": "9232e5aaba1e95b8c141e4fa8508fae2fcc428a6",
+      "source_checked_on": "2026-11-28"
+    },
+    {
+      "repository": "dastardlyrat/reshade-preset-catalog",
+      "repository_url": "https://github.com/dastardlyrat/reshade-preset-catalog",
+      "title": "ReShade Preset Catalog",
+      "group": "rendering",
+      "evidence_boundary": "Settings-derived catalog; per-preset effect purposes are inferred, not independently measured.",
+      "public": true,
+      "entries": [
+        {
+          "title": "Overview",
+          "path": "README.md",
+          "url": "https://github.com/dastardlyrat/reshade-preset-catalog/blob/main/README.md"
+        },
+        {
+          "title": "Preset catalog",
+          "path": "Catalog.md",
+          "url": "https://github.com/dastardlyrat/reshade-preset-catalog/blob/main/Catalog.md"
+        }
+      ],
+      "source_commit": "42972196723b5545c4060e2be10300998d8783fb",
+      "source_checked_on": "2026-11-28"
+    },
+    {
+      "repository": "dastardlyrat/reshade-screenshot-gallery",
+      "repository_url": "https://github.com/dastardlyrat/reshade-screenshot-gallery",
+      "title": "ReShade Screenshot Gallery",
+      "group": "rendering",
+      "evidence_boundary": "Curated screenshots with metadata; visual examples are not isolated shader-performance proof.",
+      "public": true,
+      "entries": [
+        {
+          "title": "Gallery overview",
+          "path": "README.md",
+          "url": "https://github.com/dastardlyrat/reshade-screenshot-gallery/blob/main/README.md"
+        },
+        {
+          "title": "Image catalog",
+          "path": "CATALOG.md",
+          "url": "https://github.com/dastardlyrat/reshade-screenshot-gallery/blob/main/CATALOG.md"
+        },
+        {
+          "title": "Structured screenshot metadata",
+          "path": "metadata/screenshots.json",
+          "url": "https://github.com/dastardlyrat/reshade-screenshot-gallery/blob/main/metadata/screenshots.json"
+        }
+      ],
+      "source_commit": "5918257694e5c38c3394f84b3ba4181e40440ef0",
+      "source_checked_on": "2026-11-28"
+    },
+    {
+      "repository": "dastardlyrat/LatticeSecurityDashboard",
+      "repository_url": "https://github.com/dastardlyrat/LatticeSecurityDashboard",
+      "title": "Lattice Sentinel",
+      "group": "windows",
+      "evidence_boundary": "Read-only local-first Windows sensor dashboard; live output can contain private machine identifiers.",
+      "public": true,
+      "entries": [
+        {
+          "title": "Project overview and privacy",
+          "path": "README.md",
+          "url": "https://github.com/dastardlyrat/LatticeSecurityDashboard/blob/main/README.md"
+        }
+      ],
+      "source_commit": "fdd9e846fed928e8a4be04b2e61558ae26df1d5c",
+      "source_checked_on": "2026-11-28"
+    },
+    {
+      "repository": "dastardlyrat/WindowsFirewallDashboard",
+      "repository_url": "https://github.com/dastardlyrat/WindowsFirewallDashboard",
+      "title": "Windows Firewall Dashboard",
+      "group": "windows",
+      "evidence_boundary": "Local read-only rules, services and listening-port inspection; interpretations are review candidates.",
+      "public": true,
+      "entries": [
+        {
+          "title": "Project overview",
+          "path": "README.md",
+          "url": "https://github.com/dastardlyrat/WindowsFirewallDashboard/blob/main/README.md"
+        },
+        {
+          "title": "PowerShell collector",
+          "path": "collect.ps1",
+          "url": "https://github.com/dastardlyrat/WindowsFirewallDashboard/blob/main/collect.ps1"
+        }
+      ],
+      "source_commit": "f5682c228454002689ee8772b94cde2d7f85002f",
+      "source_checked_on": "2026-11-28"
+    },
+    {
+      "repository": "dastardlyrat/WindowsPowerPlanExplorer",
+      "repository_url": "https://github.com/dastardlyrat/WindowsPowerPlanExplorer",
+      "title": "Windows Power Plan Explorer",
+      "group": "windows",
+      "evidence_boundary": "Native power-setting inspection; optional edits require confirmation and a new backup.",
+      "public": true,
+      "entries": [
+        {
+          "title": "Project overview",
+          "path": "README.md",
+          "url": "https://github.com/dastardlyrat/WindowsPowerPlanExplorer/blob/main/README.md"
+        },
+        {
+          "title": "Detailed manual",
+          "path": "PowerExplorer_README.txt",
+          "url": "https://github.com/dastardlyrat/WindowsPowerPlanExplorer/blob/main/PowerExplorer_README.txt"
+        },
+        {
+          "title": "Reference knowledge file",
+          "path": "PowerExplorer_Knowledge.json",
+          "url": "https://github.com/dastardlyrat/WindowsPowerPlanExplorer/blob/main/PowerExplorer_Knowledge.json"
+        }
+      ],
+      "source_commit": "195922ae08d848e6a73944c7feff1be95b359381",
+      "source_checked_on": "2026-11-28"
+    },
+    {
+      "repository": "dastardlyrat/WindowsSecuritySettingsExplorer",
+      "repository_url": "https://github.com/dastardlyrat/WindowsSecuritySettingsExplorer",
+      "title": "Windows Security Settings Explorer",
+      "group": "windows",
+      "evidence_boundary": "Read-only collected policy evidence; incomplete/failed observations remain explicit.",
+      "public": true,
+      "entries": [
+        {
+          "title": "Project overview",
+          "path": "README.md",
+          "url": "https://github.com/dastardlyrat/WindowsSecuritySettingsExplorer/blob/main/README.md"
+        },
+        {
+          "title": "Research sources",
+          "path": "RESEARCH_SOURCES.md",
+          "url": "https://github.com/dastardlyrat/WindowsSecuritySettingsExplorer/blob/main/RESEARCH_SOURCES.md"
+        },
+        {
+          "title": "Fix notes",
+          "path": "FIX_NOTES.md",
+          "url": "https://github.com/dastardlyrat/WindowsSecuritySettingsExplorer/blob/main/FIX_NOTES.md"
+        }
+      ],
+      "source_commit": "a4578b0432047728a3de5bc9d85bbc35c4ac0ebd",
+      "source_checked_on": "2026-11-28"
+    },
+    {
+      "repository": "dastardlyrat/dastardlyrat.github.io",
+      "repository_url": "https://github.com/dastardlyrat/dastardlyrat.github.io",
+      "title": "Public Research Directory",
+      "group": "site",
+      "evidence_boundary": "Static public navigation, not a crawler, verifier or grant of authority.",
+      "public": true,
+      "entries": [
+        {
+          "title": "Home",
+          "path": "index.html",
+          "url": "https://github.com/dastardlyrat/dastardlyrat.github.io/blob/main/index.html"
+        },
+        {
+          "title": "Research map",
+          "path": "research.html",
+          "url": "https://github.com/dastardlyrat/dastardlyrat.github.io/blob/main/research.html"
+        },
+        {
+          "title": "Machine navigation",
+          "path": "machine.html",
+          "url": "https://github.com/dastardlyrat/dastardlyrat.github.io/blob/main/machine.html"
+        },
+        {
+          "title": "Public research catalog",
+          "path": "research-index.json",
+          "url": "https://github.com/dastardlyrat/dastardlyrat.github.io/blob/main/research-index.json"
+        },
+        {
+          "title": "Index audit",
+          "path": "INDEX_AUDIT_2026-11-23.md",
+          "url": "https://github.com/dastardlyrat/dastardlyrat.github.io/blob/main/INDEX_AUDIT_2026-11-23.md"
+        }
+      ],
+      "source_commit": "dfc4baef7a6a7a6211e5ffe76bd28ded96acb70e",
+      "source_checked_on": "2026-11-28"
+    },
+    {
+      "repository": "dastardlyrat/lazara",
+      "repository_url": "https://github.com/dastardlyrat/lazara",
+      "title": "Lazara core",
+      "group": "rendering",
+      "subject": "Source-derived color recovery and intentional degradation",
+      "evidence_boundary": "Owner-authorized public source; recorded static checks remain separate from pending live ReShade acceptance.",
+      "entries": [
+        {
+          "title": "Core overview, processing and controls",
+          "path": "README.md",
+          "kind": "guide",
+          "url": "https://github.com/dastardlyrat/lazara/blob/main/README.md"
+        },
+        {
+          "title": "Recorded validation and live-test limits",
+          "path": "docs/VALIDATION.md",
+          "kind": "guide",
+          "url": "https://github.com/dastardlyrat/lazara/blob/main/docs/VALIDATION.md"
+        }
+      ],
+      "public": true,
+      "source_commit": "f9bd52ea438f69235bf25265b60dd83dd6e17935",
+      "source_checked_on": "2026-11-28"
+    },
+    {
+      "repository": "dastardlyrat/gobadan-head-study-generator",
+      "repository_url": "https://github.com/dastardlyrat/gobadan-head-study-generator",
+      "title": "Gobadan Head Study Generator",
+      "group": "studies",
+      "subject": "Source-linked character studies and image-generation guidance",
+      "evidence_boundary": "Original artwork/design credited to Maufus; AI-assisted studies retain source observations and uncertainty.",
+      "entries": [
+        {
+          "title": "Source studies and usage boundaries",
+          "path": "README.md",
+          "kind": "guide",
+          "url": "https://github.com/dastardlyrat/gobadan-head-study-generator/blob/main/README.md"
+        }
+      ],
+      "public": true,
+      "source_commit": "2b4de1c9197c1c040c4395b073c2dd032081c6fb",
+      "source_checked_on": "2026-11-28"
+    },
+    {
+      "repository": "dastardlyrat/moradune-forensic-image-study",
+      "repository_url": "https://github.com/dastardlyrat/moradune-forensic-image-study",
+      "title": "Moradune Forensic Image Study",
+      "group": "studies",
+      "subject": "Four source drawing studies, lossless crops and cross-study records",
+      "evidence_boundary": "Source-linked visual study with observations and uncertainty; no independent biological or historical truth claim.",
+      "entries": [
+        {
+          "title": "Study overview and attribution",
+          "path": "README.md",
+          "kind": "guide",
+          "url": "https://github.com/dastardlyrat/moradune-forensic-image-study/blob/main/README.md"
+        },
+        {
+          "title": "Cross-study record",
+          "path": "moradune_cross_study.json",
+          "kind": "guide",
+          "url": "https://github.com/dastardlyrat/moradune-forensic-image-study/blob/main/moradune_cross_study.json"
+        }
+      ],
+      "public": true,
+      "source_commit": "291681fa1d6c11a9a51a2c382d22234978be0fed",
+      "source_checked_on": "2026-11-28"
+    }
+  ],
+  "previous_snapshot": "snapshots/research-index-2026-11-23.json",
+  "gate_version_route": {
+    "status": "PROPOSED_NOT_ADOPTED",
+    "ordered_gates": 7,
+    "erratum_date": "2026-11-25",
+    "source_repository": "alia-june/ethical-and-intellectual-theory",
+    "source_commit": "fa1de43c27557c9f4e277d8dd6fbd9fc96a46cae",
+    "contract_url": "https://github.com/alia-june/ethical-and-intellectual-theory/blob/fa1de43c27557c9f4e277d8dd6fbd9fc96a46cae/blue-prints/gates/xOSG-1_OPERATIONS_CONTRACT.md",
+    "erratum_url": "https://github.com/alia-june/ethical-and-intellectual-theory/blob/fa1de43c27557c9f4e277d8dd6fbd9fc96a46cae/blue-prints/gates/ERRATA_2026-11-25_ORDERED_CLEARANCE_ALPHA_LOCK.md",
+    "historical_versions": "Five/six-gate documents retain their own historical or project-local status.",
+    "production_clearance": false,
+    "reported_fixture_scope": "2,084 expected signed-fixture outcomes; not an external trust root or atomic production commit.",
+    "open_proofs": 11,
+    "open_unknowns": 14
+  },
+  "edition_relationship": "The two accounts maintain separately pinned, asymmetric editions. Shared source or duplicate bytes are not independent corroboration; no automatic synchronization is implied."
+}

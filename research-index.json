@@ -1,6 +1,6 @@
 {
   "schema": "dastardlyrat.public-research-index.v1",
-  "snapshot_date": "2026-11-29",
+  "snapshot_date": "2026-11-30",
   "owner": "dastardlyrat",
   "scope": "Public repository entry points only. Private repositories, credentials, unpublished materials and personal information outside already-public source records are excluded.",
   "coverage": "Curated public entry-point directory, not exhaustive of every object, branch, commit, or release.",
@@ -38,7 +38,7 @@
         }
       ],
       "source_commit": "f24ac2ef32368527299d32a4ac317b7aaa39278d",
-      "source_checked_on": "2026-11-29"
+      "source_checked_on": "2026-11-30"
     },
     {
       "repository": "dastardlyrat/ethical-and-intellectual-theory",
@@ -70,7 +70,7 @@
         }
       ],
       "source_commit": "b73d9e2c79315337c2e94738fac8bc5b9a8d4143",
-      "source_checked_on": "2026-11-29"
+      "source_checked_on": "2026-11-30"
     },
     {
       "repository": "dastardlyrat/identity-atomic-cataloger",
@@ -102,7 +102,7 @@
         }
       ],
       "source_commit": "2c1fe9d8c7a4164cc1df9f842c253d073c555f25",
-      "source_checked_on": "2026-11-29"
+      "source_checked_on": "2026-11-30"
     },
     {
       "repository": "dastardlyrat/m.A.R.S.-Persistent-Tool-less-Amorphous-Workspace",
@@ -129,7 +129,7 @@
         }
       ],
       "source_commit": "286a373d5cd8fd6e7ae4f38eb538c386f0a08377",
-      "source_checked_on": "2026-11-29"
+      "source_checked_on": "2026-11-30"
     },
     {
       "repository": "dastardlyrat/this-repository-machine-interface",
@@ -182,7 +182,7 @@
         }
       ],
       "source_commit": "76e3e4639c591877ba796c6f7b0cafdf32e676c6",
-      "source_checked_on": "2026-11-29"
+      "source_checked_on": "2026-11-30"
     },
     {
       "repository": "dastardlyrat/lexicon-atlas",
@@ -209,7 +209,7 @@
         }
       ],
       "source_commit": "f12962e420149f477665d7eb6bc892ad62f18e59",
-      "source_checked_on": "2026-11-29"
+      "source_checked_on": "2026-11-30"
     },
     {
       "repository": "dastardlyrat/modular-recursive-plugin-pipeline",
@@ -236,7 +236,7 @@
         }
       ],
       "source_commit": "3edd70485007d1b5456fc8f93ffd04cd508fe4ac",
-      "source_checked_on": "2026-11-29"
+      "source_checked_on": "2026-11-30"
     },
     {
       "repository": "dastardlyrat/multiplex",
@@ -263,7 +263,7 @@
         }
       ],
       "source_commit": "280872ad9bce40c0cb23db4502ce9524524e37c7",
-      "source_checked_on": "2026-11-29"
+      "source_checked_on": "2026-11-30"
     },
     {
       "repository": "dastardlyrat/Lazara-Reshade-Revival-Package",
@@ -285,7 +285,7 @@
         }
       ],
       "source_commit": "647168446ab91ca229e92fb99ada263b522de094",
-      "source_checked_on": "2026-11-29"
+      "source_checked_on": "2026-11-30"
     },
     {
       "repository": "dastardlyrat/miXSR_hexer",
@@ -312,7 +312,7 @@
         }
       ],
       "source_commit": "02933336b636739578d88df3fd948a647f97e72a",
-      "source_checked_on": "2026-11-29"
+      "source_checked_on": "2026-11-30"
     },
     {
       "repository": "dastardlyrat/Occult-Box",
@@ -339,7 +339,7 @@
         }
       ],
       "source_commit": "e382d9487600b718289257b8c58f92a8c89b858d",
-      "source_checked_on": "2026-11-29"
+      "source_checked_on": "2026-11-30"
     },
     {
       "repository": "dastardlyrat/OpenSurface-CameraObscura-GuidedDetail",
@@ -361,7 +361,7 @@
         }
       ],
       "source_commit": "70b8d84c9c70b09a6b78aafda759605ca461e21f",
-      "source_checked_on": "2026-11-29"
+      "source_checked_on": "2026-11-30"
     },
     {
       "repository": "dastardlyrat/OpenSurface",
@@ -388,7 +388,7 @@
         }
       ],
       "source_commit": "9232e5aaba1e95b8c141e4fa8508fae2fcc428a6",
-      "source_checked_on": "2026-11-29"
+      "source_checked_on": "2026-11-30"
     },
     {
       "repository": "dastardlyrat/reshade-preset-catalog",
@@ -410,7 +410,7 @@
         }
       ],
       "source_commit": "42972196723b5545c4060e2be10300998d8783fb",
-      "source_checked_on": "2026-11-29"
+      "source_checked_on": "2026-11-30"
     },
     {
       "repository": "dastardlyrat/reshade-screenshot-gallery",
@@ -437,7 +437,7 @@
         }
       ],
       "source_commit": "5918257694e5c38c3394f84b3ba4181e40440ef0",
-      "source_checked_on": "2026-11-29"
+      "source_checked_on": "2026-11-30"
     },
     {
       "repository": "dastardlyrat/LatticeSecurityDashboard",
@@ -454,7 +454,7 @@
         }
       ],
       "source_commit": "fdd9e846fed928e8a4be04b2e61558ae26df1d5c",
-      "source_checked_on": "2026-11-29"
+      "source_checked_on": "2026-11-30"
     },
     {
       "repository": "dastardlyrat/WindowsFirewallDashboard",
@@ -476,7 +476,7 @@
         }
       ],
       "source_commit": "f5682c228454002689ee8772b94cde2d7f85002f",
-      "source_checked_on": "2026-11-29"
+      "source_checked_on": "2026-11-30"
     },
     {
       "repository": "dastardlyrat/WindowsPowerPlanExplorer",
@@ -503,7 +503,7 @@
         }
       ],
       "source_commit": "195922ae08d848e6a73944c7feff1be95b359381",
-      "source_checked_on": "2026-11-29"
+      "source_checked_on": "2026-11-30"
     },
     {
       "repository": "dastardlyrat/WindowsSecuritySettingsExplorer",
@@ -530,7 +530,7 @@
         }
       ],
       "source_commit": "a4578b0432047728a3de5bc9d85bbc35c4ac0ebd",
-      "source_checked_on": "2026-11-29"
+      "source_checked_on": "2026-11-30"
     },
     {
       "repository": "dastardlyrat/dastardlyrat.github.io",
@@ -566,8 +566,8 @@
           "url": "https://github.com/dastardlyrat/dastardlyrat.github.io/blob/main/INDEX_AUDIT_2026-11-23.md"
         }
       ],
-      "source_commit": "6a767546e7c847ba870b56c30bfe41b4f14a48f2",
-      "source_checked_on": "2026-11-29"
+      "source_commit": "2d7bf91e881547e23208f3e387c0998439ba0e99",
+      "source_checked_on": "2026-11-30"
     },
     {
       "repository": "dastardlyrat/lazara",
@@ -592,7 +592,7 @@
       ],
       "public": true,
       "source_commit": "f9bd52ea438f69235bf25265b60dd83dd6e17935",
-      "source_checked_on": "2026-11-29"
+      "source_checked_on": "2026-11-30"
     },
     {
       "repository": "dastardlyrat/gobadan-head-study-generator",
@@ -611,7 +611,7 @@
       ],
       "public": true,
       "source_commit": "2b4de1c9197c1c040c4395b073c2dd032081c6fb",
-      "source_checked_on": "2026-11-29"
+      "source_checked_on": "2026-11-30"
     },
     {
       "repository": "dastardlyrat/moradune-forensic-image-study",
@@ -636,7 +636,7 @@
       ],
       "public": true,
       "source_commit": "291681fa1d6c11a9a51a2c382d22234978be0fed",
-      "source_checked_on": "2026-11-29"
+      "source_checked_on": "2026-11-30"
     },
     {
       "repository": "dastardlyrat/workflows",
@@ -731,8 +731,8 @@
           "url": "https://github.com/dastardlyrat/windows-privacy-set-and-audit/blob/main/LICENSE_STATUS.md"
         }
       ],
-      "source_commit": "8e68bbdbc28014bec96052af644f642b6908ca74",
-      "source_checked_on": "2026-11-29"
+      "source_commit": "eae13167d213cc5d7522e530de494538994409ea",
+      "source_checked_on": "2026-11-30"
     }
   ],
   "previous_snapshot": "snapshots/research-index-2026-11-28.json",

@@ -653,6 +653,24 @@
           "url": "https://github.com/dastardlyrat/workflows/blob/main/README.md"
         },
         {
+          "title": "Workflow atlas",
+          "path": "atlas/README.md",
+          "kind": "guide",
+          "url": "https://github.com/dastardlyrat/workflows/blob/main/atlas/README.md"
+        },
+        {
+          "title": "Magic Box v0.8.0 (offline research)",
+          "path": "magic-box/README.md",
+          "kind": "research",
+          "url": "https://github.com/dastardlyrat/workflows/blob/main/magic-box/README.md"
+        },
+        {
+          "title": "Generic LLM Workspace Bootstrap v0.5.0",
+          "path": "generic-llm-workspace/README.md",
+          "kind": "guide",
+          "url": "https://github.com/dastardlyrat/workflows/blob/main/generic-llm-workspace/README.md"
+        },
+        {
           "title": "Todo Workspace Local 1.0.0-local.1",
           "path": "todo-workspace/README.md",
           "kind": "guide",
@@ -683,8 +701,8 @@
           "url": "https://github.com/dastardlyrat/workflows/blob/main/downloads/SHA256SUMS"
         }
       ],
-      "source_commit": "fbd1f9f24befd5d3011cc79cf53a1ba2d0e1bf85",
-      "source_checked_on": "2026-11-29"
+      "source_commit": "a75bff0c79e34ee1d2b96ec916b882d314129f27",
+      "source_checked_on": "2026-11-30"
     },
     {
       "repository": "dastardlyrat/windows-privacy-set-and-audit",

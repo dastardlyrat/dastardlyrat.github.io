@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#0a1226">
-  <meta name="description" content="Meet Verity, a midnight-blue owl-lion guardian and expressive companion.">
+  <meta name="description" content="Meet Verity the Hypogryph: character artwork, animated expressions, curiosity and caution, independent companion design, and Digital Pets distribution.">
   <meta name="robots" content="noindex, nofollow, noarchive">
   <meta name="referrer" content="no-referrer">
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' https://raw.githubusercontent.com/dastardlyrat/digital-pets/d0db1cdfc0b8ed34cc018ed4163126de8d5e067e/codex/verity/verity-spritesheet.webp; script-src 'self'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
@@ -122,6 +122,17 @@
     .pet-frame img.is-portrait { width: min(100%, 480px); max-height: 495px; }
     .stage-note { font-size: 13px; color: var(--muted); padding: 0 6px; }
     .state-choice:disabled, .quiet-button:disabled { opacity: .5; cursor: not-allowed; }
+  
+    .topic-nav { display:flex; flex-wrap:wrap; gap:10px; margin:0 0 36px; }
+    .topic-nav a { text-decoration:none; }
+    .topic-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:18px; }
+    .topic-grid article { min-width:0; scroll-margin-top:20px; }
+    .topic-grid h3 { font-family:Georgia,serif; font-size:25px; font-weight:400; color:var(--copper-bright); margin-bottom:12px; }
+    .topic-grid p:last-child { margin-bottom:0; }
+    .topic-grid .topic-tag { color:var(--teal); font-size:11px; letter-spacing:.12em; text-transform:uppercase; font-weight:700; margin-bottom:8px; }
+    .topic-grid p { color:var(--muted); font-size:15px; }
+    .topics-intro { max-width:70ch; color:var(--muted); }
+    @media(max-width:700px) { .topic-grid { grid-template-columns:1fr; } }
   </style>
   <script src="gallery.js" defer></script>
 </head>
@@ -140,6 +151,7 @@
           <p class="intro-note">Golden eyes, intricate feather markings, a small golden heart, and a steady watch. Her gestures are a visual language, not proof of machine activity or authorization.</p>
           <div class="actions">
             <a class="button" href="#animations">Meet the motions</a>
+            <a class="button secondary" href="#topics">Explore her design</a>
             <a class="button secondary" id="hero-download" href="https://github.com/dastardlyrat/digital-pets/blob/d0db1cdfc0b8ed34cc018ed4163126de8d5e067e/codex/verity/verity-spritesheet.webp">View original sprite atlas</a>
           </div>
         </div>
@@ -178,6 +190,58 @@
           <button type="button" class="state-choice" data-state="look-around" aria-pressed="false">Looking around</button>
         </div>
         <p class="stage-note">Motion is opt-in and respects reduced-motion settings. <a href="#pet-stage">Return to preview</a>.</p>
+      </section>
+      <section class="section" id="topics" aria-labelledby="topics-heading">
+        <div class="section-kicker">Understanding Verity</div>
+        <h2 class="section-title" id="topics-heading">Character, expression and design</h2>
+        <p class="topics-intro">Explore the ideas behind the companion, from her visual identity to the distinction between expression, observation and authority.</p>
+        <nav class="topic-nav" aria-label="Verity topics">
+          <a class="state-choice" href="#topic-character">Character</a>
+          <a class="state-choice" href="#topic-expression">Visual language</a>
+          <a class="state-choice" href="#topic-curiosity">Design philosophy</a>
+          <a class="state-choice" href="#topic-architecture">Research direction</a>
+          <a class="state-choice" href="#topic-boundaries">Human agency</a>
+          <a class="state-choice" href="#topic-distribution">Digital Pets</a>
+        </nav>
+        <div class="topic-grid">
+          <article class="asset-box" id="topic-character">
+            <div class="topic-tag">Character</div>
+            <h3>The guardian</h3>
+            <p>Verity is an illustrated Hypogryph: a midnight-blue owl-lion with golden eyes, intricate feather markings and a golden heart. Her design brings together watchfulness, courage, curiosity and care.</p>
+            <p>Her expressions give these qualities a visual vocabulary, from a quiet blink to a purposeful stride.</p>
+          </article>
+          <article class="asset-box" id="topic-expression">
+            <div class="topic-tag">Visual language</div>
+            <h3>Gestures with meaning</h3>
+            <p>Each motion in the gallery represents an expressive state. Waiting suggests patience; reviewing suggests a second look; concern acknowledges uncertainty or difficulty.</p>
+            <p>These are demonstrations of character behavior. An animation does not establish that a computer has performed a task, found evidence or completed work successfully.</p>
+          </article>
+          <article class="asset-box" id="topic-curiosity">
+            <div class="topic-tag">Design philosophy</div>
+            <h3>Curiosity and caution</h3>
+            <p>Exploration and restraint are complementary. A companion can convey interest in an unfamiliar possibility without presenting it as established fact.</p>
+            <p>Verity embodies careful inquiry: observe, consider, and leave room for uncertainty rather than rushing toward a conclusion.</p>
+          </article>
+          <article class="asset-box" id="topic-architecture">
+            <div class="topic-tag">Research direction</div>
+            <h3>A companion with independent behavior</h3>
+            <p>The broader design distinguishes character expression from the systems that perform work. A presentation layer can express a state without controlling the underlying activity.</p>
+            <p>This gallery demonstrates the presentation side only. It is not a live observation interface or an autonomous agent.</p>
+          </article>
+          <article class="asset-box" id="topic-boundaries">
+            <div class="topic-tag">Human agency</div>
+            <h3>Observation is not authority</h3>
+            <p>An indication of activity is different from permission to act. Similarly, a lack of observations is not evidence that nothing is happening.</p>
+            <p>Verity's design treats a companion as a means of communicating state, not as an independent source of operational authority.</p>
+          </article>
+          <article class="asset-box" id="topic-distribution">
+            <div class="topic-tag">Digital Pets</div>
+            <h3>Artwork and native companions</h3>
+            <p>The public gallery presents a detailed portrait and original sprite artwork. The separate Digital Pets repository organizes native pet sources, distribution documentation and installation guidance.</p>
+            <p>The portrait is an artistic interpretation, not a replacement for the native animation atlas. Installation status and compatibility should be checked in the distribution repository.</p>
+            <p><a href="https://github.com/dastardlyrat/digital-pets">Explore Digital Pets</a></p>
+          </article>
+        </div>
       </section>
       <section class="section details" aria-labelledby="about-heading">
         <div>

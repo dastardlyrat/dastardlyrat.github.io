@@ -10,7 +10,9 @@
     {
       "title": "Interface overview",
       "path": "README.md",
-      "url": "https://github.com/dastardlyrat/this-repository-machine-interface/blob/76e3e4639c591877ba796c6f7b0cafdf32e676c6/README.md"
+      "url": "https://github.com/dastardlyrat/this-repository-machine-interface/blob/76e3e4639c591877ba796c6f7b0cafdf32e676c6/README.md",
+      "raw_text_url": "https://raw.githubusercontent.com/dastardlyrat/this-repository-machine-interface/76e3e4639c591877ba796c6f7b0cafdf32e676c6/README.md",
+      "source_bytes": 11006
     },
     {
       "title": "Heuristic landing pad",
@@ -52,7 +54,9 @@
         {
           "title": "Audited JSON map",
           "path": ".ai.system.logic/human.PROJECT_JSON_MAP.md",
-          "url": "https://github.com/dastardlyrat/this-repository-machine-interface/blob/76e3e4639c591877ba796c6f7b0cafdf32e676c6/.ai.system.logic/human.PROJECT_JSON_MAP.md"
+          "url": "https://github.com/dastardlyrat/this-repository-machine-interface/blob/76e3e4639c591877ba796c6f7b0cafdf32e676c6/.ai.system.logic/human.PROJECT_JSON_MAP.md",
+          "raw_text_url": "https://raw.githubusercontent.com/dastardlyrat/this-repository-machine-interface/76e3e4639c591877ba796c6f7b0cafdf32e676c6/.ai.system.logic/human.PROJECT_JSON_MAP.md",
+          "source_bytes": 2420
         }
       ],
       "areas": []
@@ -71,7 +75,9 @@
             {
               "title": "Opt-in theory reference bundle (non-executing)",
               "path": "reference/ethical-and-intellectual-theory/README.md",
-              "url": "https://github.com/dastardlyrat/this-repository-machine-interface/blob/76e3e4639c591877ba796c6f7b0cafdf32e676c6/reference/ethical-and-intellectual-theory/README.md"
+              "url": "https://github.com/dastardlyrat/this-repository-machine-interface/blob/76e3e4639c591877ba796c6f7b0cafdf32e676c6/reference/ethical-and-intellectual-theory/README.md",
+              "raw_text_url": "https://raw.githubusercontent.com/dastardlyrat/this-repository-machine-interface/76e3e4639c591877ba796c6f7b0cafdf32e676c6/reference/ethical-and-intellectual-theory/README.md",
+              "source_bytes": 1336
             },
             {
               "title": "Opt-in theory manifest",

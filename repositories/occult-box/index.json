@@ -10,7 +10,9 @@
     {
       "title": "Complete shader catalog",
       "path": "README.md",
-      "url": "https://github.com/dastardlyrat/Occult-Box/blob/bbc29c97e033dd3f2d034e57556c162477c82999/README.md"
+      "url": "https://github.com/dastardlyrat/Occult-Box/blob/bbc29c97e033dd3f2d034e57556c162477c82999/README.md",
+      "raw_text_url": "https://raw.githubusercontent.com/dastardlyrat/Occult-Box/bbc29c97e033dd3f2d034e57556c162477c82999/README.md",
+      "source_bytes": 30034
     }
   ],
   "areas": [
@@ -70,7 +72,9 @@
             {
               "title": "0.1.0 overview",
               "path": "API/0.1.0/README.md",
-              "url": "https://github.com/dastardlyrat/Occult-Box/blob/bbc29c97e033dd3f2d034e57556c162477c82999/API/0.1.0/README.md"
+              "url": "https://github.com/dastardlyrat/Occult-Box/blob/bbc29c97e033dd3f2d034e57556c162477c82999/API/0.1.0/README.md",
+              "raw_text_url": "https://raw.githubusercontent.com/dastardlyrat/Occult-Box/bbc29c97e033dd3f2d034e57556c162477c82999/API/0.1.0/README.md",
+              "source_bytes": 8299
             }
           ],
           "areas": []

@@ -10,7 +10,9 @@
     {
       "title": "Project overview",
       "path": "README.md",
-      "url": "https://github.com/dastardlyrat/WindowsFirewallDashboard/blob/f5682c228454002689ee8772b94cde2d7f85002f/README.md"
+      "url": "https://github.com/dastardlyrat/WindowsFirewallDashboard/blob/f5682c228454002689ee8772b94cde2d7f85002f/README.md",
+      "raw_text_url": "https://raw.githubusercontent.com/dastardlyrat/WindowsFirewallDashboard/f5682c228454002689ee8772b94cde2d7f85002f/README.md",
+      "source_bytes": 9311
     },
     {
       "title": "PowerShell collector",

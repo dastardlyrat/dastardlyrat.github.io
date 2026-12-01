@@ -173,7 +173,8 @@
       "title": "Workflows",
       "repository_url": "https://github.com/dastardlyrat/workflows",
       "revision": "bb0313fbd81bae7745bbc4b3f8ae2e39c1cc663d",
-      "map_url": "https://dastardlyrat.github.io/repositories/workflows/index.json"
+      "map_url": "https://dastardlyrat.github.io/repositories/workflows/index.json",
+      "compact_map_url": "https://dastardlyrat.github.io/repositories/workflows/compact/index.json"
     },
     {
       "repository": "dastardlyrat/windows-privacy-set-and-audit",

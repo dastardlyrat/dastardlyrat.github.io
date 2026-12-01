@@ -10,7 +10,9 @@
     {
       "title": "Project overview",
       "path": "README.md",
-      "url": "https://github.com/dastardlyrat/ai-collaborator-self-profile/blob/f24ac2ef32368527299d32a4ac317b7aaa39278d/README.md"
+      "url": "https://github.com/dastardlyrat/ai-collaborator-self-profile/blob/f24ac2ef32368527299d32a4ac317b7aaa39278d/README.md",
+      "raw_text_url": "https://raw.githubusercontent.com/dastardlyrat/ai-collaborator-self-profile/f24ac2ef32368527299d32a4ac317b7aaa39278d/README.md",
+      "source_bytes": 7093
     }
   ],
   "areas": [
@@ -22,7 +24,9 @@
         {
           "title": "Vesper profile",
           "path": "vesper/README.md",
-          "url": "https://github.com/dastardlyrat/ai-collaborator-self-profile/blob/f24ac2ef32368527299d32a4ac317b7aaa39278d/vesper/README.md"
+          "url": "https://github.com/dastardlyrat/ai-collaborator-self-profile/blob/f24ac2ef32368527299d32a4ac317b7aaa39278d/vesper/README.md",
+          "raw_text_url": "https://raw.githubusercontent.com/dastardlyrat/ai-collaborator-self-profile/f24ac2ef32368527299d32a4ac317b7aaa39278d/vesper/README.md",
+          "source_bytes": 4790
         }
       ],
       "areas": []
@@ -35,7 +39,9 @@
         {
           "title": "Collaboration method",
           "path": "collaboration/README.md",
-          "url": "https://github.com/dastardlyrat/ai-collaborator-self-profile/blob/f24ac2ef32368527299d32a4ac317b7aaa39278d/collaboration/README.md"
+          "url": "https://github.com/dastardlyrat/ai-collaborator-self-profile/blob/f24ac2ef32368527299d32a4ac317b7aaa39278d/collaboration/README.md",
+          "raw_text_url": "https://raw.githubusercontent.com/dastardlyrat/ai-collaborator-self-profile/f24ac2ef32368527299d32a4ac317b7aaa39278d/collaboration/README.md",
+          "source_bytes": 9269
         }
       ],
       "areas": []
@@ -48,7 +54,9 @@
         {
           "title": "Three Magi study",
           "path": "three-magi/README.md",
-          "url": "https://github.com/dastardlyrat/ai-collaborator-self-profile/blob/f24ac2ef32368527299d32a4ac317b7aaa39278d/three-magi/README.md"
+          "url": "https://github.com/dastardlyrat/ai-collaborator-self-profile/blob/f24ac2ef32368527299d32a4ac317b7aaa39278d/three-magi/README.md",
+          "raw_text_url": "https://raw.githubusercontent.com/dastardlyrat/ai-collaborator-self-profile/f24ac2ef32368527299d32a4ac317b7aaa39278d/three-magi/README.md",
+          "source_bytes": 12075
         }
       ],
       "areas": []

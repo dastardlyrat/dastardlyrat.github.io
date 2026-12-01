@@ -1,0 +1,59 @@
+{
+  "schema": "repository-navigation-compact/1",
+  "repository": "dastardlyrat/workflows",
+  "revision": "bb0313fbd81bae7745bbc4b3f8ae2e39c1cc663d",
+  "max_navigation_bytes": 8192,
+  "mode": "REFERENCE_ONLY",
+  "full_map": "https://dastardlyrat.github.io/repositories/workflows/index.json",
+  "pages": [
+    {
+      "page": 1,
+      "url": "https://dastardlyrat.github.io/repositories/workflows/compact/page-01.json",
+      "bytes": 7954,
+      "area_paths": [
+        ".",
+        "atlas",
+        "software-stack-language",
+        "software-stack-language/examples",
+        "software-stack-language/examples/library-checkout",
+        "magic-box",
+        "generic-llm-workspace",
+        "todo-workspace"
+      ]
+    },
+    {
+      "page": 2,
+      "url": "https://dastardlyrat.github.io/repositories/workflows/compact/page-02.json",
+      "bytes": 7502,
+      "area_paths": [
+        "graphic-media",
+        "graphic-media/african-grey-study",
+        "graphic-media/forensic-image-reconstruction",
+        "graphic-media/kondar-fidelity-verifier",
+        "graphic-media/kondar-forensic",
+        "graphic-media/same-view-fidelity-workflow",
+        "omnifact",
+        "knowledge-core",
+        "downloads",
+        "callable-registry",
+        "callable-registry/extraction"
+      ]
+    },
+    {
+      "page": 3,
+      "url": "https://dastardlyrat.github.io/repositories/workflows/compact/page-03.json",
+      "bytes": 6103,
+      "area_paths": [
+        "callable-registry/integration",
+        "data-acquisition",
+        "magecore-1.7",
+        "project-guides",
+        "three-structure-generative-build",
+        "three-structure-generative-build/100_SCAFFOLD",
+        "three-structure-generative-build/200_SHADOW",
+        "three-structure-generative-build/300_BUILDING"
+      ]
+    }
+  ],
+  "coverage": "Same curated folder and file routes as the full map. Each page is independent JSON. The byte cap applies to discovery pages, not to destination files."
+}

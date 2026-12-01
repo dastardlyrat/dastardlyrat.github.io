@@ -10,12 +10,16 @@
     {
       "title": "Project and build status",
       "path": "README.md",
-      "url": "https://github.com/dastardlyrat/lexicon-atlas/blob/f12962e420149f477665d7eb6bc892ad62f18e59/README.md"
+      "url": "https://github.com/dastardlyrat/lexicon-atlas/blob/f12962e420149f477665d7eb6bc892ad62f18e59/README.md",
+      "raw_text_url": "https://raw.githubusercontent.com/dastardlyrat/lexicon-atlas/f12962e420149f477665d7eb6bc892ad62f18e59/README.md",
+      "source_bytes": 9602
     },
     {
       "title": "Data installation",
       "path": "DATA_INSTALLATION.md",
-      "url": "https://github.com/dastardlyrat/lexicon-atlas/blob/f12962e420149f477665d7eb6bc892ad62f18e59/DATA_INSTALLATION.md"
+      "url": "https://github.com/dastardlyrat/lexicon-atlas/blob/f12962e420149f477665d7eb6bc892ad62f18e59/DATA_INSTALLATION.md",
+      "raw_text_url": "https://raw.githubusercontent.com/dastardlyrat/lexicon-atlas/f12962e420149f477665d7eb6bc892ad62f18e59/DATA_INSTALLATION.md",
+      "source_bytes": 3397
     }
   ],
   "areas": [
@@ -39,7 +43,9 @@
             {
               "title": "data overview",
               "path": "dist/data/README.md",
-              "url": "https://github.com/dastardlyrat/lexicon-atlas/blob/f12962e420149f477665d7eb6bc892ad62f18e59/dist/data/README.md"
+              "url": "https://github.com/dastardlyrat/lexicon-atlas/blob/f12962e420149f477665d7eb6bc892ad62f18e59/dist/data/README.md",
+              "raw_text_url": "https://raw.githubusercontent.com/dastardlyrat/lexicon-atlas/f12962e420149f477665d7eb6bc892ad62f18e59/dist/data/README.md",
+              "source_bytes": 457
             }
           ],
           "areas": []
@@ -54,7 +60,9 @@
         {
           "title": "desktop overview",
           "path": "desktop/README.md",
-          "url": "https://github.com/dastardlyrat/lexicon-atlas/blob/f12962e420149f477665d7eb6bc892ad62f18e59/desktop/README.md"
+          "url": "https://github.com/dastardlyrat/lexicon-atlas/blob/f12962e420149f477665d7eb6bc892ad62f18e59/desktop/README.md",
+          "raw_text_url": "https://raw.githubusercontent.com/dastardlyrat/lexicon-atlas/f12962e420149f477665d7eb6bc892ad62f18e59/desktop/README.md",
+          "source_bytes": 387
         }
       ],
       "areas": []

@@ -10,17 +10,23 @@
     {
       "title": "Project overview",
       "path": "README.md",
-      "url": "https://github.com/dastardlyrat/WindowsSecuritySettingsExplorer/blob/a4578b0432047728a3de5bc9d85bbc35c4ac0ebd/README.md"
+      "url": "https://github.com/dastardlyrat/WindowsSecuritySettingsExplorer/blob/a4578b0432047728a3de5bc9d85bbc35c4ac0ebd/README.md",
+      "raw_text_url": "https://raw.githubusercontent.com/dastardlyrat/WindowsSecuritySettingsExplorer/a4578b0432047728a3de5bc9d85bbc35c4ac0ebd/README.md",
+      "source_bytes": 16170
     },
     {
       "title": "Research sources",
       "path": "RESEARCH_SOURCES.md",
-      "url": "https://github.com/dastardlyrat/WindowsSecuritySettingsExplorer/blob/a4578b0432047728a3de5bc9d85bbc35c4ac0ebd/RESEARCH_SOURCES.md"
+      "url": "https://github.com/dastardlyrat/WindowsSecuritySettingsExplorer/blob/a4578b0432047728a3de5bc9d85bbc35c4ac0ebd/RESEARCH_SOURCES.md",
+      "raw_text_url": "https://raw.githubusercontent.com/dastardlyrat/WindowsSecuritySettingsExplorer/a4578b0432047728a3de5bc9d85bbc35c4ac0ebd/RESEARCH_SOURCES.md",
+      "source_bytes": 2311
     },
     {
       "title": "Fix notes",
       "path": "FIX_NOTES.md",
-      "url": "https://github.com/dastardlyrat/WindowsSecuritySettingsExplorer/blob/a4578b0432047728a3de5bc9d85bbc35c4ac0ebd/FIX_NOTES.md"
+      "url": "https://github.com/dastardlyrat/WindowsSecuritySettingsExplorer/blob/a4578b0432047728a3de5bc9d85bbc35c4ac0ebd/FIX_NOTES.md",
+      "raw_text_url": "https://raw.githubusercontent.com/dastardlyrat/WindowsSecuritySettingsExplorer/a4578b0432047728a3de5bc9d85bbc35c4ac0ebd/FIX_NOTES.md",
+      "source_bytes": 1302
     }
   ],
   "areas": []

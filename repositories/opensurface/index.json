@@ -10,12 +10,16 @@
     {
       "title": "Project overview",
       "path": "README.md",
-      "url": "https://github.com/dastardlyrat/OpenSurface/blob/9232e5aaba1e95b8c141e4fa8508fae2fcc428a6/README.md"
+      "url": "https://github.com/dastardlyrat/OpenSurface/blob/9232e5aaba1e95b8c141e4fa8508fae2fcc428a6/README.md",
+      "raw_text_url": "https://raw.githubusercontent.com/dastardlyrat/OpenSurface/9232e5aaba1e95b8c141e4fa8508fae2fcc428a6/README.md",
+      "source_bytes": 16030
     },
     {
       "title": "Publishing boundary",
       "path": "PUBLISHING.md",
-      "url": "https://github.com/dastardlyrat/OpenSurface/blob/9232e5aaba1e95b8c141e4fa8508fae2fcc428a6/PUBLISHING.md"
+      "url": "https://github.com/dastardlyrat/OpenSurface/blob/9232e5aaba1e95b8c141e4fa8508fae2fcc428a6/PUBLISHING.md",
+      "raw_text_url": "https://raw.githubusercontent.com/dastardlyrat/OpenSurface/9232e5aaba1e95b8c141e4fa8508fae2fcc428a6/PUBLISHING.md",
+      "source_bytes": 3234
     }
   ],
   "areas": [
@@ -27,7 +31,9 @@
         {
           "title": "Validation ledger",
           "path": "docs/VALIDATION.md",
-          "url": "https://github.com/dastardlyrat/OpenSurface/blob/9232e5aaba1e95b8c141e4fa8508fae2fcc428a6/docs/VALIDATION.md"
+          "url": "https://github.com/dastardlyrat/OpenSurface/blob/9232e5aaba1e95b8c141e4fa8508fae2fcc428a6/docs/VALIDATION.md",
+          "raw_text_url": "https://raw.githubusercontent.com/dastardlyrat/OpenSurface/9232e5aaba1e95b8c141e4fa8508fae2fcc428a6/docs/VALIDATION.md",
+          "source_bytes": 10160
         }
       ],
       "areas": []
@@ -40,7 +46,9 @@
         {
           "title": "Camera Obscura overview",
           "path": "Camera Obscura/README.md",
-          "url": "https://github.com/dastardlyrat/OpenSurface/blob/9232e5aaba1e95b8c141e4fa8508fae2fcc428a6/Camera%20Obscura/README.md"
+          "url": "https://github.com/dastardlyrat/OpenSurface/blob/9232e5aaba1e95b8c141e4fa8508fae2fcc428a6/Camera%20Obscura/README.md",
+          "raw_text_url": "https://raw.githubusercontent.com/dastardlyrat/OpenSurface/9232e5aaba1e95b8c141e4fa8508fae2fcc428a6/Camera%20Obscura/README.md",
+          "source_bytes": 7453
         }
       ],
       "areas": [
@@ -52,7 +60,9 @@
             {
               "title": "API overview",
               "path": "Camera Obscura/API/README.md",
-              "url": "https://github.com/dastardlyrat/OpenSurface/blob/9232e5aaba1e95b8c141e4fa8508fae2fcc428a6/Camera%20Obscura/API/README.md"
+              "url": "https://github.com/dastardlyrat/OpenSurface/blob/9232e5aaba1e95b8c141e4fa8508fae2fcc428a6/Camera%20Obscura/API/README.md",
+              "raw_text_url": "https://raw.githubusercontent.com/dastardlyrat/OpenSurface/9232e5aaba1e95b8c141e4fa8508fae2fcc428a6/Camera%20Obscura/API/README.md",
+              "source_bytes": 13343
             }
           ],
           "areas": []
@@ -65,7 +75,9 @@
             {
               "title": "External Image Denoiser overview",
               "path": "Camera Obscura/External Image Denoiser/README.md",
-              "url": "https://github.com/dastardlyrat/OpenSurface/blob/9232e5aaba1e95b8c141e4fa8508fae2fcc428a6/Camera%20Obscura/External%20Image%20Denoiser/README.md"
+              "url": "https://github.com/dastardlyrat/OpenSurface/blob/9232e5aaba1e95b8c141e4fa8508fae2fcc428a6/Camera%20Obscura/External%20Image%20Denoiser/README.md",
+              "raw_text_url": "https://raw.githubusercontent.com/dastardlyrat/OpenSurface/9232e5aaba1e95b8c141e4fa8508fae2fcc428a6/Camera%20Obscura/External%20Image%20Denoiser/README.md",
+              "source_bytes": 10989
             }
           ],
           "areas": []
@@ -78,7 +90,9 @@
             {
               "title": "Guided Detail overview",
               "path": "Camera Obscura/Guided Detail/README.md",
-              "url": "https://github.com/dastardlyrat/OpenSurface/blob/9232e5aaba1e95b8c141e4fa8508fae2fcc428a6/Camera%20Obscura/Guided%20Detail/README.md"
+              "url": "https://github.com/dastardlyrat/OpenSurface/blob/9232e5aaba1e95b8c141e4fa8508fae2fcc428a6/Camera%20Obscura/Guided%20Detail/README.md",
+              "raw_text_url": "https://raw.githubusercontent.com/dastardlyrat/OpenSurface/9232e5aaba1e95b8c141e4fa8508fae2fcc428a6/Camera%20Obscura/Guided%20Detail/README.md",
+              "source_bytes": 19458
             }
           ],
           "areas": []
@@ -91,7 +105,9 @@
             {
               "title": "Lazara Color Revival overview",
               "path": "Camera Obscura/Lazara Color Revival/README.md",
-              "url": "https://github.com/dastardlyrat/OpenSurface/blob/9232e5aaba1e95b8c141e4fa8508fae2fcc428a6/Camera%20Obscura/Lazara%20Color%20Revival/README.md"
+              "url": "https://github.com/dastardlyrat/OpenSurface/blob/9232e5aaba1e95b8c141e4fa8508fae2fcc428a6/Camera%20Obscura/Lazara%20Color%20Revival/README.md",
+              "raw_text_url": "https://raw.githubusercontent.com/dastardlyrat/OpenSurface/9232e5aaba1e95b8c141e4fa8508fae2fcc428a6/Camera%20Obscura/Lazara%20Color%20Revival/README.md",
+              "source_bytes": 9309
             }
           ],
           "areas": []
@@ -104,7 +120,9 @@
             {
               "title": "Stabilized Detail Cache overview",
               "path": "Camera Obscura/Stabilized Detail Cache/README.md",
-              "url": "https://github.com/dastardlyrat/OpenSurface/blob/9232e5aaba1e95b8c141e4fa8508fae2fcc428a6/Camera%20Obscura/Stabilized%20Detail%20Cache/README.md"
+              "url": "https://github.com/dastardlyrat/OpenSurface/blob/9232e5aaba1e95b8c141e4fa8508fae2fcc428a6/Camera%20Obscura/Stabilized%20Detail%20Cache/README.md",
+              "raw_text_url": "https://raw.githubusercontent.com/dastardlyrat/OpenSurface/9232e5aaba1e95b8c141e4fa8508fae2fcc428a6/Camera%20Obscura/Stabilized%20Detail%20Cache/README.md",
+              "source_bytes": 9064
             }
           ],
           "areas": []

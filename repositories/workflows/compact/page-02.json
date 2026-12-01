@@ -1,0 +1,153 @@
+{
+  "schema": "repository-navigation-page/1",
+  "repository": "dastardlyrat/workflows",
+  "revision": "bb0313fbd81bae7745bbc4b3f8ae2e39c1cc663d",
+  "page": 2,
+  "mode": "REFERENCE_ONLY",
+  "areas": [
+    {
+      "path": "graphic-media",
+      "entries": [
+        {
+          "title": "Graphic media and forensic reconstruction",
+          "path": "graphic-media/README.md",
+          "url": "https://github.com/dastardlyrat/workflows/blob/bb0313fbd81bae7745bbc4b3f8ae2e39c1cc663d/graphic-media/README.md",
+          "raw_text_url": "https://raw.githubusercontent.com/dastardlyrat/workflows/bb0313fbd81bae7745bbc4b3f8ae2e39c1cc663d/graphic-media/README.md",
+          "source_bytes": 3591
+        }
+      ],
+      "name": "graphic-media",
+      "browse_url": "https://github.com/dastardlyrat/workflows/tree/bb0313fbd81bae7745bbc4b3f8ae2e39c1cc663d/graphic-media"
+    },
+    {
+      "path": "graphic-media/african-grey-study",
+      "entries": [
+        {
+          "title": "african-grey-study overview",
+          "path": "graphic-media/african-grey-study/README.md",
+          "url": "https://github.com/dastardlyrat/workflows/blob/bb0313fbd81bae7745bbc4b3f8ae2e39c1cc663d/graphic-media/african-grey-study/README.md",
+          "raw_text_url": "https://raw.githubusercontent.com/dastardlyrat/workflows/bb0313fbd81bae7745bbc4b3f8ae2e39c1cc663d/graphic-media/african-grey-study/README.md",
+          "source_bytes": 2707
+        }
+      ],
+      "name": "african-grey-study",
+      "browse_url": "https://github.com/dastardlyrat/workflows/tree/bb0313fbd81bae7745bbc4b3f8ae2e39c1cc663d/graphic-media/african-grey-study"
+    },
+    {
+      "path": "graphic-media/forensic-image-reconstruction",
+      "entries": [
+        {
+          "title": "forensic-image-reconstruction overview",
+          "path": "graphic-media/forensic-image-reconstruction/README.md",
+          "url": "https://github.com/dastardlyrat/workflows/blob/bb0313fbd81bae7745bbc4b3f8ae2e39c1cc663d/graphic-media/forensic-image-reconstruction/README.md",
+          "raw_text_url": "https://raw.githubusercontent.com/dastardlyrat/workflows/bb0313fbd81bae7745bbc4b3f8ae2e39c1cc663d/graphic-media/forensic-image-reconstruction/README.md",
+          "source_bytes": 2547
+        }
+      ],
+      "name": "forensic-image-reconstruction",
+      "browse_url": "https://github.com/dastardlyrat/workflows/tree/bb0313fbd81bae7745bbc4b3f8ae2e39c1cc663d/graphic-media/forensic-image-reconstruction"
+    },
+    {
+      "path": "graphic-media/kondar-fidelity-verifier",
+      "entries": [
+        {
+          "title": "kondar-fidelity-verifier overview",
+          "path": "graphic-media/kondar-fidelity-verifier/README.md",
+          "url": "https://github.com/dastardlyrat/workflows/blob/bb0313fbd81bae7745bbc4b3f8ae2e39c1cc663d/graphic-media/kondar-fidelity-verifier/README.md",
+          "raw_text_url": "https://raw.githubusercontent.com/dastardlyrat/workflows/bb0313fbd81bae7745bbc4b3f8ae2e39c1cc663d/graphic-media/kondar-fidelity-verifier/README.md",
+          "source_bytes": 1622
+        }
+      ],
+      "name": "kondar-fidelity-verifier",
+      "browse_url": "https://github.com/dastardlyrat/workflows/tree/bb0313fbd81bae7745bbc4b3f8ae2e39c1cc663d/graphic-media/kondar-fidelity-verifier"
+    },
+    {
+      "path": "graphic-media/kondar-forensic",
+      "entries": [
+        {
+          "title": "kondar-forensic overview",
+          "path": "graphic-media/kondar-forensic/README.md",
+          "url": "https://github.com/dastardlyrat/workflows/blob/bb0313fbd81bae7745bbc4b3f8ae2e39c1cc663d/graphic-media/kondar-forensic/README.md",
+          "raw_text_url": "https://raw.githubusercontent.com/dastardlyrat/workflows/bb0313fbd81bae7745bbc4b3f8ae2e39c1cc663d/graphic-media/kondar-forensic/README.md",
+          "source_bytes": 11057
+        }
+      ],
+      "name": "kondar-forensic",
+      "browse_url": "https://github.com/dastardlyrat/workflows/tree/bb0313fbd81bae7745bbc4b3f8ae2e39c1cc663d/graphic-media/kondar-forensic"
+    },
+    {
+      "path": "graphic-media/same-view-fidelity-workflow",
+      "entries": [
+        {
+          "title": "same-view-fidelity-workflow overview",
+          "path": "graphic-media/same-view-fidelity-workflow/README.md",
+          "url": "https://github.com/dastardlyrat/workflows/blob/bb0313fbd81bae7745bbc4b3f8ae2e39c1cc663d/graphic-media/same-view-fidelity-workflow/README.md",
+          "raw_text_url": "https://raw.githubusercontent.com/dastardlyrat/workflows/bb0313fbd81bae7745bbc4b3f8ae2e39c1cc663d/graphic-media/same-view-fidelity-workflow/README.md",
+          "source_bytes": 1825
+        }
+      ],
+      "name": "same-view-fidelity-workflow",
+      "browse_url": "https://github.com/dastardlyrat/workflows/tree/bb0313fbd81bae7745bbc4b3f8ae2e39c1cc663d/graphic-media/same-view-fidelity-workflow"
+    },
+    {
+      "path": "omnifact",
+      "entries": [
+        {
+          "title": "Omnifact Reference v0.8.0",
+          "path": "omnifact/README.md",
+          "url": "https://github.com/dastardlyrat/workflows/blob/bb0313fbd81bae7745bbc4b3f8ae2e39c1cc663d/omnifact/README.md",
+          "raw_text_url": "https://raw.githubusercontent.com/dastardlyrat/workflows/bb0313fbd81bae7745bbc4b3f8ae2e39c1cc663d/omnifact/README.md",
+          "source_bytes": 9093
+        }
+      ],
+      "name": "omnifact",
+      "browse_url": "https://github.com/dastardlyrat/workflows/tree/bb0313fbd81bae7745bbc4b3f8ae2e39c1cc663d/omnifact"
+    },
+    {
+      "path": "knowledge-core",
+      "entries": [
+        {
+          "title": "Knowledge Core Alpha 0.3.0a1",
+          "path": "knowledge-core/README.md",
+          "url": "https://github.com/dastardlyrat/workflows/blob/bb0313fbd81bae7745bbc4b3f8ae2e39c1cc663d/knowledge-core/README.md",
+          "raw_text_url": "https://raw.githubusercontent.com/dastardlyrat/workflows/bb0313fbd81bae7745bbc4b3f8ae2e39c1cc663d/knowledge-core/README.md",
+          "source_bytes": 3003
+        }
+      ],
+      "name": "knowledge-core",
+      "browse_url": "https://github.com/dastardlyrat/workflows/tree/bb0313fbd81bae7745bbc4b3f8ae2e39c1cc663d/knowledge-core"
+    },
+    {
+      "path": "downloads",
+      "entries": [
+        {
+          "title": "Download checksums",
+          "path": "downloads/SHA256SUMS",
+          "url": "https://github.com/dastardlyrat/workflows/blob/bb0313fbd81bae7745bbc4b3f8ae2e39c1cc663d/downloads/SHA256SUMS"
+        }
+      ],
+      "name": "downloads",
+      "browse_url": "https://github.com/dastardlyrat/workflows/tree/bb0313fbd81bae7745bbc4b3f8ae2e39c1cc663d/downloads"
+    },
+    {
+      "path": "callable-registry",
+      "entries": [],
+      "name": "callable-registry",
+      "browse_url": "https://github.com/dastardlyrat/workflows/tree/bb0313fbd81bae7745bbc4b3f8ae2e39c1cc663d/callable-registry"
+    },
+    {
+      "path": "callable-registry/extraction",
+      "entries": [
+        {
+          "title": "extraction overview",
+          "path": "callable-registry/extraction/README.md",
+          "url": "https://github.com/dastardlyrat/workflows/blob/bb0313fbd81bae7745bbc4b3f8ae2e39c1cc663d/callable-registry/extraction/README.md",
+          "raw_text_url": "https://raw.githubusercontent.com/dastardlyrat/workflows/bb0313fbd81bae7745bbc4b3f8ae2e39c1cc663d/callable-registry/extraction/README.md",
+          "source_bytes": 2221
+        }
+      ],
+      "name": "extraction",
+      "browse_url": "https://github.com/dastardlyrat/workflows/tree/bb0313fbd81bae7745bbc4b3f8ae2e39c1cc663d/callable-registry/extraction"
+    }
+  ]
+}

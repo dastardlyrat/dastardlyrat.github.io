@@ -10,7 +10,9 @@
     {
       "title": "Workflow and download directory",
       "path": "README.md",
-      "url": "https://github.com/dastardlyrat/workflows/blob/bb0313fbd81bae7745bbc4b3f8ae2e39c1cc663d/README.md"
+      "url": "https://github.com/dastardlyrat/workflows/blob/bb0313fbd81bae7745bbc4b3f8ae2e39c1cc663d/README.md",
+      "raw_text_url": "https://raw.githubusercontent.com/dastardlyrat/workflows/bb0313fbd81bae7745bbc4b3f8ae2e39c1cc663d/README.md",
+      "source_bytes": 15785
     }
   ],
   "areas": [
@@ -22,42 +24,58 @@
         {
           "title": "Workflow atlas",
           "path": "atlas/README.md",
-          "url": "https://github.com/dastardlyrat/workflows/blob/bb0313fbd81bae7745bbc4b3f8ae2e39c1cc663d/atlas/README.md"
+          "url": "https://github.com/dastardlyrat/workflows/blob/bb0313fbd81bae7745bbc4b3f8ae2e39c1cc663d/atlas/README.md",
+          "raw_text_url": "https://raw.githubusercontent.com/dastardlyrat/workflows/bb0313fbd81bae7745bbc4b3f8ae2e39c1cc663d/atlas/README.md",
+          "source_bytes": 3075
         },
         {
           "title": "acquisition",
           "path": "atlas/acquisition.md",
-          "url": "https://github.com/dastardlyrat/workflows/blob/bb0313fbd81bae7745bbc4b3f8ae2e39c1cc663d/atlas/acquisition.md"
+          "url": "https://github.com/dastardlyrat/workflows/blob/bb0313fbd81bae7745bbc4b3f8ae2e39c1cc663d/atlas/acquisition.md",
+          "raw_text_url": "https://raw.githubusercontent.com/dastardlyrat/workflows/bb0313fbd81bae7745bbc4b3f8ae2e39c1cc663d/atlas/acquisition.md",
+          "source_bytes": 2342
         },
         {
           "title": "callables",
           "path": "atlas/callables.md",
-          "url": "https://github.com/dastardlyrat/workflows/blob/bb0313fbd81bae7745bbc4b3f8ae2e39c1cc663d/atlas/callables.md"
+          "url": "https://github.com/dastardlyrat/workflows/blob/bb0313fbd81bae7745bbc4b3f8ae2e39c1cc663d/atlas/callables.md",
+          "raw_text_url": "https://raw.githubusercontent.com/dastardlyrat/workflows/bb0313fbd81bae7745bbc4b3f8ae2e39c1cc663d/atlas/callables.md",
+          "source_bytes": 2194
         },
         {
           "title": "delivery",
           "path": "atlas/delivery.md",
-          "url": "https://github.com/dastardlyrat/workflows/blob/bb0313fbd81bae7745bbc4b3f8ae2e39c1cc663d/atlas/delivery.md"
+          "url": "https://github.com/dastardlyrat/workflows/blob/bb0313fbd81bae7745bbc4b3f8ae2e39c1cc663d/atlas/delivery.md",
+          "raw_text_url": "https://raw.githubusercontent.com/dastardlyrat/workflows/bb0313fbd81bae7745bbc4b3f8ae2e39c1cc663d/atlas/delivery.md",
+          "source_bytes": 2394
         },
         {
           "title": "governed builds",
           "path": "atlas/governed-builds.md",
-          "url": "https://github.com/dastardlyrat/workflows/blob/bb0313fbd81bae7745bbc4b3f8ae2e39c1cc663d/atlas/governed-builds.md"
+          "url": "https://github.com/dastardlyrat/workflows/blob/bb0313fbd81bae7745bbc4b3f8ae2e39c1cc663d/atlas/governed-builds.md",
+          "raw_text_url": "https://raw.githubusercontent.com/dastardlyrat/workflows/bb0313fbd81bae7745bbc4b3f8ae2e39c1cc663d/atlas/governed-builds.md",
+          "source_bytes": 5594
         },
         {
           "title": "graphic media",
           "path": "atlas/graphic-media.md",
-          "url": "https://github.com/dastardlyrat/workflows/blob/bb0313fbd81bae7745bbc4b3f8ae2e39c1cc663d/atlas/graphic-media.md"
+          "url": "https://github.com/dastardlyrat/workflows/blob/bb0313fbd81bae7745bbc4b3f8ae2e39c1cc663d/atlas/graphic-media.md",
+          "raw_text_url": "https://raw.githubusercontent.com/dastardlyrat/workflows/bb0313fbd81bae7745bbc4b3f8ae2e39c1cc663d/atlas/graphic-media.md",
+          "source_bytes": 3453
         },
         {
           "title": "omnifact",
           "path": "atlas/omnifact.md",
-          "url": "https://github.com/dastardlyrat/workflows/blob/bb0313fbd81bae7745bbc4b3f8ae2e39c1cc663d/atlas/omnifact.md"
+          "url": "https://github.com/dastardlyrat/workflows/blob/bb0313fbd81bae7745bbc4b3f8ae2e39c1cc663d/atlas/omnifact.md",
+          "raw_text_url": "https://raw.githubusercontent.com/dastardlyrat/workflows/bb0313fbd81bae7745bbc4b3f8ae2e39c1cc663d/atlas/omnifact.md",
+          "source_bytes": 2533
         },
         {
           "title": "records",
           "path": "atlas/records.md",
-          "url": "https://github.com/dastardlyrat/workflows/blob/bb0313fbd81bae7745bbc4b3f8ae2e39c1cc663d/atlas/records.md"
+          "url": "https://github.com/dastardlyrat/workflows/blob/bb0313fbd81bae7745bbc4b3f8ae2e39c1cc663d/atlas/records.md",
+          "raw_text_url": "https://raw.githubusercontent.com/dastardlyrat/workflows/bb0313fbd81bae7745bbc4b3f8ae2e39c1cc663d/atlas/records.md",
+          "source_bytes": 5089
         }
       ],
       "areas": []
@@ -70,7 +88,9 @@
         {
           "title": "Software Stack Language (library checkout example)",
           "path": "software-stack-language/README.md",
-          "url": "https://github.com/dastardlyrat/workflows/blob/bb0313fbd81bae7745bbc4b3f8ae2e39c1cc663d/software-stack-language/README.md"
+          "url": "https://github.com/dastardlyrat/workflows/blob/bb0313fbd81bae7745bbc4b3f8ae2e39c1cc663d/software-stack-language/README.md",
+          "raw_text_url": "https://raw.githubusercontent.com/dastardlyrat/workflows/bb0313fbd81bae7745bbc4b3f8ae2e39c1cc663d/software-stack-language/README.md",
+          "source_bytes": 1698
         }
       ],
       "areas": [
@@ -88,7 +108,9 @@
                 {
                   "title": "Local Library Checkout reference stack",
                   "path": "software-stack-language/examples/library-checkout/REFERENCE_STACK.md",
-                  "url": "https://github.com/dastardlyrat/workflows/blob/bb0313fbd81bae7745bbc4b3f8ae2e39c1cc663d/software-stack-language/examples/library-checkout/REFERENCE_STACK.md"
+                  "url": "https://github.com/dastardlyrat/workflows/blob/bb0313fbd81bae7745bbc4b3f8ae2e39c1cc663d/software-stack-language/examples/library-checkout/REFERENCE_STACK.md",
+                  "raw_text_url": "https://raw.githubusercontent.com/dastardlyrat/workflows/bb0313fbd81bae7745bbc4b3f8ae2e39c1cc663d/software-stack-language/examples/library-checkout/REFERENCE_STACK.md",
+                  "source_bytes": 9667
                 }
               ],
               "areas": []
@@ -105,7 +127,9 @@
         {
           "title": "Magic Box v0.8.0 (offline research)",
           "path": "magic-box/README.md",
-          "url": "https://github.com/dastardlyrat/workflows/blob/bb0313fbd81bae7745bbc4b3f8ae2e39c1cc663d/magic-box/README.md"
+          "url": "https://github.com/dastardlyrat/workflows/blob/bb0313fbd81bae7745bbc4b3f8ae2e39c1cc663d/magic-box/README.md",
+          "raw_text_url": "https://raw.githubusercontent.com/dastardlyrat/workflows/bb0313fbd81bae7745bbc4b3f8ae2e39c1cc663d/magic-box/README.md",
+          "source_bytes": 3565
         }
       ],
       "areas": []
@@ -118,7 +142,9 @@
         {
           "title": "Generic LLM Workspace Bootstrap v0.5.0",
           "path": "generic-llm-workspace/README.md",
-          "url": "https://github.com/dastardlyrat/workflows/blob/bb0313fbd81bae7745bbc4b3f8ae2e39c1cc663d/generic-llm-workspace/README.md"
+          "url": "https://github.com/dastardlyrat/workflows/blob/bb0313fbd81bae7745bbc4b3f8ae2e39c1cc663d/generic-llm-workspace/README.md",
+          "raw_text_url": "https://raw.githubusercontent.com/dastardlyrat/workflows/bb0313fbd81bae7745bbc4b3f8ae2e39c1cc663d/generic-llm-workspace/README.md",
+          "source_bytes": 1490
         }
       ],
       "areas": []
@@ -131,7 +157,9 @@
         {
           "title": "Todo Workspace Local 1.0.0-local.1",
           "path": "todo-workspace/README.md",
-          "url": "https://github.com/dastardlyrat/workflows/blob/bb0313fbd81bae7745bbc4b3f8ae2e39c1cc663d/todo-workspace/README.md"
+          "url": "https://github.com/dastardlyrat/workflows/blob/bb0313fbd81bae7745bbc4b3f8ae2e39c1cc663d/todo-workspace/README.md",
+          "raw_text_url": "https://raw.githubusercontent.com/dastardlyrat/workflows/bb0313fbd81bae7745bbc4b3f8ae2e39c1cc663d/todo-workspace/README.md",
+          "source_bytes": 5625
         }
       ],
       "areas": []
@@ -144,7 +172,9 @@
         {
           "title": "Graphic media and forensic reconstruction",
           "path": "graphic-media/README.md",
-          "url": "https://github.com/dastardlyrat/workflows/blob/bb0313fbd81bae7745bbc4b3f8ae2e39c1cc663d/graphic-media/README.md"
+          "url": "https://github.com/dastardlyrat/workflows/blob/bb0313fbd81bae7745bbc4b3f8ae2e39c1cc663d/graphic-media/README.md",
+          "raw_text_url": "https://raw.githubusercontent.com/dastardlyrat/workflows/bb0313fbd81bae7745bbc4b3f8ae2e39c1cc663d/graphic-media/README.md",
+          "source_bytes": 3591
         }
       ],
       "areas": [
@@ -156,7 +186,9 @@
             {
               "title": "african-grey-study overview",
               "path": "graphic-media/african-grey-study/README.md",
-              "url": "https://github.com/dastardlyrat/workflows/blob/bb0313fbd81bae7745bbc4b3f8ae2e39c1cc663d/graphic-media/african-grey-study/README.md"
+              "url": "https://github.com/dastardlyrat/workflows/blob/bb0313fbd81bae7745bbc4b3f8ae2e39c1cc663d/graphic-media/african-grey-study/README.md",
+              "raw_text_url": "https://raw.githubusercontent.com/dastardlyrat/workflows/bb0313fbd81bae7745bbc4b3f8ae2e39c1cc663d/graphic-media/african-grey-study/README.md",
+              "source_bytes": 2707
             }
           ],
           "areas": []
@@ -169,7 +201,9 @@
             {
               "title": "forensic-image-reconstruction overview",
               "path": "graphic-media/forensic-image-reconstruction/README.md",
-              "url": "https://github.com/dastardlyrat/workflows/blob/bb0313fbd81bae7745bbc4b3f8ae2e39c1cc663d/graphic-media/forensic-image-reconstruction/README.md"
+              "url": "https://github.com/dastardlyrat/workflows/blob/bb0313fbd81bae7745bbc4b3f8ae2e39c1cc663d/graphic-media/forensic-image-reconstruction/README.md",
+              "raw_text_url": "https://raw.githubusercontent.com/dastardlyrat/workflows/bb0313fbd81bae7745bbc4b3f8ae2e39c1cc663d/graphic-media/forensic-image-reconstruction/README.md",
+              "source_bytes": 2547
             }
           ],
           "areas": []
@@ -182,7 +216,9 @@
             {
               "title": "kondar-fidelity-verifier overview",
               "path": "graphic-media/kondar-fidelity-verifier/README.md",
-              "url": "https://github.com/dastardlyrat/workflows/blob/bb0313fbd81bae7745bbc4b3f8ae2e39c1cc663d/graphic-media/kondar-fidelity-verifier/README.md"
+              "url": "https://github.com/dastardlyrat/workflows/blob/bb0313fbd81bae7745bbc4b3f8ae2e39c1cc663d/graphic-media/kondar-fidelity-verifier/README.md",
+              "raw_text_url": "https://raw.githubusercontent.com/dastardlyrat/workflows/bb0313fbd81bae7745bbc4b3f8ae2e39c1cc663d/graphic-media/kondar-fidelity-verifier/README.md",
+              "source_bytes": 1622
             }
           ],
           "areas": []
@@ -195,7 +231,9 @@
             {
               "title": "kondar-forensic overview",
               "path": "graphic-media/kondar-forensic/README.md",
-              "url": "https://github.com/dastardlyrat/workflows/blob/bb0313fbd81bae7745bbc4b3f8ae2e39c1cc663d/graphic-media/kondar-forensic/README.md"
+              "url": "https://github.com/dastardlyrat/workflows/blob/bb0313fbd81bae7745bbc4b3f8ae2e39c1cc663d/graphic-media/kondar-forensic/README.md",
+              "raw_text_url": "https://raw.githubusercontent.com/dastardlyrat/workflows/bb0313fbd81bae7745bbc4b3f8ae2e39c1cc663d/graphic-media/kondar-forensic/README.md",
+              "source_bytes": 11057
             }
           ],
           "areas": []
@@ -208,7 +246,9 @@
             {
               "title": "same-view-fidelity-workflow overview",
               "path": "graphic-media/same-view-fidelity-workflow/README.md",
-              "url": "https://github.com/dastardlyrat/workflows/blob/bb0313fbd81bae7745bbc4b3f8ae2e39c1cc663d/graphic-media/same-view-fidelity-workflow/README.md"
+              "url": "https://github.com/dastardlyrat/workflows/blob/bb0313fbd81bae7745bbc4b3f8ae2e39c1cc663d/graphic-media/same-view-fidelity-workflow/README.md",
+              "raw_text_url": "https://raw.githubusercontent.com/dastardlyrat/workflows/bb0313fbd81bae7745bbc4b3f8ae2e39c1cc663d/graphic-media/same-view-fidelity-workflow/README.md",
+              "source_bytes": 1825
             }
           ],
           "areas": []
@@ -223,7 +263,9 @@
         {
           "title": "Omnifact Reference v0.8.0",
           "path": "omnifact/README.md",
-          "url": "https://github.com/dastardlyrat/workflows/blob/bb0313fbd81bae7745bbc4b3f8ae2e39c1cc663d/omnifact/README.md"
+          "url": "https://github.com/dastardlyrat/workflows/blob/bb0313fbd81bae7745bbc4b3f8ae2e39c1cc663d/omnifact/README.md",
+          "raw_text_url": "https://raw.githubusercontent.com/dastardlyrat/workflows/bb0313fbd81bae7745bbc4b3f8ae2e39c1cc663d/omnifact/README.md",
+          "source_bytes": 9093
         }
       ],
       "areas": []
@@ -236,7 +278,9 @@
         {
           "title": "Knowledge Core Alpha 0.3.0a1",
           "path": "knowledge-core/README.md",
-          "url": "https://github.com/dastardlyrat/workflows/blob/bb0313fbd81bae7745bbc4b3f8ae2e39c1cc663d/knowledge-core/README.md"
+          "url": "https://github.com/dastardlyrat/workflows/blob/bb0313fbd81bae7745bbc4b3f8ae2e39c1cc663d/knowledge-core/README.md",
+          "raw_text_url": "https://raw.githubusercontent.com/dastardlyrat/workflows/bb0313fbd81bae7745bbc4b3f8ae2e39c1cc663d/knowledge-core/README.md",
+          "source_bytes": 3003
         }
       ],
       "areas": []
@@ -268,7 +312,9 @@
             {
               "title": "extraction overview",
               "path": "callable-registry/extraction/README.md",
-              "url": "https://github.com/dastardlyrat/workflows/blob/bb0313fbd81bae7745bbc4b3f8ae2e39c1cc663d/callable-registry/extraction/README.md"
+              "url": "https://github.com/dastardlyrat/workflows/blob/bb0313fbd81bae7745bbc4b3f8ae2e39c1cc663d/callable-registry/extraction/README.md",
+              "raw_text_url": "https://raw.githubusercontent.com/dastardlyrat/workflows/bb0313fbd81bae7745bbc4b3f8ae2e39c1cc663d/callable-registry/extraction/README.md",
+              "source_bytes": 2221
             }
           ],
           "areas": []
@@ -281,7 +327,9 @@
             {
               "title": "integration overview",
               "path": "callable-registry/integration/README.md",
-              "url": "https://github.com/dastardlyrat/workflows/blob/bb0313fbd81bae7745bbc4b3f8ae2e39c1cc663d/callable-registry/integration/README.md"
+              "url": "https://github.com/dastardlyrat/workflows/blob/bb0313fbd81bae7745bbc4b3f8ae2e39c1cc663d/callable-registry/integration/README.md",
+              "raw_text_url": "https://raw.githubusercontent.com/dastardlyrat/workflows/bb0313fbd81bae7745bbc4b3f8ae2e39c1cc663d/callable-registry/integration/README.md",
+              "source_bytes": 2150
             }
           ],
           "areas": []
@@ -296,7 +344,9 @@
         {
           "title": "data-acquisition overview",
           "path": "data-acquisition/README.md",
-          "url": "https://github.com/dastardlyrat/workflows/blob/bb0313fbd81bae7745bbc4b3f8ae2e39c1cc663d/data-acquisition/README.md"
+          "url": "https://github.com/dastardlyrat/workflows/blob/bb0313fbd81bae7745bbc4b3f8ae2e39c1cc663d/data-acquisition/README.md",
+          "raw_text_url": "https://raw.githubusercontent.com/dastardlyrat/workflows/bb0313fbd81bae7745bbc4b3f8ae2e39c1cc663d/data-acquisition/README.md",
+          "source_bytes": 2663
         }
       ],
       "areas": []
@@ -309,7 +359,9 @@
         {
           "title": "magecore-1.7 overview",
           "path": "magecore-1.7/README.md",
-          "url": "https://github.com/dastardlyrat/workflows/blob/bb0313fbd81bae7745bbc4b3f8ae2e39c1cc663d/magecore-1.7/README.md"
+          "url": "https://github.com/dastardlyrat/workflows/blob/bb0313fbd81bae7745bbc4b3f8ae2e39c1cc663d/magecore-1.7/README.md",
+          "raw_text_url": "https://raw.githubusercontent.com/dastardlyrat/workflows/bb0313fbd81bae7745bbc4b3f8ae2e39c1cc663d/magecore-1.7/README.md",
+          "source_bytes": 2448
         }
       ],
       "areas": []
@@ -322,7 +374,9 @@
         {
           "title": "project-guides overview",
           "path": "project-guides/README.md",
-          "url": "https://github.com/dastardlyrat/workflows/blob/bb0313fbd81bae7745bbc4b3f8ae2e39c1cc663d/project-guides/README.md"
+          "url": "https://github.com/dastardlyrat/workflows/blob/bb0313fbd81bae7745bbc4b3f8ae2e39c1cc663d/project-guides/README.md",
+          "raw_text_url": "https://raw.githubusercontent.com/dastardlyrat/workflows/bb0313fbd81bae7745bbc4b3f8ae2e39c1cc663d/project-guides/README.md",
+          "source_bytes": 1602
         }
       ],
       "areas": []
@@ -335,7 +389,9 @@
         {
           "title": "three-structure-generative-build overview",
           "path": "three-structure-generative-build/README.md",
-          "url": "https://github.com/dastardlyrat/workflows/blob/bb0313fbd81bae7745bbc4b3f8ae2e39c1cc663d/three-structure-generative-build/README.md"
+          "url": "https://github.com/dastardlyrat/workflows/blob/bb0313fbd81bae7745bbc4b3f8ae2e39c1cc663d/three-structure-generative-build/README.md",
+          "raw_text_url": "https://raw.githubusercontent.com/dastardlyrat/workflows/bb0313fbd81bae7745bbc4b3f8ae2e39c1cc663d/three-structure-generative-build/README.md",
+          "source_bytes": 4348
         }
       ],
       "areas": [
@@ -347,7 +403,9 @@
             {
               "title": "100_SCAFFOLD overview",
               "path": "three-structure-generative-build/100_SCAFFOLD/README.md",
-              "url": "https://github.com/dastardlyrat/workflows/blob/bb0313fbd81bae7745bbc4b3f8ae2e39c1cc663d/three-structure-generative-build/100_SCAFFOLD/README.md"
+              "url": "https://github.com/dastardlyrat/workflows/blob/bb0313fbd81bae7745bbc4b3f8ae2e39c1cc663d/three-structure-generative-build/100_SCAFFOLD/README.md",
+              "raw_text_url": "https://raw.githubusercontent.com/dastardlyrat/workflows/bb0313fbd81bae7745bbc4b3f8ae2e39c1cc663d/three-structure-generative-build/100_SCAFFOLD/README.md",
+              "source_bytes": 1859
             }
           ],
           "areas": []
@@ -360,7 +418,9 @@
             {
               "title": "200_SHADOW overview",
               "path": "three-structure-generative-build/200_SHADOW/README.md",
-              "url": "https://github.com/dastardlyrat/workflows/blob/bb0313fbd81bae7745bbc4b3f8ae2e39c1cc663d/three-structure-generative-build/200_SHADOW/README.md"
+              "url": "https://github.com/dastardlyrat/workflows/blob/bb0313fbd81bae7745bbc4b3f8ae2e39c1cc663d/three-structure-generative-build/200_SHADOW/README.md",
+              "raw_text_url": "https://raw.githubusercontent.com/dastardlyrat/workflows/bb0313fbd81bae7745bbc4b3f8ae2e39c1cc663d/three-structure-generative-build/200_SHADOW/README.md",
+              "source_bytes": 1855
             }
           ],
           "areas": []
@@ -373,12 +433,15 @@
             {
               "title": "300_BUILDING overview",
               "path": "three-structure-generative-build/300_BUILDING/README.md",
-              "url": "https://github.com/dastardlyrat/workflows/blob/bb0313fbd81bae7745bbc4b3f8ae2e39c1cc663d/three-structure-generative-build/300_BUILDING/README.md"
+              "url": "https://github.com/dastardlyrat/workflows/blob/bb0313fbd81bae7745bbc4b3f8ae2e39c1cc663d/three-structure-generative-build/300_BUILDING/README.md",
+              "raw_text_url": "https://raw.githubusercontent.com/dastardlyrat/workflows/bb0313fbd81bae7745bbc4b3f8ae2e39c1cc663d/three-structure-generative-build/300_BUILDING/README.md",
+              "source_bytes": 1880
             }
           ],
           "areas": []
         }
       ]
     }
-  ]
+  ],
+  "compact_map_url": "https://dastardlyrat.github.io/repositories/workflows/compact/index.json"
 }

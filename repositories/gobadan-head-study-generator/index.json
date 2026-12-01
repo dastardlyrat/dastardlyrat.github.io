@@ -10,7 +10,9 @@
     {
       "title": "Source studies and usage boundaries",
       "path": "README.md",
-      "url": "https://github.com/dastardlyrat/gobadan-head-study-generator/blob/2b4de1c9197c1c040c4395b073c2dd032081c6fb/README.md"
+      "url": "https://github.com/dastardlyrat/gobadan-head-study-generator/blob/2b4de1c9197c1c040c4395b073c2dd032081c6fb/README.md",
+      "raw_text_url": "https://raw.githubusercontent.com/dastardlyrat/gobadan-head-study-generator/2b4de1c9197c1c040c4395b073c2dd032081c6fb/README.md",
+      "source_bytes": 4740
     }
   ],
   "areas": [
@@ -22,7 +24,9 @@
         {
           "title": "initial overview",
           "path": "initial/README.md",
-          "url": "https://github.com/dastardlyrat/gobadan-head-study-generator/blob/2b4de1c9197c1c040c4395b073c2dd032081c6fb/initial/README.md"
+          "url": "https://github.com/dastardlyrat/gobadan-head-study-generator/blob/2b4de1c9197c1c040c4395b073c2dd032081c6fb/initial/README.md",
+          "raw_text_url": "https://raw.githubusercontent.com/dastardlyrat/gobadan-head-study-generator/2b4de1c9197c1c040c4395b073c2dd032081c6fb/initial/README.md",
+          "source_bytes": 976
         }
       ],
       "areas": []
@@ -35,7 +39,9 @@
         {
           "title": "continuation overview",
           "path": "continuation/README.md",
-          "url": "https://github.com/dastardlyrat/gobadan-head-study-generator/blob/2b4de1c9197c1c040c4395b073c2dd032081c6fb/continuation/README.md"
+          "url": "https://github.com/dastardlyrat/gobadan-head-study-generator/blob/2b4de1c9197c1c040c4395b073c2dd032081c6fb/continuation/README.md",
+          "raw_text_url": "https://raw.githubusercontent.com/dastardlyrat/gobadan-head-study-generator/2b4de1c9197c1c040c4395b073c2dd032081c6fb/continuation/README.md",
+          "source_bytes": 1150
         }
       ],
       "areas": []

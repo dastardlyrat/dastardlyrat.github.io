@@ -10,7 +10,9 @@
     {
       "title": "Workspace overview",
       "path": "README.md",
-      "url": "https://github.com/dastardlyrat/m.A.R.S.-Persistent-Tool-less-Amorphous-Workspace/blob/286a373d5cd8fd6e7ae4f38eb538c386f0a08377/README.md"
+      "url": "https://github.com/dastardlyrat/m.A.R.S.-Persistent-Tool-less-Amorphous-Workspace/blob/286a373d5cd8fd6e7ae4f38eb538c386f0a08377/README.md",
+      "raw_text_url": "https://raw.githubusercontent.com/dastardlyrat/m.A.R.S.-Persistent-Tool-less-Amorphous-Workspace/286a373d5cd8fd6e7ae4f38eb538c386f0a08377/README.md",
+      "source_bytes": 7028
     }
   ],
   "areas": [
@@ -36,7 +38,9 @@
         {
           "title": "Error-and-lesson registry proposal",
           "path": "resources/EXTERNAL_ERROR_LESSON_REGISTRY.md",
-          "url": "https://github.com/dastardlyrat/m.A.R.S.-Persistent-Tool-less-Amorphous-Workspace/blob/286a373d5cd8fd6e7ae4f38eb538c386f0a08377/resources/EXTERNAL_ERROR_LESSON_REGISTRY.md"
+          "url": "https://github.com/dastardlyrat/m.A.R.S.-Persistent-Tool-less-Amorphous-Workspace/blob/286a373d5cd8fd6e7ae4f38eb538c386f0a08377/resources/EXTERNAL_ERROR_LESSON_REGISTRY.md",
+          "raw_text_url": "https://raw.githubusercontent.com/dastardlyrat/m.A.R.S.-Persistent-Tool-less-Amorphous-Workspace/286a373d5cd8fd6e7ae4f38eb538c386f0a08377/resources/EXTERNAL_ERROR_LESSON_REGISTRY.md",
+          "source_bytes": 11883
         }
       ],
       "areas": []

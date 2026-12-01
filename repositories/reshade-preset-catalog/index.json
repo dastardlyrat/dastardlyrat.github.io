@@ -10,12 +10,16 @@
     {
       "title": "Overview",
       "path": "README.md",
-      "url": "https://github.com/dastardlyrat/reshade-preset-catalog/blob/42972196723b5545c4060e2be10300998d8783fb/README.md"
+      "url": "https://github.com/dastardlyrat/reshade-preset-catalog/blob/42972196723b5545c4060e2be10300998d8783fb/README.md",
+      "raw_text_url": "https://raw.githubusercontent.com/dastardlyrat/reshade-preset-catalog/42972196723b5545c4060e2be10300998d8783fb/README.md",
+      "source_bytes": 1439
     },
     {
       "title": "Preset catalog",
       "path": "Catalog.md",
-      "url": "https://github.com/dastardlyrat/reshade-preset-catalog/blob/42972196723b5545c4060e2be10300998d8783fb/Catalog.md"
+      "url": "https://github.com/dastardlyrat/reshade-preset-catalog/blob/42972196723b5545c4060e2be10300998d8783fb/Catalog.md",
+      "raw_text_url": "https://raw.githubusercontent.com/dastardlyrat/reshade-preset-catalog/42972196723b5545c4060e2be10300998d8783fb/Catalog.md",
+      "source_bytes": 54300
     }
   ],
   "areas": []

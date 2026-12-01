@@ -1,0 +1,121 @@
+{
+  "schema": "repository-navigation-page/1",
+  "repository": "dastardlyrat/workflows",
+  "revision": "bb0313fbd81bae7745bbc4b3f8ae2e39c1cc663d",
+  "page": 3,
+  "mode": "REFERENCE_ONLY",
+  "areas": [
+    {
+      "path": "callable-registry/integration",
+      "entries": [
+        {
+          "title": "integration overview",
+          "path": "callable-registry/integration/README.md",
+          "url": "https://github.com/dastardlyrat/workflows/blob/bb0313fbd81bae7745bbc4b3f8ae2e39c1cc663d/callable-registry/integration/README.md",
+          "raw_text_url": "https://raw.githubusercontent.com/dastardlyrat/workflows/bb0313fbd81bae7745bbc4b3f8ae2e39c1cc663d/callable-registry/integration/README.md",
+          "source_bytes": 2150
+        }
+      ],
+      "name": "integration",
+      "browse_url": "https://github.com/dastardlyrat/workflows/tree/bb0313fbd81bae7745bbc4b3f8ae2e39c1cc663d/callable-registry/integration"
+    },
+    {
+      "path": "data-acquisition",
+      "entries": [
+        {
+          "title": "data-acquisition overview",
+          "path": "data-acquisition/README.md",
+          "url": "https://github.com/dastardlyrat/workflows/blob/bb0313fbd81bae7745bbc4b3f8ae2e39c1cc663d/data-acquisition/README.md",
+          "raw_text_url": "https://raw.githubusercontent.com/dastardlyrat/workflows/bb0313fbd81bae7745bbc4b3f8ae2e39c1cc663d/data-acquisition/README.md",
+          "source_bytes": 2663
+        }
+      ],
+      "name": "data-acquisition",
+      "browse_url": "https://github.com/dastardlyrat/workflows/tree/bb0313fbd81bae7745bbc4b3f8ae2e39c1cc663d/data-acquisition"
+    },
+    {
+      "path": "magecore-1.7",
+      "entries": [
+        {
+          "title": "magecore-1.7 overview",
+          "path": "magecore-1.7/README.md",
+          "url": "https://github.com/dastardlyrat/workflows/blob/bb0313fbd81bae7745bbc4b3f8ae2e39c1cc663d/magecore-1.7/README.md",
+          "raw_text_url": "https://raw.githubusercontent.com/dastardlyrat/workflows/bb0313fbd81bae7745bbc4b3f8ae2e39c1cc663d/magecore-1.7/README.md",
+          "source_bytes": 2448
+        }
+      ],
+      "name": "magecore-1.7",
+      "browse_url": "https://github.com/dastardlyrat/workflows/tree/bb0313fbd81bae7745bbc4b3f8ae2e39c1cc663d/magecore-1.7"
+    },
+    {
+      "path": "project-guides",
+      "entries": [
+        {
+          "title": "project-guides overview",
+          "path": "project-guides/README.md",
+          "url": "https://github.com/dastardlyrat/workflows/blob/bb0313fbd81bae7745bbc4b3f8ae2e39c1cc663d/project-guides/README.md",
+          "raw_text_url": "https://raw.githubusercontent.com/dastardlyrat/workflows/bb0313fbd81bae7745bbc4b3f8ae2e39c1cc663d/project-guides/README.md",
+          "source_bytes": 1602
+        }
+      ],
+      "name": "project-guides",
+      "browse_url": "https://github.com/dastardlyrat/workflows/tree/bb0313fbd81bae7745bbc4b3f8ae2e39c1cc663d/project-guides"
+    },
+    {
+      "path": "three-structure-generative-build",
+      "entries": [
+        {
+          "title": "three-structure-generative-build overview",
+          "path": "three-structure-generative-build/README.md",
+          "url": "https://github.com/dastardlyrat/workflows/blob/bb0313fbd81bae7745bbc4b3f8ae2e39c1cc663d/three-structure-generative-build/README.md",
+          "raw_text_url": "https://raw.githubusercontent.com/dastardlyrat/workflows/bb0313fbd81bae7745bbc4b3f8ae2e39c1cc663d/three-structure-generative-build/README.md",
+          "source_bytes": 4348
+        }
+      ],
+      "name": "three-structure-generative-build",
+      "browse_url": "https://github.com/dastardlyrat/workflows/tree/bb0313fbd81bae7745bbc4b3f8ae2e39c1cc663d/three-structure-generative-build"
+    },
+    {
+      "path": "three-structure-generative-build/100_SCAFFOLD",
+      "entries": [
+        {
+          "title": "100_SCAFFOLD overview",
+          "path": "three-structure-generative-build/100_SCAFFOLD/README.md",
+          "url": "https://github.com/dastardlyrat/workflows/blob/bb0313fbd81bae7745bbc4b3f8ae2e39c1cc663d/three-structure-generative-build/100_SCAFFOLD/README.md",
+          "raw_text_url": "https://raw.githubusercontent.com/dastardlyrat/workflows/bb0313fbd81bae7745bbc4b3f8ae2e39c1cc663d/three-structure-generative-build/100_SCAFFOLD/README.md",
+          "source_bytes": 1859
+        }
+      ],
+      "name": "100_SCAFFOLD",
+      "browse_url": "https://github.com/dastardlyrat/workflows/tree/bb0313fbd81bae7745bbc4b3f8ae2e39c1cc663d/three-structure-generative-build/100_SCAFFOLD"
+    },
+    {
+      "path": "three-structure-generative-build/200_SHADOW",
+      "entries": [
+        {
+          "title": "200_SHADOW overview",
+          "path": "three-structure-generative-build/200_SHADOW/README.md",
+          "url": "https://github.com/dastardlyrat/workflows/blob/bb0313fbd81bae7745bbc4b3f8ae2e39c1cc663d/three-structure-generative-build/200_SHADOW/README.md",
+          "raw_text_url": "https://raw.githubusercontent.com/dastardlyrat/workflows/bb0313fbd81bae7745bbc4b3f8ae2e39c1cc663d/three-structure-generative-build/200_SHADOW/README.md",
+          "source_bytes": 1855
+        }
+      ],
+      "name": "200_SHADOW",
+      "browse_url": "https://github.com/dastardlyrat/workflows/tree/bb0313fbd81bae7745bbc4b3f8ae2e39c1cc663d/three-structure-generative-build/200_SHADOW"
+    },
+    {
+      "path": "three-structure-generative-build/300_BUILDING",
+      "entries": [
+        {
+          "title": "300_BUILDING overview",
+          "path": "three-structure-generative-build/300_BUILDING/README.md",
+          "url": "https://github.com/dastardlyrat/workflows/blob/bb0313fbd81bae7745bbc4b3f8ae2e39c1cc663d/three-structure-generative-build/300_BUILDING/README.md",
+          "raw_text_url": "https://raw.githubusercontent.com/dastardlyrat/workflows/bb0313fbd81bae7745bbc4b3f8ae2e39c1cc663d/three-structure-generative-build/300_BUILDING/README.md",
+          "source_bytes": 1880
+        }
+      ],
+      "name": "300_BUILDING",
+      "browse_url": "https://github.com/dastardlyrat/workflows/tree/bb0313fbd81bae7745bbc4b3f8ae2e39c1cc663d/three-structure-generative-build/300_BUILDING"
+    }
+  ]
+}

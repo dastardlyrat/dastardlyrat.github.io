@@ -10,17 +10,23 @@
     {
       "title": "Project overview",
       "path": "README.md",
-      "url": "https://github.com/dastardlyrat/windows-privacy-set-and-audit/blob/eae13167d213cc5d7522e530de494538994409ea/README.md"
+      "url": "https://github.com/dastardlyrat/windows-privacy-set-and-audit/blob/eae13167d213cc5d7522e530de494538994409ea/README.md",
+      "raw_text_url": "https://raw.githubusercontent.com/dastardlyrat/windows-privacy-set-and-audit/eae13167d213cc5d7522e530de494538994409ea/README.md",
+      "source_bytes": 5492
     },
     {
       "title": "Validation and release checklist",
       "path": "PUBLIC_RELEASE_CHECKLIST.md",
-      "url": "https://github.com/dastardlyrat/windows-privacy-set-and-audit/blob/eae13167d213cc5d7522e530de494538994409ea/PUBLIC_RELEASE_CHECKLIST.md"
+      "url": "https://github.com/dastardlyrat/windows-privacy-set-and-audit/blob/eae13167d213cc5d7522e530de494538994409ea/PUBLIC_RELEASE_CHECKLIST.md",
+      "raw_text_url": "https://raw.githubusercontent.com/dastardlyrat/windows-privacy-set-and-audit/eae13167d213cc5d7522e530de494538994409ea/PUBLIC_RELEASE_CHECKLIST.md",
+      "source_bytes": 1369
     },
     {
       "title": "License status",
       "path": "LICENSE_STATUS.md",
-      "url": "https://github.com/dastardlyrat/windows-privacy-set-and-audit/blob/eae13167d213cc5d7522e530de494538994409ea/LICENSE_STATUS.md"
+      "url": "https://github.com/dastardlyrat/windows-privacy-set-and-audit/blob/eae13167d213cc5d7522e530de494538994409ea/LICENSE_STATUS.md",
+      "raw_text_url": "https://raw.githubusercontent.com/dastardlyrat/windows-privacy-set-and-audit/eae13167d213cc5d7522e530de494538994409ea/LICENSE_STATUS.md",
+      "source_bytes": 488
     }
   ],
   "areas": []

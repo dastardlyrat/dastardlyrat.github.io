@@ -10,7 +10,9 @@
     {
       "title": "Project overview",
       "path": "README.md",
-      "url": "https://github.com/dastardlyrat/multiplex/blob/280872ad9bce40c0cb23db4502ce9524524e37c7/README.md"
+      "url": "https://github.com/dastardlyrat/multiplex/blob/280872ad9bce40c0cb23db4502ce9524524e37c7/README.md",
+      "raw_text_url": "https://raw.githubusercontent.com/dastardlyrat/multiplex/280872ad9bce40c0cb23db4502ce9524524e37c7/README.md",
+      "source_bytes": 21091
     }
   ],
   "areas": [
@@ -22,7 +24,9 @@
         {
           "title": "Extension installation",
           "path": "release-extension/README.md",
-          "url": "https://github.com/dastardlyrat/multiplex/blob/280872ad9bce40c0cb23db4502ce9524524e37c7/release-extension/README.md"
+          "url": "https://github.com/dastardlyrat/multiplex/blob/280872ad9bce40c0cb23db4502ce9524524e37c7/release-extension/README.md",
+          "raw_text_url": "https://raw.githubusercontent.com/dastardlyrat/multiplex/280872ad9bce40c0cb23db4502ce9524524e37c7/release-extension/README.md",
+          "source_bytes": 3527
         }
       ],
       "areas": []

@@ -10,7 +10,9 @@
     {
       "title": "Core overview, processing and controls",
       "path": "README.md",
-      "url": "https://github.com/dastardlyrat/lazara/blob/f9bd52ea438f69235bf25265b60dd83dd6e17935/README.md"
+      "url": "https://github.com/dastardlyrat/lazara/blob/f9bd52ea438f69235bf25265b60dd83dd6e17935/README.md",
+      "raw_text_url": "https://raw.githubusercontent.com/dastardlyrat/lazara/f9bd52ea438f69235bf25265b60dd83dd6e17935/README.md",
+      "source_bytes": 10458
     }
   ],
   "areas": [
@@ -22,7 +24,9 @@
         {
           "title": "Recorded validation and live-test limits",
           "path": "docs/VALIDATION.md",
-          "url": "https://github.com/dastardlyrat/lazara/blob/f9bd52ea438f69235bf25265b60dd83dd6e17935/docs/VALIDATION.md"
+          "url": "https://github.com/dastardlyrat/lazara/blob/f9bd52ea438f69235bf25265b60dd83dd6e17935/docs/VALIDATION.md",
+          "raw_text_url": "https://raw.githubusercontent.com/dastardlyrat/lazara/f9bd52ea438f69235bf25265b60dd83dd6e17935/docs/VALIDATION.md",
+          "source_bytes": 10181
         }
       ],
       "areas": []

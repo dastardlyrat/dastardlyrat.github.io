@@ -1,0 +1,28 @@
+{
+  "schema": "repository-navigation-map/1",
+  "repository": "dastardlyrat/reshade-preset-catalog",
+  "repository_url": "https://github.com/dastardlyrat/reshade-preset-catalog",
+  "revision": "42972196723b5545c4060e2be10300998d8783fb",
+  "branch": "main",
+  "mode": "REFERENCE_ONLY",
+  "coverage": "Selected public entry points grouped by their real repository directories. A map is not an exhaustive file inventory or permission to execute.",
+  "entries": [
+    {
+      "title": "Overview",
+      "path": "README.md",
+      "url": "https://github.com/dastardlyrat/reshade-preset-catalog/blob/42972196723b5545c4060e2be10300998d8783fb/README.md",
+      "raw_text_url": "https://raw.githubusercontent.com/dastardlyrat/reshade-preset-catalog/42972196723b5545c4060e2be10300998d8783fb/README.md",
+      "source_bytes": 1439,
+      "source_sha256": "2c2faf662178829fc6779802f379d9f474676612bf49691836c2dccfd53406cd"
+    },
+    {
+      "title": "Preset catalog",
+      "path": "Catalog.md",
+      "url": "https://github.com/dastardlyrat/reshade-preset-catalog/blob/42972196723b5545c4060e2be10300998d8783fb/Catalog.md",
+      "raw_text_url": "https://raw.githubusercontent.com/dastardlyrat/reshade-preset-catalog/42972196723b5545c4060e2be10300998d8783fb/Catalog.md",
+      "source_bytes": 54300,
+      "source_sha256": "b189bfefa58340eb193e051f0b8386c30b6bf4a5b574c88970efb47100adb74d"
+    }
+  ],
+  "areas": []
+}

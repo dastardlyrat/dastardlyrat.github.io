@@ -1,0 +1,20 @@
+{
+  "schema": "repository-navigation-map/1",
+  "repository": "dastardlyrat/LatticeSecurityDashboard",
+  "repository_url": "https://github.com/dastardlyrat/LatticeSecurityDashboard",
+  "revision": "fdd9e846fed928e8a4be04b2e61558ae26df1d5c",
+  "branch": "main",
+  "mode": "REFERENCE_ONLY",
+  "coverage": "Selected public entry points grouped by their real repository directories. A map is not an exhaustive file inventory or permission to execute.",
+  "entries": [
+    {
+      "title": "Project overview and privacy",
+      "path": "README.md",
+      "url": "https://github.com/dastardlyrat/LatticeSecurityDashboard/blob/fdd9e846fed928e8a4be04b2e61558ae26df1d5c/README.md",
+      "raw_text_url": "https://raw.githubusercontent.com/dastardlyrat/LatticeSecurityDashboard/fdd9e846fed928e8a4be04b2e61558ae26df1d5c/README.md",
+      "source_bytes": 15287,
+      "source_sha256": "c031f914050238ebc4beb289f8620a1dc7e6c57e230ae0a75290970785828ece"
+    }
+  ],
+  "areas": []
+}

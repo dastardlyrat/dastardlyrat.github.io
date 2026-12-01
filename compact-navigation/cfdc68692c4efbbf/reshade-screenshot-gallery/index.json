@@ -1,0 +1,45 @@
+{
+  "schema": "repository-navigation-map/1",
+  "repository": "dastardlyrat/reshade-screenshot-gallery",
+  "repository_url": "https://github.com/dastardlyrat/reshade-screenshot-gallery",
+  "revision": "5918257694e5c38c3394f84b3ba4181e40440ef0",
+  "branch": "main",
+  "mode": "REFERENCE_ONLY",
+  "coverage": "Selected public entry points grouped by their real repository directories. A map is not an exhaustive file inventory or permission to execute.",
+  "entries": [
+    {
+      "title": "Gallery overview",
+      "path": "README.md",
+      "url": "https://github.com/dastardlyrat/reshade-screenshot-gallery/blob/5918257694e5c38c3394f84b3ba4181e40440ef0/README.md",
+      "raw_text_url": "https://raw.githubusercontent.com/dastardlyrat/reshade-screenshot-gallery/5918257694e5c38c3394f84b3ba4181e40440ef0/README.md",
+      "source_bytes": 2346,
+      "source_sha256": "0fd5714729ba6121dd07b397042b432a09b0cc8d58c78d70d34de1e4ba5fc33b"
+    },
+    {
+      "title": "Image catalog",
+      "path": "CATALOG.md",
+      "url": "https://github.com/dastardlyrat/reshade-screenshot-gallery/blob/5918257694e5c38c3394f84b3ba4181e40440ef0/CATALOG.md",
+      "raw_text_url": "https://raw.githubusercontent.com/dastardlyrat/reshade-screenshot-gallery/5918257694e5c38c3394f84b3ba4181e40440ef0/CATALOG.md",
+      "source_bytes": 16586,
+      "source_sha256": "4d91925c4f98d0addaef3fd9444ff8afb91377bb8b24eb1ee01fd0953a041877"
+    }
+  ],
+  "areas": [
+    {
+      "name": "metadata",
+      "path": "metadata",
+      "browse_url": "https://github.com/dastardlyrat/reshade-screenshot-gallery/tree/5918257694e5c38c3394f84b3ba4181e40440ef0/metadata",
+      "entries": [
+        {
+          "title": "Structured screenshot metadata",
+          "path": "metadata/screenshots.json",
+          "url": "https://github.com/dastardlyrat/reshade-screenshot-gallery/blob/5918257694e5c38c3394f84b3ba4181e40440ef0/metadata/screenshots.json",
+          "raw_json_url": "https://raw.githubusercontent.com/dastardlyrat/reshade-screenshot-gallery/5918257694e5c38c3394f84b3ba4181e40440ef0/metadata/screenshots.json",
+          "source_bytes": 33250,
+          "source_sha256": "ce8d621847789ce69c107675c4951e50b6b3fff6f44da69e7178d6a84b56141a"
+        }
+      ],
+      "areas": []
+    }
+  ]
+}

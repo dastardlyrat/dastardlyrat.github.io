@@ -1,0 +1,42 @@
+{
+  "schema": "repository-navigation-map/1",
+  "repository": "dastardlyrat/modular-recursive-plugin-pipeline",
+  "repository_url": "https://github.com/dastardlyrat/modular-recursive-plugin-pipeline",
+  "revision": "3edd70485007d1b5456fc8f93ffd04cd508fe4ac",
+  "branch": "main",
+  "mode": "REFERENCE_ONLY",
+  "coverage": "Selected public entry points grouped by their real repository directories. A map is not an exhaustive file inventory or permission to execute.",
+  "entries": [
+    {
+      "title": "Project overview",
+      "path": "README.md",
+      "url": "https://github.com/dastardlyrat/modular-recursive-plugin-pipeline/blob/3edd70485007d1b5456fc8f93ffd04cd508fe4ac/README.md",
+      "raw_text_url": "https://raw.githubusercontent.com/dastardlyrat/modular-recursive-plugin-pipeline/3edd70485007d1b5456fc8f93ffd04cd508fe4ac/README.md",
+      "source_bytes": 8965,
+      "source_sha256": "f6ca4b02bbf205c5a947e2fa1431beb89ce555b3d2e4f13bf59c67cdc0768b68"
+    }
+  ],
+  "areas": [
+    {
+      "name": "source",
+      "path": "source",
+      "browse_url": "https://github.com/dastardlyrat/modular-recursive-plugin-pipeline/tree/3edd70485007d1b5456fc8f93ffd04cd508fe4ac/source",
+      "entries": [
+        {
+          "title": "Browser application",
+          "path": "source/index.html",
+          "url": "https://github.com/dastardlyrat/modular-recursive-plugin-pipeline/blob/3edd70485007d1b5456fc8f93ffd04cd508fe4ac/source/index.html"
+        },
+        {
+          "title": "Source guidance",
+          "path": "source/README.md",
+          "url": "https://github.com/dastardlyrat/modular-recursive-plugin-pipeline/blob/3edd70485007d1b5456fc8f93ffd04cd508fe4ac/source/README.md",
+          "raw_text_url": "https://raw.githubusercontent.com/dastardlyrat/modular-recursive-plugin-pipeline/3edd70485007d1b5456fc8f93ffd04cd508fe4ac/source/README.md",
+          "source_bytes": 12759,
+          "source_sha256": "4e969aed9cfb5224c246a0970029185e1ea862b0018118aa4b5de73df6e2a4f9"
+        }
+      ],
+      "areas": []
+    }
+  ]
+}

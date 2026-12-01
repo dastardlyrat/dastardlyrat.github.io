@@ -1,0 +1,45 @@
+{
+  "schema": "repository-navigation-map/1",
+  "repository": "dastardlyrat/OpenSurface-CameraObscura-GuidedDetail",
+  "repository_url": "https://github.com/dastardlyrat/OpenSurface-CameraObscura-GuidedDetail",
+  "revision": "70b8d84c9c70b09a6b78aafda759605ca461e21f",
+  "branch": "main",
+  "mode": "REFERENCE_ONLY",
+  "coverage": "Selected public entry points grouped by their real repository directories. A map is not an exhaustive file inventory or permission to execute.",
+  "entries": [
+    {
+      "title": "Project overview",
+      "path": "README.md",
+      "url": "https://github.com/dastardlyrat/OpenSurface-CameraObscura-GuidedDetail/blob/70b8d84c9c70b09a6b78aafda759605ca461e21f/README.md",
+      "raw_text_url": "https://raw.githubusercontent.com/dastardlyrat/OpenSurface-CameraObscura-GuidedDetail/70b8d84c9c70b09a6b78aafda759605ca461e21f/README.md",
+      "source_bytes": 20948,
+      "source_sha256": "beff83c1925340405dfb694a50433275baf37e7039ae641d322af1b8421c4e49"
+    }
+  ],
+  "areas": [
+    {
+      "name": "docs",
+      "path": "docs",
+      "browse_url": "https://github.com/dastardlyrat/OpenSurface-CameraObscura-GuidedDetail/tree/70b8d84c9c70b09a6b78aafda759605ca461e21f/docs",
+      "entries": [],
+      "areas": [
+        {
+          "name": "images",
+          "path": "docs/images",
+          "browse_url": "https://github.com/dastardlyrat/OpenSurface-CameraObscura-GuidedDetail/tree/70b8d84c9c70b09a6b78aafda759605ca461e21f/docs/images",
+          "entries": [
+            {
+              "title": "Image provenance",
+              "path": "docs/images/README.md",
+              "url": "https://github.com/dastardlyrat/OpenSurface-CameraObscura-GuidedDetail/blob/70b8d84c9c70b09a6b78aafda759605ca461e21f/docs/images/README.md",
+              "raw_text_url": "https://raw.githubusercontent.com/dastardlyrat/OpenSurface-CameraObscura-GuidedDetail/70b8d84c9c70b09a6b78aafda759605ca461e21f/docs/images/README.md",
+              "source_bytes": 1574,
+              "source_sha256": "85c1eb96de56686a3f1fcf854d3309948b21bd24da740f06238368c316015c5b"
+            }
+          ],
+          "areas": []
+        }
+      ]
+    }
+  ]
+}

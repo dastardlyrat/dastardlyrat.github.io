@@ -1,0 +1,45 @@
+{
+  "schema": "repository-navigation-map/1",
+  "repository": "dastardlyrat/Lazara-Reshade-Revival-Package",
+  "repository_url": "https://github.com/dastardlyrat/Lazara-Reshade-Revival-Package",
+  "revision": "647168446ab91ca229e92fb99ada263b522de094",
+  "branch": "main",
+  "mode": "REFERENCE_ONLY",
+  "coverage": "Selected public entry points grouped by their real repository directories. A map is not an exhaustive file inventory or permission to execute.",
+  "entries": [
+    {
+      "title": "Project overview",
+      "path": "README.md",
+      "url": "https://github.com/dastardlyrat/Lazara-Reshade-Revival-Package/blob/647168446ab91ca229e92fb99ada263b522de094/README.md",
+      "raw_text_url": "https://raw.githubusercontent.com/dastardlyrat/Lazara-Reshade-Revival-Package/647168446ab91ca229e92fb99ada263b522de094/README.md",
+      "source_bytes": 17149,
+      "source_sha256": "2a8e2ba67a22a0161a8a61b3c75e254a7a9b253623592cdd31f5fefb21d5dbe3"
+    }
+  ],
+  "areas": [
+    {
+      "name": "docs",
+      "path": "docs",
+      "browse_url": "https://github.com/dastardlyrat/Lazara-Reshade-Revival-Package/tree/647168446ab91ca229e92fb99ada263b522de094/docs",
+      "entries": [],
+      "areas": [
+        {
+          "name": "images",
+          "path": "docs/images",
+          "browse_url": "https://github.com/dastardlyrat/Lazara-Reshade-Revival-Package/tree/647168446ab91ca229e92fb99ada263b522de094/docs/images",
+          "entries": [
+            {
+              "title": "Image evidence ledger",
+              "path": "docs/images/README.md",
+              "url": "https://github.com/dastardlyrat/Lazara-Reshade-Revival-Package/blob/647168446ab91ca229e92fb99ada263b522de094/docs/images/README.md",
+              "raw_text_url": "https://raw.githubusercontent.com/dastardlyrat/Lazara-Reshade-Revival-Package/647168446ab91ca229e92fb99ada263b522de094/docs/images/README.md",
+              "source_bytes": 5537,
+              "source_sha256": "ef1e0c75049f10a20a48b14a50cabe1eca8676df47230747f0d52bde3e35e008"
+            }
+          ],
+          "areas": []
+        }
+      ]
+    }
+  ]
+}

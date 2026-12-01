@@ -1,0 +1,36 @@
+{
+  "schema": "repository-navigation-map/1",
+  "repository": "dastardlyrat/windows-privacy-set-and-audit",
+  "repository_url": "https://github.com/dastardlyrat/windows-privacy-set-and-audit",
+  "revision": "eae13167d213cc5d7522e530de494538994409ea",
+  "branch": "main",
+  "mode": "REFERENCE_ONLY",
+  "coverage": "Selected public entry points grouped by their real repository directories. A map is not an exhaustive file inventory or permission to execute.",
+  "entries": [
+    {
+      "title": "Project overview",
+      "path": "README.md",
+      "url": "https://github.com/dastardlyrat/windows-privacy-set-and-audit/blob/eae13167d213cc5d7522e530de494538994409ea/README.md",
+      "raw_text_url": "https://raw.githubusercontent.com/dastardlyrat/windows-privacy-set-and-audit/eae13167d213cc5d7522e530de494538994409ea/README.md",
+      "source_bytes": 5492,
+      "source_sha256": "a9156e85dcd89b55e45bb2c944897a7ec23d7e6544f0405a8fe67931a85afe30"
+    },
+    {
+      "title": "Validation and release checklist",
+      "path": "PUBLIC_RELEASE_CHECKLIST.md",
+      "url": "https://github.com/dastardlyrat/windows-privacy-set-and-audit/blob/eae13167d213cc5d7522e530de494538994409ea/PUBLIC_RELEASE_CHECKLIST.md",
+      "raw_text_url": "https://raw.githubusercontent.com/dastardlyrat/windows-privacy-set-and-audit/eae13167d213cc5d7522e530de494538994409ea/PUBLIC_RELEASE_CHECKLIST.md",
+      "source_bytes": 1369,
+      "source_sha256": "e382b2ac522a54e0f26a88cd7b886b5696fae5ab7e9828b81ebcd55be1cd7b75"
+    },
+    {
+      "title": "License status",
+      "path": "LICENSE_STATUS.md",
+      "url": "https://github.com/dastardlyrat/windows-privacy-set-and-audit/blob/eae13167d213cc5d7522e530de494538994409ea/LICENSE_STATUS.md",
+      "raw_text_url": "https://raw.githubusercontent.com/dastardlyrat/windows-privacy-set-and-audit/eae13167d213cc5d7522e530de494538994409ea/LICENSE_STATUS.md",
+      "source_bytes": 488,
+      "source_sha256": "7c75dc40eef5720c8f639b7e8641dbde17797e3236d438f1ad81d1713a1458f8"
+    }
+  ],
+  "areas": []
+}

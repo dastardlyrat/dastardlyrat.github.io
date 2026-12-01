@@ -1,0 +1,61 @@
+{
+  "schema": "repository-navigation-map/1",
+  "repository": "dastardlyrat/multiplex",
+  "repository_url": "https://github.com/dastardlyrat/multiplex",
+  "revision": "280872ad9bce40c0cb23db4502ce9524524e37c7",
+  "branch": "main",
+  "mode": "REFERENCE_ONLY",
+  "coverage": "Selected public entry points grouped by their real repository directories. A map is not an exhaustive file inventory or permission to execute.",
+  "entries": [
+    {
+      "title": "Project overview",
+      "path": "README.md",
+      "url": "https://github.com/dastardlyrat/multiplex/blob/280872ad9bce40c0cb23db4502ce9524524e37c7/README.md",
+      "raw_text_url": "https://raw.githubusercontent.com/dastardlyrat/multiplex/280872ad9bce40c0cb23db4502ce9524524e37c7/README.md",
+      "source_bytes": 21091,
+      "source_sha256": "773d02fefe4f5fb84fa149725e76a2d30b1ac9be24eccdc57b9318943fe6cd58"
+    }
+  ],
+  "areas": [
+    {
+      "name": "release-extension",
+      "path": "release-extension",
+      "browse_url": "https://github.com/dastardlyrat/multiplex/tree/280872ad9bce40c0cb23db4502ce9524524e37c7/release-extension",
+      "entries": [
+        {
+          "title": "Extension installation",
+          "path": "release-extension/README.md",
+          "url": "https://github.com/dastardlyrat/multiplex/blob/280872ad9bce40c0cb23db4502ce9524524e37c7/release-extension/README.md",
+          "raw_text_url": "https://raw.githubusercontent.com/dastardlyrat/multiplex/280872ad9bce40c0cb23db4502ce9524524e37c7/release-extension/README.md",
+          "source_bytes": 3527,
+          "source_sha256": "0f598633127ffc961b2df2440483e02aeed55323791f2d8a74e8fe26b1461b36"
+        }
+      ],
+      "areas": []
+    },
+    {
+      "name": "lab",
+      "path": "lab",
+      "browse_url": "https://github.com/dastardlyrat/multiplex/tree/280872ad9bce40c0cb23db4502ce9524524e37c7/lab",
+      "entries": [],
+      "areas": [
+        {
+          "name": "firefox-extension",
+          "path": "lab/firefox-extension",
+          "browse_url": "https://github.com/dastardlyrat/multiplex/tree/280872ad9bce40c0cb23db4502ce9524524e37c7/lab/firefox-extension",
+          "entries": [
+            {
+              "title": "Firefox extension manifest",
+              "path": "lab/firefox-extension/manifest.json",
+              "url": "https://github.com/dastardlyrat/multiplex/blob/280872ad9bce40c0cb23db4502ce9524524e37c7/lab/firefox-extension/manifest.json",
+              "raw_json_url": "https://raw.githubusercontent.com/dastardlyrat/multiplex/280872ad9bce40c0cb23db4502ce9524524e37c7/lab/firefox-extension/manifest.json",
+              "source_bytes": 4918,
+              "source_sha256": "fec7c827e65f780e319f750f4798a6e22a32984eeca8838e02f3cd50031e5723"
+            }
+          ],
+          "areas": []
+        }
+      ]
+    }
+  ]
+}

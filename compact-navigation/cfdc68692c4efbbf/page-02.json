@@ -1,0 +1,68 @@
+{
+  "schema": "account-compact-navigation-page/1",
+  "owner": "dastardlyrat",
+  "page": 2,
+  "mode": "REFERENCE_ONLY",
+  "repositories": [
+    {
+      "repository": "dastardlyrat/dastardlyrat.github.io",
+      "revision": "cec047cfae35716d395eb18ad58715831e1e16c9",
+      "map_kind": "DIRECT",
+      "map": {
+        "url": "https://dastardlyrat.github.io/compact-navigation/cfdc68692c4efbbf/dastardlyrat.github.io/index.json",
+        "bytes": 3428,
+        "sha256": "3bb1625cf5002d3232ba0be305ba6c70e2a474ee337bb0527228793cd5dcffe7"
+      }
+    },
+    {
+      "repository": "dastardlyrat/lazara",
+      "revision": "f9bd52ea438f69235bf25265b60dd83dd6e17935",
+      "map_kind": "DIRECT",
+      "map": {
+        "url": "https://dastardlyrat.github.io/compact-navigation/cfdc68692c4efbbf/lazara/index.json",
+        "bytes": 1639,
+        "sha256": "70146704661053f3023ac8415556e1702d8f7d5bf4d9a625eb8af5469c03fc46"
+      }
+    },
+    {
+      "repository": "dastardlyrat/gobadan-head-study-generator",
+      "revision": "2b4de1c9197c1c040c4395b073c2dd032081c6fb",
+      "map_kind": "DIRECT",
+      "map": {
+        "url": "https://dastardlyrat.github.io/compact-navigation/cfdc68692c4efbbf/gobadan-head-study-generator/index.json",
+        "bytes": 2584,
+        "sha256": "a6d21d5479ca203a8e5f62127ef00166dc4fe20cfbfb34f2a013bcbd65ab8609"
+      }
+    },
+    {
+      "repository": "dastardlyrat/moradune-forensic-image-study",
+      "revision": "291681fa1d6c11a9a51a2c382d22234978be0fed",
+      "map_kind": "DIRECT",
+      "map": {
+        "url": "https://dastardlyrat.github.io/compact-navigation/cfdc68692c4efbbf/moradune-forensic-image-study/index.json",
+        "bytes": 1517,
+        "sha256": "b91cd2f1b5267e56c48a41be1729f5b6e4fab40d5238cca00154fb5d7e603179"
+      }
+    },
+    {
+      "repository": "dastardlyrat/workflows",
+      "revision": "bb0313fbd81bae7745bbc4b3f8ae2e39c1cc663d",
+      "map_kind": "PAGED",
+      "map": {
+        "url": "https://dastardlyrat.github.io/compact-navigation/cfdc68692c4efbbf/workflows/index.json",
+        "bytes": 2375,
+        "sha256": "b5b5363957918e16cf3299bb024de0ec1ff54f90fb9452036dbb0fac49e35bbb"
+      }
+    },
+    {
+      "repository": "dastardlyrat/windows-privacy-set-and-audit",
+      "revision": "eae13167d213cc5d7522e530de494538994409ea",
+      "map_kind": "DIRECT",
+      "map": {
+        "url": "https://dastardlyrat.github.io/compact-navigation/cfdc68692c4efbbf/windows-privacy-set-and-audit/index.json",
+        "bytes": 2024,
+        "sha256": "a49379017e40e90c9f1d4a2a75ae0624ce2d55e47f62d96d96c0fa029c2a6544"
+      }
+    }
+  ]
+}

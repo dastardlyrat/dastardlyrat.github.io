@@ -1,0 +1,198 @@
+{
+  "schema": "account-compact-navigation-page/1",
+  "owner": "dastardlyrat",
+  "page": 1,
+  "mode": "REFERENCE_ONLY",
+  "repositories": [
+    {
+      "repository": "dastardlyrat/ai-collaborator-self-profile",
+      "revision": "f24ac2ef32368527299d32a4ac317b7aaa39278d",
+      "map_kind": "DIRECT",
+      "map": {
+        "url": "https://dastardlyrat.github.io/compact-navigation/cfdc68692c4efbbf/ai-collaborator-self-profile/index.json",
+        "bytes": 3362,
+        "sha256": "2856216d1032a2521148903bdc8dad766cb23ede1b4e13bed33ca078a31abc89"
+      }
+    },
+    {
+      "repository": "dastardlyrat/ethical-and-intellectual-theory",
+      "revision": "b73d9e2c79315337c2e94738fac8bc5b9a8d4143",
+      "map_kind": "DIRECT",
+      "map": {
+        "url": "https://dastardlyrat.github.io/compact-navigation/cfdc68692c4efbbf/ethical-and-intellectual-theory/index.json",
+        "bytes": 3853,
+        "sha256": "7f42f1e030c0eed6c7a6a175cde3a479e675d9c3278d55f8f7c32529865fe4da"
+      }
+    },
+    {
+      "repository": "dastardlyrat/identity-atomic-cataloger",
+      "revision": "2c1fe9d8c7a4164cc1df9f842c253d073c555f25",
+      "map_kind": "DIRECT",
+      "map": {
+        "url": "https://dastardlyrat.github.io/compact-navigation/cfdc68692c4efbbf/identity-atomic-cataloger/index.json",
+        "bytes": 3764,
+        "sha256": "e1949851203f2d266fae7d30efeea87ba26fa3cd3da289cb6760d98019add234"
+      }
+    },
+    {
+      "repository": "dastardlyrat/m.A.R.S.-Persistent-Tool-less-Amorphous-Workspace",
+      "revision": "286a373d5cd8fd6e7ae4f38eb538c386f0a08377",
+      "map_kind": "DIRECT",
+      "map": {
+        "url": "https://dastardlyrat.github.io/compact-navigation/cfdc68692c4efbbf/m.a.r.s.-persistent-tool-less-amorphous-workspace/index.json",
+        "bytes": 2856,
+        "sha256": "1ec31533a97c4f0b023319d9c43a6e932ba5c7f8212d448531d77a4981d0b1e9"
+      }
+    },
+    {
+      "repository": "dastardlyrat/this-repository-machine-interface",
+      "revision": "76e3e4639c591877ba796c6f7b0cafdf32e676c6",
+      "map_kind": "DIRECT",
+      "map": {
+        "url": "https://dastardlyrat.github.io/compact-navigation/cfdc68692c4efbbf/this-repository-machine-interface/index.json",
+        "bytes": 6490,
+        "sha256": "2e18b4996410fbc78571b9074dff804eb95d5cf4a824bfb84c1cc936f5e839a5"
+      }
+    },
+    {
+      "repository": "dastardlyrat/lexicon-atlas",
+      "revision": "f12962e420149f477665d7eb6bc892ad62f18e59",
+      "map_kind": "DIRECT",
+      "map": {
+        "url": "https://dastardlyrat.github.io/compact-navigation/cfdc68692c4efbbf/lexicon-atlas/index.json",
+        "bytes": 3402,
+        "sha256": "af044574772a072ff8076305c70a03ddc717b99c880af3c9098ad869238491d7"
+      }
+    },
+    {
+      "repository": "dastardlyrat/modular-recursive-plugin-pipeline",
+      "revision": "3edd70485007d1b5456fc8f93ffd04cd508fe4ac",
+      "map_kind": "DIRECT",
+      "map": {
+        "url": "https://dastardlyrat.github.io/compact-navigation/cfdc68692c4efbbf/modular-recursive-plugin-pipeline/index.json",
+        "bytes": 2031,
+        "sha256": "320e0520c8952fd9b7f58e3dc2ff0359fe5aaeceab596f6c84f70990ac172703"
+      }
+    },
+    {
+      "repository": "dastardlyrat/multiplex",
+      "revision": "280872ad9bce40c0cb23db4502ce9524524e37c7",
+      "map_kind": "DIRECT",
+      "map": {
+        "url": "https://dastardlyrat.github.io/compact-navigation/cfdc68692c4efbbf/multiplex/index.json",
+        "bytes": 2789,
+        "sha256": "0355a997e826a2002d76a359d71da3bcfda7bad3aa94f083ac20ff00c5fa55c7"
+      }
+    },
+    {
+      "repository": "dastardlyrat/Lazara-Reshade-Revival-Package",
+      "revision": "647168446ab91ca229e92fb99ada263b522de094",
+      "map_kind": "DIRECT",
+      "map": {
+        "url": "https://dastardlyrat.github.io/compact-navigation/cfdc68692c4efbbf/lazara-reshade-revival-package/index.json",
+        "bytes": 2093,
+        "sha256": "1656304aab3560026ed980975f4aa29cafbdc20af0a588ec25bc055e59a98442"
+      }
+    },
+    {
+      "repository": "dastardlyrat/miXSR_hexer",
+      "revision": "02933336b636739578d88df3fd948a647f97e72a",
+      "map_kind": "DIRECT",
+      "map": {
+        "url": "https://dastardlyrat.github.io/compact-navigation/cfdc68692c4efbbf/mixsr_hexer/index.json",
+        "bytes": 1894,
+        "sha256": "ee7a75143e53649d5e40de1576a1e5bde7df6df0afba6ab02f15a87cffa4772b"
+      }
+    },
+    {
+      "repository": "dastardlyrat/Occult-Box",
+      "revision": "bbc29c97e033dd3f2d034e57556c162477c82999",
+      "map_kind": "DIRECT",
+      "map": {
+        "url": "https://dastardlyrat.github.io/compact-navigation/cfdc68692c4efbbf/occult-box/index.json",
+        "bytes": 3573,
+        "sha256": "ab2770cddb66ad041d597012273b7c01f5b0e04aa8467931605bea5787432863"
+      }
+    },
+    {
+      "repository": "dastardlyrat/OpenSurface-CameraObscura-GuidedDetail",
+      "revision": "70b8d84c9c70b09a6b78aafda759605ca461e21f",
+      "map_kind": "DIRECT",
+      "map": {
+        "url": "https://dastardlyrat.github.io/compact-navigation/cfdc68692c4efbbf/opensurface-cameraobscura-guideddetail/index.json",
+        "bytes": 2152,
+        "sha256": "1ec75053226d6ddbd849bd579979274793f02b7c927e5807a450dac29f869d5a"
+      }
+    },
+    {
+      "repository": "dastardlyrat/OpenSurface",
+      "revision": "9232e5aaba1e95b8c141e4fa8508fae2fcc428a6",
+      "map_kind": "DIRECT",
+      "map": {
+        "url": "https://dastardlyrat.github.io/compact-navigation/cfdc68692c4efbbf/opensurface/index.json",
+        "bytes": 7622,
+        "sha256": "e3df046bb1f42b192787ba0c7531456523655efcd372acd344005e4c71c7ebe9"
+      }
+    },
+    {
+      "repository": "dastardlyrat/reshade-preset-catalog",
+      "revision": "42972196723b5545c4060e2be10300998d8783fb",
+      "map_kind": "DIRECT",
+      "map": {
+        "url": "https://dastardlyrat.github.io/compact-navigation/cfdc68692c4efbbf/reshade-preset-catalog/index.json",
+        "bytes": 1405,
+        "sha256": "f1c73fbe55c38f4001f48a36b75e17c4f9d63684fba16f2bb382d9e6cd72c91e"
+      }
+    },
+    {
+      "repository": "dastardlyrat/reshade-screenshot-gallery",
+      "revision": "5918257694e5c38c3394f84b3ba4181e40440ef0",
+      "map_kind": "DIRECT",
+      "map": {
+        "url": "https://dastardlyrat.github.io/compact-navigation/cfdc68692c4efbbf/reshade-screenshot-gallery/index.json",
+        "bytes": 2254,
+        "sha256": "10d95411f174b2e4884b1ce7a0ab6422bdb50c45052e3332e55d7486ca951220"
+      }
+    },
+    {
+      "repository": "dastardlyrat/LatticeSecurityDashboard",
+      "revision": "fdd9e846fed928e8a4be04b2e61558ae26df1d5c",
+      "map_kind": "DIRECT",
+      "map": {
+        "url": "https://dastardlyrat.github.io/compact-navigation/cfdc68692c4efbbf/latticesecuritydashboard/index.json",
+        "bytes": 966,
+        "sha256": "644d6aac16cbc08fd048cdaf350e1963f166ab3086bcbb042ede96ca5899cc53"
+      }
+    },
+    {
+      "repository": "dastardlyrat/WindowsFirewallDashboard",
+      "revision": "f5682c228454002689ee8772b94cde2d7f85002f",
+      "map_kind": "DIRECT",
+      "map": {
+        "url": "https://dastardlyrat.github.io/compact-navigation/cfdc68692c4efbbf/windowsfirewalldashboard/index.json",
+        "bytes": 1164,
+        "sha256": "458eb2182b9e739fd2e6225d527ecfbcd1613e41a26a31d212dff55c467a377b"
+      }
+    },
+    {
+      "repository": "dastardlyrat/WindowsPowerPlanExplorer",
+      "revision": "195922ae08d848e6a73944c7feff1be95b359381",
+      "map_kind": "DIRECT",
+      "map": {
+        "url": "https://dastardlyrat.github.io/compact-navigation/cfdc68692c4efbbf/windowspowerplanexplorer/index.json",
+        "bytes": 2003,
+        "sha256": "2c1917f578f9dcd19994a8e6d74052e6cd0dc6443b38635bb8d78501ee46ac7f"
+      }
+    },
+    {
+      "repository": "dastardlyrat/WindowsSecuritySettingsExplorer",
+      "revision": "a4578b0432047728a3de5bc9d85bbc35c4ac0ebd",
+      "map_kind": "DIRECT",
+      "map": {
+        "url": "https://dastardlyrat.github.io/compact-navigation/cfdc68692c4efbbf/windowssecuritysettingsexplorer/index.json",
+        "bytes": 1982,
+        "sha256": "9c608f6b4a88caad8013c856b1aff955b66d180c61d4f10b2cc0335ac2072b61"
+      }
+    }
+  ]
+}

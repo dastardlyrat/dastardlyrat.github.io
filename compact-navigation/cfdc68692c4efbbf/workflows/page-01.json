@@ -1,0 +1,144 @@
+{
+  "schema": "repository-navigation-page/1",
+  "repository": "dastardlyrat/workflows",
+  "revision": "bb0313fbd81bae7745bbc4b3f8ae2e39c1cc663d",
+  "page": 1,
+  "mode": "REFERENCE_ONLY",
+  "areas": [
+    {
+      "path": "",
+      "entries": [
+        {
+          "title": "Workflow and download directory",
+          "path": "README.md",
+          "url": "https://github.com/dastardlyrat/workflows/blob/bb0313fbd81bae7745bbc4b3f8ae2e39c1cc663d/README.md",
+          "raw_text_url": "https://raw.githubusercontent.com/dastardlyrat/workflows/bb0313fbd81bae7745bbc4b3f8ae2e39c1cc663d/README.md",
+          "source_bytes": 15785,
+          "source_sha256": "cec088b660a8bcc66dc0b04852415cf8527706659af4ce7d5e3b113262207b9e"
+        }
+      ]
+    },
+    {
+      "path": "atlas",
+      "entries": [
+        {
+          "title": "Workflow atlas",
+          "path": "atlas/README.md",
+          "url": "https://github.com/dastardlyrat/workflows/blob/bb0313fbd81bae7745bbc4b3f8ae2e39c1cc663d/atlas/README.md",
+          "raw_text_url": "https://raw.githubusercontent.com/dastardlyrat/workflows/bb0313fbd81bae7745bbc4b3f8ae2e39c1cc663d/atlas/README.md",
+          "source_bytes": 3075,
+          "source_sha256": "b6116160be806ac379bc36e7d0dc7675f1260d40e20da7f3584b01b628d9fedf"
+        },
+        {
+          "title": "acquisition",
+          "path": "atlas/acquisition.md",
+          "url": "https://github.com/dastardlyrat/workflows/blob/bb0313fbd81bae7745bbc4b3f8ae2e39c1cc663d/atlas/acquisition.md",
+          "raw_text_url": "https://raw.githubusercontent.com/dastardlyrat/workflows/bb0313fbd81bae7745bbc4b3f8ae2e39c1cc663d/atlas/acquisition.md",
+          "source_bytes": 2342,
+          "source_sha256": "7996b3fbe18ffa7c389fad78bd2ab716ba3086a7d683cbabe79ebf7678f96767"
+        },
+        {
+          "title": "callables",
+          "path": "atlas/callables.md",
+          "url": "https://github.com/dastardlyrat/workflows/blob/bb0313fbd81bae7745bbc4b3f8ae2e39c1cc663d/atlas/callables.md",
+          "raw_text_url": "https://raw.githubusercontent.com/dastardlyrat/workflows/bb0313fbd81bae7745bbc4b3f8ae2e39c1cc663d/atlas/callables.md",
+          "source_bytes": 2194,
+          "source_sha256": "125e99759ac2822cbfd8f8ad1ab33bfe9c6cc8a2ec8d987f29667729d63cb43d"
+        },
+        {
+          "title": "delivery",
+          "path": "atlas/delivery.md",
+          "url": "https://github.com/dastardlyrat/workflows/blob/bb0313fbd81bae7745bbc4b3f8ae2e39c1cc663d/atlas/delivery.md",
+          "raw_text_url": "https://raw.githubusercontent.com/dastardlyrat/workflows/bb0313fbd81bae7745bbc4b3f8ae2e39c1cc663d/atlas/delivery.md",
+          "source_bytes": 2394,
+          "source_sha256": "fd3f26a877f4805a612138d9d6d450c195d9565cc834150545a6bf1f84f00ed8"
+        },
+        {
+          "title": "governed builds",
+          "path": "atlas/governed-builds.md",
+          "url": "https://github.com/dastardlyrat/workflows/blob/bb0313fbd81bae7745bbc4b3f8ae2e39c1cc663d/atlas/governed-builds.md",
+          "raw_text_url": "https://raw.githubusercontent.com/dastardlyrat/workflows/bb0313fbd81bae7745bbc4b3f8ae2e39c1cc663d/atlas/governed-builds.md",
+          "source_bytes": 5594,
+          "source_sha256": "bec0af67da58f4d017996ad2de5a20b9305ebd6bf6ec5bc75189a541874826d3"
+        },
+        {
+          "title": "graphic media",
+          "path": "atlas/graphic-media.md",
+          "url": "https://github.com/dastardlyrat/workflows/blob/bb0313fbd81bae7745bbc4b3f8ae2e39c1cc663d/atlas/graphic-media.md",
+          "raw_text_url": "https://raw.githubusercontent.com/dastardlyrat/workflows/bb0313fbd81bae7745bbc4b3f8ae2e39c1cc663d/atlas/graphic-media.md",
+          "source_bytes": 3453,
+          "source_sha256": "c4d02360ee13c76181e3afe173340be7c840ed54a8b3ad3e6fbfa86aa3b2cf02"
+        },
+        {
+          "title": "omnifact",
+          "path": "atlas/omnifact.md",
+          "url": "https://github.com/dastardlyrat/workflows/blob/bb0313fbd81bae7745bbc4b3f8ae2e39c1cc663d/atlas/omnifact.md",
+          "raw_text_url": "https://raw.githubusercontent.com/dastardlyrat/workflows/bb0313fbd81bae7745bbc4b3f8ae2e39c1cc663d/atlas/omnifact.md",
+          "source_bytes": 2533,
+          "source_sha256": "d3e6002b146c0a7a5345e2d9efba97f61256c14d67059e1517379baa0f822906"
+        },
+        {
+          "title": "records",
+          "path": "atlas/records.md",
+          "url": "https://github.com/dastardlyrat/workflows/blob/bb0313fbd81bae7745bbc4b3f8ae2e39c1cc663d/atlas/records.md",
+          "raw_text_url": "https://raw.githubusercontent.com/dastardlyrat/workflows/bb0313fbd81bae7745bbc4b3f8ae2e39c1cc663d/atlas/records.md",
+          "source_bytes": 5089,
+          "source_sha256": "42a271b161fe06de18e94642f6cff32322e282754b368b22fe9afc918d8bf5a7"
+        }
+      ],
+      "name": "atlas",
+      "browse_url": "https://github.com/dastardlyrat/workflows/tree/bb0313fbd81bae7745bbc4b3f8ae2e39c1cc663d/atlas"
+    },
+    {
+      "path": "software-stack-language",
+      "entries": [
+        {
+          "title": "Software Stack Language (library checkout example)",
+          "path": "software-stack-language/README.md",
+          "url": "https://github.com/dastardlyrat/workflows/blob/bb0313fbd81bae7745bbc4b3f8ae2e39c1cc663d/software-stack-language/README.md",
+          "raw_text_url": "https://raw.githubusercontent.com/dastardlyrat/workflows/bb0313fbd81bae7745bbc4b3f8ae2e39c1cc663d/software-stack-language/README.md",
+          "source_bytes": 1698,
+          "source_sha256": "b65ffdd80ad8b9c6de198132102c1713be8d8024c63c4bd9f95288e4c136dc06"
+        }
+      ],
+      "name": "software-stack-language",
+      "browse_url": "https://github.com/dastardlyrat/workflows/tree/bb0313fbd81bae7745bbc4b3f8ae2e39c1cc663d/software-stack-language"
+    },
+    {
+      "path": "software-stack-language/examples",
+      "entries": [],
+      "name": "examples",
+      "browse_url": "https://github.com/dastardlyrat/workflows/tree/bb0313fbd81bae7745bbc4b3f8ae2e39c1cc663d/software-stack-language/examples"
+    },
+    {
+      "path": "software-stack-language/examples/library-checkout",
+      "entries": [
+        {
+          "title": "Local Library Checkout reference stack",
+          "path": "software-stack-language/examples/library-checkout/REFERENCE_STACK.md",
+          "url": "https://github.com/dastardlyrat/workflows/blob/bb0313fbd81bae7745bbc4b3f8ae2e39c1cc663d/software-stack-language/examples/library-checkout/REFERENCE_STACK.md",
+          "raw_text_url": "https://raw.githubusercontent.com/dastardlyrat/workflows/bb0313fbd81bae7745bbc4b3f8ae2e39c1cc663d/software-stack-language/examples/library-checkout/REFERENCE_STACK.md",
+          "source_bytes": 9667,
+          "source_sha256": "1aa5374ecfc269657607f0e9575be61cb4c9de9b509ee66e9f585dfdcbb77c48"
+        }
+      ],
+      "name": "library-checkout",
+      "browse_url": "https://github.com/dastardlyrat/workflows/tree/bb0313fbd81bae7745bbc4b3f8ae2e39c1cc663d/software-stack-language/examples/library-checkout"
+    },
+    {
+      "path": "magic-box",
+      "entries": [
+        {
+          "title": "Magic Box v0.8.0 (offline research)",
+          "path": "magic-box/README.md",
+          "url": "https://github.com/dastardlyrat/workflows/blob/bb0313fbd81bae7745bbc4b3f8ae2e39c1cc663d/magic-box/README.md",
+          "raw_text_url": "https://raw.githubusercontent.com/dastardlyrat/workflows/bb0313fbd81bae7745bbc4b3f8ae2e39c1cc663d/magic-box/README.md",
+          "source_bytes": 3565,
+          "source_sha256": "5e7252d634fe1d9316568303a06d95a8620781c2556ff87746eeb28163e1e6bb"
+        }
+      ],
+      "name": "magic-box",
+      "browse_url": "https://github.com/dastardlyrat/workflows/tree/bb0313fbd81bae7745bbc4b3f8ae2e39c1cc663d/magic-box"
+    }
+  ]
+}

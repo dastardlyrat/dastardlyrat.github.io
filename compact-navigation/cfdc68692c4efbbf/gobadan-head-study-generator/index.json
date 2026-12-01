@@ -1,0 +1,53 @@
+{
+  "schema": "repository-navigation-map/1",
+  "repository": "dastardlyrat/gobadan-head-study-generator",
+  "repository_url": "https://github.com/dastardlyrat/gobadan-head-study-generator",
+  "revision": "2b4de1c9197c1c040c4395b073c2dd032081c6fb",
+  "branch": "main",
+  "mode": "REFERENCE_ONLY",
+  "coverage": "Selected public entry points grouped by their real repository directories. A map is not an exhaustive file inventory or permission to execute.",
+  "entries": [
+    {
+      "title": "Source studies and usage boundaries",
+      "path": "README.md",
+      "url": "https://github.com/dastardlyrat/gobadan-head-study-generator/blob/2b4de1c9197c1c040c4395b073c2dd032081c6fb/README.md",
+      "raw_text_url": "https://raw.githubusercontent.com/dastardlyrat/gobadan-head-study-generator/2b4de1c9197c1c040c4395b073c2dd032081c6fb/README.md",
+      "source_bytes": 4740,
+      "source_sha256": "d6e363db5a66d6486ec390a7aad862fad56bf26715a92f342d247810957f3afb"
+    }
+  ],
+  "areas": [
+    {
+      "name": "initial",
+      "path": "initial",
+      "browse_url": "https://github.com/dastardlyrat/gobadan-head-study-generator/tree/2b4de1c9197c1c040c4395b073c2dd032081c6fb/initial",
+      "entries": [
+        {
+          "title": "initial overview",
+          "path": "initial/README.md",
+          "url": "https://github.com/dastardlyrat/gobadan-head-study-generator/blob/2b4de1c9197c1c040c4395b073c2dd032081c6fb/initial/README.md",
+          "raw_text_url": "https://raw.githubusercontent.com/dastardlyrat/gobadan-head-study-generator/2b4de1c9197c1c040c4395b073c2dd032081c6fb/initial/README.md",
+          "source_bytes": 976,
+          "source_sha256": "049f9e8cb18fe8387a93cd72d8d9c3d5883301045854507e2a0212c7dd9f415d"
+        }
+      ],
+      "areas": []
+    },
+    {
+      "name": "continuation",
+      "path": "continuation",
+      "browse_url": "https://github.com/dastardlyrat/gobadan-head-study-generator/tree/2b4de1c9197c1c040c4395b073c2dd032081c6fb/continuation",
+      "entries": [
+        {
+          "title": "continuation overview",
+          "path": "continuation/README.md",
+          "url": "https://github.com/dastardlyrat/gobadan-head-study-generator/blob/2b4de1c9197c1c040c4395b073c2dd032081c6fb/continuation/README.md",
+          "raw_text_url": "https://raw.githubusercontent.com/dastardlyrat/gobadan-head-study-generator/2b4de1c9197c1c040c4395b073c2dd032081c6fb/continuation/README.md",
+          "source_bytes": 1150,
+          "source_sha256": "96c7ca920d56a7336490c0f865630d23718a9f4fb8aefcb0466db72ff378bad4"
+        }
+      ],
+      "areas": []
+    }
+  ]
+}

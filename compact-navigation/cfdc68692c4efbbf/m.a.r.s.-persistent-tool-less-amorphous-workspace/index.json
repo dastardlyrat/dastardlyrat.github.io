@@ -1,0 +1,53 @@
+{
+  "schema": "repository-navigation-map/1",
+  "repository": "dastardlyrat/m.A.R.S.-Persistent-Tool-less-Amorphous-Workspace",
+  "repository_url": "https://github.com/dastardlyrat/m.A.R.S.-Persistent-Tool-less-Amorphous-Workspace",
+  "revision": "286a373d5cd8fd6e7ae4f38eb538c386f0a08377",
+  "branch": "main",
+  "mode": "REFERENCE_ONLY",
+  "coverage": "Selected public entry points grouped by their real repository directories. A map is not an exhaustive file inventory or permission to execute.",
+  "entries": [
+    {
+      "title": "Workspace overview",
+      "path": "README.md",
+      "url": "https://github.com/dastardlyrat/m.A.R.S.-Persistent-Tool-less-Amorphous-Workspace/blob/286a373d5cd8fd6e7ae4f38eb538c386f0a08377/README.md",
+      "raw_text_url": "https://raw.githubusercontent.com/dastardlyrat/m.A.R.S.-Persistent-Tool-less-Amorphous-Workspace/286a373d5cd8fd6e7ae4f38eb538c386f0a08377/README.md",
+      "source_bytes": 7028,
+      "source_sha256": "483c3e65170539f8c7a30773023bc2d17c28ceae16a28d2802944ddeb4127aa8"
+    }
+  ],
+  "areas": [
+    {
+      "name": "seed",
+      "path": "seed",
+      "browse_url": "https://github.com/dastardlyrat/m.A.R.S.-Persistent-Tool-less-Amorphous-Workspace/tree/286a373d5cd8fd6e7ae4f38eb538c386f0a08377/seed",
+      "entries": [
+        {
+          "title": "Workspace seed",
+          "path": "seed/WORKSPACE_SEED.json",
+          "url": "https://github.com/dastardlyrat/m.A.R.S.-Persistent-Tool-less-Amorphous-Workspace/blob/286a373d5cd8fd6e7ae4f38eb538c386f0a08377/seed/WORKSPACE_SEED.json",
+          "raw_json_url": "https://raw.githubusercontent.com/dastardlyrat/m.A.R.S.-Persistent-Tool-less-Amorphous-Workspace/286a373d5cd8fd6e7ae4f38eb538c386f0a08377/seed/WORKSPACE_SEED.json",
+          "source_bytes": 2971,
+          "source_sha256": "80d88b0167a5ff05a048fb71348de27be47636b3bb1fe21bd4b9eab93876ae05"
+        }
+      ],
+      "areas": []
+    },
+    {
+      "name": "resources",
+      "path": "resources",
+      "browse_url": "https://github.com/dastardlyrat/m.A.R.S.-Persistent-Tool-less-Amorphous-Workspace/tree/286a373d5cd8fd6e7ae4f38eb538c386f0a08377/resources",
+      "entries": [
+        {
+          "title": "Error-and-lesson registry proposal",
+          "path": "resources/EXTERNAL_ERROR_LESSON_REGISTRY.md",
+          "url": "https://github.com/dastardlyrat/m.A.R.S.-Persistent-Tool-less-Amorphous-Workspace/blob/286a373d5cd8fd6e7ae4f38eb538c386f0a08377/resources/EXTERNAL_ERROR_LESSON_REGISTRY.md",
+          "raw_text_url": "https://raw.githubusercontent.com/dastardlyrat/m.A.R.S.-Persistent-Tool-less-Amorphous-Workspace/286a373d5cd8fd6e7ae4f38eb538c386f0a08377/resources/EXTERNAL_ERROR_LESSON_REGISTRY.md",
+          "source_bytes": 11883,
+          "source_sha256": "a38329fd0a96e14fac1b5f91f4c92ac27f693ab5979af5f2a5785a3ae39d9f0f"
+        }
+      ],
+      "areas": []
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "schema": "repository-navigation-compact/1",
+  "repository": "dastardlyrat/workflows",
+  "revision": "bb0313fbd81bae7745bbc4b3f8ae2e39c1cc663d",
+  "max_navigation_bytes": 8192,
+  "mode": "REFERENCE_ONLY",
+  "full_map": "https://dastardlyrat.github.io/repositories/workflows/index.json",
+  "pages": [
+    {
+      "page": 1,
+      "url": "https://dastardlyrat.github.io/compact-navigation/cfdc68692c4efbbf/workflows/page-01.json",
+      "bytes": 7710,
+      "sha256": "c8e9d8cedc2e4670be93ea6f5fc627a06483f39e7ad75b8f5a68f2aa6abcf9b5",
+      "area_paths": [
+        ".",
+        "atlas",
+        "software-stack-language",
+        "software-stack-language/examples",
+        "software-stack-language/examples/library-checkout",
+        "magic-box"
+      ]
+    },
+    {
+      "page": 2,
+      "url": "https://dastardlyrat.github.io/compact-navigation/cfdc68692c4efbbf/workflows/page-02.json",
+      "bytes": 7680,
+      "sha256": "eb2d03017fc8f08f6127f023fa926df4b82c2c2400d1b06f2a3202c2d55c0568",
+      "area_paths": [
+        "generic-llm-workspace",
+        "todo-workspace",
+        "graphic-media",
+        "graphic-media/african-grey-study",
+        "graphic-media/forensic-image-reconstruction",
+        "graphic-media/kondar-fidelity-verifier",
+        "graphic-media/kondar-forensic",
+        "graphic-media/same-view-fidelity-workflow",
+        "omnifact"
+      ]
+    },
+    {
+      "page": 3,
+      "url": "https://dastardlyrat.github.io/compact-navigation/cfdc68692c4efbbf/workflows/page-03.json",
+      "bytes": 7320,
+      "sha256": "142c21df21b6a367d2f2750437c375ead30b0f243ba730b105b998ce1c311cd1",
+      "area_paths": [
+        "knowledge-core",
+        "downloads",
+        "callable-registry",
+        "callable-registry/extraction",
+        "callable-registry/integration",
+        "data-acquisition",
+        "magecore-1.7",
+        "project-guides",
+        "three-structure-generative-build",
+        "three-structure-generative-build/100_SCAFFOLD"
+      ]
+    },
+    {
+      "page": 4,
+      "url": "https://dastardlyrat.github.io/compact-navigation/cfdc68692c4efbbf/workflows/page-04.json",
+      "bytes": 1999,
+      "sha256": "b35fee39214b52c1c8598db62f4e4e52b1d49b1a0f3ac91552ecd5ab5b5c443f",
+      "area_paths": [
+        "three-structure-generative-build/200_SHADOW",
+        "three-structure-generative-build/300_BUILDING"
+      ]
+    }
+  ]
+}

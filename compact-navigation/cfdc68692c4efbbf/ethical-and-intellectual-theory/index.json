@@ -1,0 +1,77 @@
+{
+  "schema": "repository-navigation-map/1",
+  "repository": "dastardlyrat/ethical-and-intellectual-theory",
+  "repository_url": "https://github.com/dastardlyrat/ethical-and-intellectual-theory",
+  "revision": "b73d9e2c79315337c2e94738fac8bc5b9a8d4143",
+  "branch": "main",
+  "mode": "REFERENCE_ONLY",
+  "coverage": "Selected public entry points grouped by their real repository directories. A map is not an exhaustive file inventory or permission to execute.",
+  "entries": [
+    {
+      "title": "Research ethics",
+      "path": "README.md",
+      "url": "https://github.com/dastardlyrat/ethical-and-intellectual-theory/blob/b73d9e2c79315337c2e94738fac8bc5b9a8d4143/README.md",
+      "raw_text_url": "https://raw.githubusercontent.com/dastardlyrat/ethical-and-intellectual-theory/b73d9e2c79315337c2e94738fac8bc5b9a8d4143/README.md",
+      "source_bytes": 23466,
+      "source_sha256": "28f4b10088cc7faf03801b6d9b20cd5e74c8f10a0dfc1faffe18c1a1b5f1045d"
+    }
+  ],
+  "areas": [
+    {
+      "name": "legal-theory",
+      "path": "legal-theory",
+      "browse_url": "https://github.com/dastardlyrat/ethical-and-intellectual-theory/tree/b73d9e2c79315337c2e94738fac8bc5b9a8d4143/legal-theory",
+      "entries": [
+        {
+          "title": "Legal-theory index",
+          "path": "legal-theory/README.md",
+          "url": "https://github.com/dastardlyrat/ethical-and-intellectual-theory/blob/b73d9e2c79315337c2e94738fac8bc5b9a8d4143/legal-theory/README.md",
+          "raw_text_url": "https://raw.githubusercontent.com/dastardlyrat/ethical-and-intellectual-theory/b73d9e2c79315337c2e94738fac8bc5b9a8d4143/legal-theory/README.md",
+          "source_bytes": 4044,
+          "source_sha256": "66b3668a16fa906e8b5899f37bc1fb7a89cba6f37310a9c63f06aad339510956"
+        }
+      ],
+      "areas": []
+    },
+    {
+      "name": "research-ethics",
+      "path": "research-ethics",
+      "browse_url": "https://github.com/dastardlyrat/ethical-and-intellectual-theory/tree/b73d9e2c79315337c2e94738fac8bc5b9a8d4143/research-ethics",
+      "entries": [
+        {
+          "title": "Extended self-doctrine",
+          "path": "research-ethics/SELF_DOCTRINE_EXTENDED.md",
+          "url": "https://github.com/dastardlyrat/ethical-and-intellectual-theory/blob/b73d9e2c79315337c2e94738fac8bc5b9a8d4143/research-ethics/SELF_DOCTRINE_EXTENDED.md",
+          "raw_text_url": "https://raw.githubusercontent.com/dastardlyrat/ethical-and-intellectual-theory/b73d9e2c79315337c2e94738fac8bc5b9a8d4143/research-ethics/SELF_DOCTRINE_EXTENDED.md",
+          "source_bytes": 52479,
+          "source_sha256": "809bcd78c2175270aa2510df6aca3b60d63c1d89691bbeaa022b3eeb2b5c8e81"
+        }
+      ],
+      "areas": []
+    },
+    {
+      "name": "outreach",
+      "path": "outreach",
+      "browse_url": "https://github.com/dastardlyrat/ethical-and-intellectual-theory/tree/b73d9e2c79315337c2e94738fac8bc5b9a8d4143/outreach",
+      "entries": [],
+      "areas": [
+        {
+          "name": "reshade",
+          "path": "outreach/reshade",
+          "browse_url": "https://github.com/dastardlyrat/ethical-and-intellectual-theory/tree/b73d9e2c79315337c2e94738fac8bc5b9a8d4143/outreach/reshade",
+          "entries": [
+            {
+              "title": "ReShade research ethics",
+              "path": "outreach/reshade/README.md",
+              "url": "https://github.com/dastardlyrat/ethical-and-intellectual-theory/blob/b73d9e2c79315337c2e94738fac8bc5b9a8d4143/outreach/reshade/README.md",
+              "raw_text_url": "https://raw.githubusercontent.com/dastardlyrat/ethical-and-intellectual-theory/b73d9e2c79315337c2e94738fac8bc5b9a8d4143/outreach/reshade/README.md",
+              "source_bytes": 7016,
+              "source_sha256": "9a27389edbfc6bae383ca432d589865d6d896314500f2a1aa93743796b1a3406"
+            }
+          ],
+          "areas": []
+        }
+      ]
+    }
+  ]
+}

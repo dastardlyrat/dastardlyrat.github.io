@@ -1,0 +1,36 @@
+{
+  "schema": "repository-navigation-map/1",
+  "repository": "dastardlyrat/WindowsSecuritySettingsExplorer",
+  "repository_url": "https://github.com/dastardlyrat/WindowsSecuritySettingsExplorer",
+  "revision": "a4578b0432047728a3de5bc9d85bbc35c4ac0ebd",
+  "branch": "main",
+  "mode": "REFERENCE_ONLY",
+  "coverage": "Selected public entry points grouped by their real repository directories. A map is not an exhaustive file inventory or permission to execute.",
+  "entries": [
+    {
+      "title": "Project overview",
+      "path": "README.md",
+      "url": "https://github.com/dastardlyrat/WindowsSecuritySettingsExplorer/blob/a4578b0432047728a3de5bc9d85bbc35c4ac0ebd/README.md",
+      "raw_text_url": "https://raw.githubusercontent.com/dastardlyrat/WindowsSecuritySettingsExplorer/a4578b0432047728a3de5bc9d85bbc35c4ac0ebd/README.md",
+      "source_bytes": 16170,
+      "source_sha256": "09204ad2b218d3959013b512afae6bcb6e50ca7497778c438dd5be9032c6b19f"
+    },
+    {
+      "title": "Research sources",
+      "path": "RESEARCH_SOURCES.md",
+      "url": "https://github.com/dastardlyrat/WindowsSecuritySettingsExplorer/blob/a4578b0432047728a3de5bc9d85bbc35c4ac0ebd/RESEARCH_SOURCES.md",
+      "raw_text_url": "https://raw.githubusercontent.com/dastardlyrat/WindowsSecuritySettingsExplorer/a4578b0432047728a3de5bc9d85bbc35c4ac0ebd/RESEARCH_SOURCES.md",
+      "source_bytes": 2311,
+      "source_sha256": "9a2f0611f53b047d486abeb7fc47efa41c425bdd59fcc84d60000962ff62f1dc"
+    },
+    {
+      "title": "Fix notes",
+      "path": "FIX_NOTES.md",
+      "url": "https://github.com/dastardlyrat/WindowsSecuritySettingsExplorer/blob/a4578b0432047728a3de5bc9d85bbc35c4ac0ebd/FIX_NOTES.md",
+      "raw_text_url": "https://raw.githubusercontent.com/dastardlyrat/WindowsSecuritySettingsExplorer/a4578b0432047728a3de5bc9d85bbc35c4ac0ebd/FIX_NOTES.md",
+      "source_bytes": 1302,
+      "source_sha256": "36f39046391bc245a34edb8759df29094c57e160a0f22988a5aef40e68b1b4ac"
+    }
+  ],
+  "areas": []
+}

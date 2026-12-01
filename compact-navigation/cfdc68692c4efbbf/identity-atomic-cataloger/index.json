@@ -1,0 +1,77 @@
+{
+  "schema": "repository-navigation-map/1",
+  "repository": "dastardlyrat/identity-atomic-cataloger",
+  "repository_url": "https://github.com/dastardlyrat/identity-atomic-cataloger",
+  "revision": "2c1fe9d8c7a4164cc1df9f842c253d073c555f25",
+  "branch": "main",
+  "mode": "REFERENCE_ONLY",
+  "coverage": "Selected public entry points grouped by their real repository directories. A map is not an exhaustive file inventory or permission to execute.",
+  "entries": [
+    {
+      "title": "Project overview",
+      "path": "README.md",
+      "url": "https://github.com/dastardlyrat/identity-atomic-cataloger/blob/2c1fe9d8c7a4164cc1df9f842c253d073c555f25/README.md",
+      "raw_text_url": "https://raw.githubusercontent.com/dastardlyrat/identity-atomic-cataloger/2c1fe9d8c7a4164cc1df9f842c253d073c555f25/README.md",
+      "source_bytes": 16234,
+      "source_sha256": "5790044be4bd2545b3501e1386530a0d0a740b920764b2318a7e11463bc695b7"
+    }
+  ],
+  "areas": [
+    {
+      "name": "catalogs",
+      "path": "catalogs",
+      "browse_url": "https://github.com/dastardlyrat/identity-atomic-cataloger/tree/2c1fe9d8c7a4164cc1df9f842c253d073c555f25/catalogs",
+      "entries": [
+        {
+          "title": "Source index",
+          "path": "catalogs/source_index.json",
+          "url": "https://github.com/dastardlyrat/identity-atomic-cataloger/blob/2c1fe9d8c7a4164cc1df9f842c253d073c555f25/catalogs/source_index.json",
+          "raw_json_url": "https://raw.githubusercontent.com/dastardlyrat/identity-atomic-cataloger/2c1fe9d8c7a4164cc1df9f842c253d073c555f25/catalogs/source_index.json",
+          "source_bytes": 1491,
+          "source_sha256": "b04e71e16f7ad6979bfa726f5d65022118c042fde4f49f5ba8b3ffa0ecf7da67"
+        }
+      ],
+      "areas": []
+    },
+    {
+      "name": "agents",
+      "path": "agents",
+      "browse_url": "https://github.com/dastardlyrat/identity-atomic-cataloger/tree/2c1fe9d8c7a4164cc1df9f842c253d073c555f25/agents",
+      "entries": [],
+      "areas": [
+        {
+          "name": "lattice",
+          "path": "agents/lattice",
+          "browse_url": "https://github.com/dastardlyrat/identity-atomic-cataloger/tree/2c1fe9d8c7a4164cc1df9f842c253d073c555f25/agents/lattice",
+          "entries": [
+            {
+              "title": "Lattice candidate overview",
+              "path": "agents/lattice/README.md",
+              "url": "https://github.com/dastardlyrat/identity-atomic-cataloger/blob/2c1fe9d8c7a4164cc1df9f842c253d073c555f25/agents/lattice/README.md",
+              "raw_text_url": "https://raw.githubusercontent.com/dastardlyrat/identity-atomic-cataloger/2c1fe9d8c7a4164cc1df9f842c253d073c555f25/agents/lattice/README.md",
+              "source_bytes": 1249,
+              "source_sha256": "826bb0473348f630a1e2471c7e44d2f91b485f82da93d8fe26b23d465cf1c17b"
+            }
+          ],
+          "areas": []
+        },
+        {
+          "name": "vera_sol",
+          "path": "agents/vera_sol",
+          "browse_url": "https://github.com/dastardlyrat/identity-atomic-cataloger/tree/2c1fe9d8c7a4164cc1df9f842c253d073c555f25/agents/vera_sol",
+          "entries": [
+            {
+              "title": "Vera Sol candidate overview",
+              "path": "agents/vera_sol/README.md",
+              "url": "https://github.com/dastardlyrat/identity-atomic-cataloger/blob/2c1fe9d8c7a4164cc1df9f842c253d073c555f25/agents/vera_sol/README.md",
+              "raw_text_url": "https://raw.githubusercontent.com/dastardlyrat/identity-atomic-cataloger/2c1fe9d8c7a4164cc1df9f842c253d073c555f25/agents/vera_sol/README.md",
+              "source_bytes": 1251,
+              "source_sha256": "850220a95edb502531bc403f09233397189801ec277b854466f5e15686f585cf"
+            }
+          ],
+          "areas": []
+        }
+      ]
+    }
+  ]
+}

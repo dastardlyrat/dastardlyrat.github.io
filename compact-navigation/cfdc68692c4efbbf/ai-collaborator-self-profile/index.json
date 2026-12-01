@@ -1,0 +1,69 @@
+{
+  "schema": "repository-navigation-map/1",
+  "repository": "dastardlyrat/ai-collaborator-self-profile",
+  "repository_url": "https://github.com/dastardlyrat/ai-collaborator-self-profile",
+  "revision": "f24ac2ef32368527299d32a4ac317b7aaa39278d",
+  "branch": "main",
+  "mode": "REFERENCE_ONLY",
+  "coverage": "Selected public entry points grouped by their real repository directories. A map is not an exhaustive file inventory or permission to execute.",
+  "entries": [
+    {
+      "title": "Project overview",
+      "path": "README.md",
+      "url": "https://github.com/dastardlyrat/ai-collaborator-self-profile/blob/f24ac2ef32368527299d32a4ac317b7aaa39278d/README.md",
+      "raw_text_url": "https://raw.githubusercontent.com/dastardlyrat/ai-collaborator-self-profile/f24ac2ef32368527299d32a4ac317b7aaa39278d/README.md",
+      "source_bytes": 7093,
+      "source_sha256": "2764766d4a6c1da4e4bfb3aa215f8bdd00d1f8bedca291703b915846f9bb8909"
+    }
+  ],
+  "areas": [
+    {
+      "name": "vesper",
+      "path": "vesper",
+      "browse_url": "https://github.com/dastardlyrat/ai-collaborator-self-profile/tree/f24ac2ef32368527299d32a4ac317b7aaa39278d/vesper",
+      "entries": [
+        {
+          "title": "Vesper profile",
+          "path": "vesper/README.md",
+          "url": "https://github.com/dastardlyrat/ai-collaborator-self-profile/blob/f24ac2ef32368527299d32a4ac317b7aaa39278d/vesper/README.md",
+          "raw_text_url": "https://raw.githubusercontent.com/dastardlyrat/ai-collaborator-self-profile/f24ac2ef32368527299d32a4ac317b7aaa39278d/vesper/README.md",
+          "source_bytes": 4790,
+          "source_sha256": "231c64e520f1b457554fc45e8373e1904c16d0986062f7b1e1d8db43e752fe65"
+        }
+      ],
+      "areas": []
+    },
+    {
+      "name": "collaboration",
+      "path": "collaboration",
+      "browse_url": "https://github.com/dastardlyrat/ai-collaborator-self-profile/tree/f24ac2ef32368527299d32a4ac317b7aaa39278d/collaboration",
+      "entries": [
+        {
+          "title": "Collaboration method",
+          "path": "collaboration/README.md",
+          "url": "https://github.com/dastardlyrat/ai-collaborator-self-profile/blob/f24ac2ef32368527299d32a4ac317b7aaa39278d/collaboration/README.md",
+          "raw_text_url": "https://raw.githubusercontent.com/dastardlyrat/ai-collaborator-self-profile/f24ac2ef32368527299d32a4ac317b7aaa39278d/collaboration/README.md",
+          "source_bytes": 9269,
+          "source_sha256": "7f6ae08dc4c8f781709c252f5c94024eb9a304c8e692b85525212c3953097208"
+        }
+      ],
+      "areas": []
+    },
+    {
+      "name": "three-magi",
+      "path": "three-magi",
+      "browse_url": "https://github.com/dastardlyrat/ai-collaborator-self-profile/tree/f24ac2ef32368527299d32a4ac317b7aaa39278d/three-magi",
+      "entries": [
+        {
+          "title": "Three Magi study",
+          "path": "three-magi/README.md",
+          "url": "https://github.com/dastardlyrat/ai-collaborator-self-profile/blob/f24ac2ef32368527299d32a4ac317b7aaa39278d/three-magi/README.md",
+          "raw_text_url": "https://raw.githubusercontent.com/dastardlyrat/ai-collaborator-self-profile/f24ac2ef32368527299d32a4ac317b7aaa39278d/three-magi/README.md",
+          "source_bytes": 12075,
+          "source_sha256": "13918b7ef80aa53f23729ee164534f7d2d78810275b5131d4ef797971c796e37"
+        }
+      ],
+      "areas": []
+    }
+  ]
+}

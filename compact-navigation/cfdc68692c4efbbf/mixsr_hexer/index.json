@@ -1,0 +1,42 @@
+{
+  "schema": "repository-navigation-map/1",
+  "repository": "dastardlyrat/miXSR_hexer",
+  "repository_url": "https://github.com/dastardlyrat/miXSR_hexer",
+  "revision": "02933336b636739578d88df3fd948a647f97e72a",
+  "branch": "main",
+  "mode": "REFERENCE_ONLY",
+  "coverage": "Selected public entry points grouped by their real repository directories. A map is not an exhaustive file inventory or permission to execute.",
+  "entries": [
+    {
+      "title": "Project overview",
+      "path": "README.md",
+      "url": "https://github.com/dastardlyrat/miXSR_hexer/blob/02933336b636739578d88df3fd948a647f97e72a/README.md",
+      "raw_text_url": "https://raw.githubusercontent.com/dastardlyrat/miXSR_hexer/02933336b636739578d88df3fd948a647f97e72a/README.md",
+      "source_bytes": 20101,
+      "source_sha256": "00faf79513b5dad704da6b31c09d9235fa1c22c292f0bad9cbdfd3694c36809b"
+    },
+    {
+      "title": "Usage restrictions",
+      "path": "LICENSE.md",
+      "url": "https://github.com/dastardlyrat/miXSR_hexer/blob/02933336b636739578d88df3fd948a647f97e72a/LICENSE.md",
+      "raw_text_url": "https://raw.githubusercontent.com/dastardlyrat/miXSR_hexer/02933336b636739578d88df3fd948a647f97e72a/LICENSE.md",
+      "source_bytes": 949,
+      "source_sha256": "fef2b94ab8752b24108de265c91d2bb937b4ad0528a48526d70b154d8ec06aec"
+    }
+  ],
+  "areas": [
+    {
+      "name": "Orchestrator",
+      "path": "Orchestrator",
+      "browse_url": "https://github.com/dastardlyrat/miXSR_hexer/tree/02933336b636739578d88df3fd948a647f97e72a/Orchestrator",
+      "entries": [
+        {
+          "title": "Shared-mask orchestrator",
+          "path": "Orchestrator/miXSR_FC_shared_mask_orchestrator.fx",
+          "url": "https://github.com/dastardlyrat/miXSR_hexer/blob/02933336b636739578d88df3fd948a647f97e72a/Orchestrator/miXSR_FC_shared_mask_orchestrator.fx"
+        }
+      ],
+      "areas": []
+    }
+  ]
+}

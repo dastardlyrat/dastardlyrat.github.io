@@ -1,0 +1,36 @@
+{
+  "schema": "repository-navigation-map/1",
+  "repository": "dastardlyrat/WindowsPowerPlanExplorer",
+  "repository_url": "https://github.com/dastardlyrat/WindowsPowerPlanExplorer",
+  "revision": "195922ae08d848e6a73944c7feff1be95b359381",
+  "branch": "main",
+  "mode": "REFERENCE_ONLY",
+  "coverage": "Selected public entry points grouped by their real repository directories. A map is not an exhaustive file inventory or permission to execute.",
+  "entries": [
+    {
+      "title": "Project overview",
+      "path": "README.md",
+      "url": "https://github.com/dastardlyrat/WindowsPowerPlanExplorer/blob/195922ae08d848e6a73944c7feff1be95b359381/README.md",
+      "raw_text_url": "https://raw.githubusercontent.com/dastardlyrat/WindowsPowerPlanExplorer/195922ae08d848e6a73944c7feff1be95b359381/README.md",
+      "source_bytes": 7489,
+      "source_sha256": "c2918b864831dd31135fde6f829736d48dfca22042a33f3ae1cbad7ab4e68678"
+    },
+    {
+      "title": "Detailed manual",
+      "path": "PowerExplorer_README.txt",
+      "url": "https://github.com/dastardlyrat/WindowsPowerPlanExplorer/blob/195922ae08d848e6a73944c7feff1be95b359381/PowerExplorer_README.txt",
+      "raw_text_url": "https://raw.githubusercontent.com/dastardlyrat/WindowsPowerPlanExplorer/195922ae08d848e6a73944c7feff1be95b359381/PowerExplorer_README.txt",
+      "source_bytes": 8560,
+      "source_sha256": "11fa0de1363fef996a6ba44201ebb5ac39d5b2309b2aa1b3c42746fc37eff8ab"
+    },
+    {
+      "title": "Reference knowledge file",
+      "path": "PowerExplorer_Knowledge.json",
+      "url": "https://github.com/dastardlyrat/WindowsPowerPlanExplorer/blob/195922ae08d848e6a73944c7feff1be95b359381/PowerExplorer_Knowledge.json",
+      "raw_json_url": "https://raw.githubusercontent.com/dastardlyrat/WindowsPowerPlanExplorer/195922ae08d848e6a73944c7feff1be95b359381/PowerExplorer_Knowledge.json",
+      "source_bytes": 12329,
+      "source_sha256": "20bd0d64ede1473fb07df44b8040caf31758d73e3c5d08c5636b371b2be53e20"
+    }
+  ],
+  "areas": []
+}

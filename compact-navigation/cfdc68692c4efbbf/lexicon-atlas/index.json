@@ -1,0 +1,75 @@
+{
+  "schema": "repository-navigation-map/1",
+  "repository": "dastardlyrat/lexicon-atlas",
+  "repository_url": "https://github.com/dastardlyrat/lexicon-atlas",
+  "revision": "f12962e420149f477665d7eb6bc892ad62f18e59",
+  "branch": "main",
+  "mode": "REFERENCE_ONLY",
+  "coverage": "Selected public entry points grouped by their real repository directories. A map is not an exhaustive file inventory or permission to execute.",
+  "entries": [
+    {
+      "title": "Project and build status",
+      "path": "README.md",
+      "url": "https://github.com/dastardlyrat/lexicon-atlas/blob/f12962e420149f477665d7eb6bc892ad62f18e59/README.md",
+      "raw_text_url": "https://raw.githubusercontent.com/dastardlyrat/lexicon-atlas/f12962e420149f477665d7eb6bc892ad62f18e59/README.md",
+      "source_bytes": 9602,
+      "source_sha256": "bba36cf02ce1c44a0ff9f7f8f2e03a3be7c9d581bf458c25e4e571a865ff828b"
+    },
+    {
+      "title": "Data installation",
+      "path": "DATA_INSTALLATION.md",
+      "url": "https://github.com/dastardlyrat/lexicon-atlas/blob/f12962e420149f477665d7eb6bc892ad62f18e59/DATA_INSTALLATION.md",
+      "raw_text_url": "https://raw.githubusercontent.com/dastardlyrat/lexicon-atlas/f12962e420149f477665d7eb6bc892ad62f18e59/DATA_INSTALLATION.md",
+      "source_bytes": 3397,
+      "source_sha256": "9cc0093109d84d633d5bb0f87038f566ea670070f4b719c21ab9c01ab341923d"
+    }
+  ],
+  "areas": [
+    {
+      "name": "dist",
+      "path": "dist",
+      "browse_url": "https://github.com/dastardlyrat/lexicon-atlas/tree/f12962e420149f477665d7eb6bc892ad62f18e59/dist",
+      "entries": [
+        {
+          "title": "Lexical source ledger",
+          "path": "dist/resources.html",
+          "url": "https://github.com/dastardlyrat/lexicon-atlas/blob/f12962e420149f477665d7eb6bc892ad62f18e59/dist/resources.html"
+        }
+      ],
+      "areas": [
+        {
+          "name": "data",
+          "path": "dist/data",
+          "browse_url": "https://github.com/dastardlyrat/lexicon-atlas/tree/f12962e420149f477665d7eb6bc892ad62f18e59/dist/data",
+          "entries": [
+            {
+              "title": "data overview",
+              "path": "dist/data/README.md",
+              "url": "https://github.com/dastardlyrat/lexicon-atlas/blob/f12962e420149f477665d7eb6bc892ad62f18e59/dist/data/README.md",
+              "raw_text_url": "https://raw.githubusercontent.com/dastardlyrat/lexicon-atlas/f12962e420149f477665d7eb6bc892ad62f18e59/dist/data/README.md",
+              "source_bytes": 457,
+              "source_sha256": "794a39ccdac4cef4f10e5e12fdf48cb37f50646dc001e9f83b343b6ec1f40b31"
+            }
+          ],
+          "areas": []
+        }
+      ]
+    },
+    {
+      "name": "desktop",
+      "path": "desktop",
+      "browse_url": "https://github.com/dastardlyrat/lexicon-atlas/tree/f12962e420149f477665d7eb6bc892ad62f18e59/desktop",
+      "entries": [
+        {
+          "title": "desktop overview",
+          "path": "desktop/README.md",
+          "url": "https://github.com/dastardlyrat/lexicon-atlas/blob/f12962e420149f477665d7eb6bc892ad62f18e59/desktop/README.md",
+          "raw_text_url": "https://raw.githubusercontent.com/dastardlyrat/lexicon-atlas/f12962e420149f477665d7eb6bc892ad62f18e59/desktop/README.md",
+          "source_bytes": 387,
+          "source_sha256": "05a7fc4a1394efef053f4a64edbf0936b2c548b28b56d0b8448d534c7087775d"
+        }
+      ],
+      "areas": []
+    }
+  ]
+}

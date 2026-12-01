@@ -1,0 +1,39 @@
+{
+  "schema": "repository-navigation-page/1",
+  "repository": "dastardlyrat/workflows",
+  "revision": "bb0313fbd81bae7745bbc4b3f8ae2e39c1cc663d",
+  "page": 4,
+  "mode": "REFERENCE_ONLY",
+  "areas": [
+    {
+      "path": "three-structure-generative-build/200_SHADOW",
+      "entries": [
+        {
+          "title": "200_SHADOW overview",
+          "path": "three-structure-generative-build/200_SHADOW/README.md",
+          "url": "https://github.com/dastardlyrat/workflows/blob/bb0313fbd81bae7745bbc4b3f8ae2e39c1cc663d/three-structure-generative-build/200_SHADOW/README.md",
+          "raw_text_url": "https://raw.githubusercontent.com/dastardlyrat/workflows/bb0313fbd81bae7745bbc4b3f8ae2e39c1cc663d/three-structure-generative-build/200_SHADOW/README.md",
+          "source_bytes": 1855,
+          "source_sha256": "72a49cc208f565365f436d2fddd4ba4ea1d3908bde55033fadf5a02f219e62cb"
+        }
+      ],
+      "name": "200_SHADOW",
+      "browse_url": "https://github.com/dastardlyrat/workflows/tree/bb0313fbd81bae7745bbc4b3f8ae2e39c1cc663d/three-structure-generative-build/200_SHADOW"
+    },
+    {
+      "path": "three-structure-generative-build/300_BUILDING",
+      "entries": [
+        {
+          "title": "300_BUILDING overview",
+          "path": "three-structure-generative-build/300_BUILDING/README.md",
+          "url": "https://github.com/dastardlyrat/workflows/blob/bb0313fbd81bae7745bbc4b3f8ae2e39c1cc663d/three-structure-generative-build/300_BUILDING/README.md",
+          "raw_text_url": "https://raw.githubusercontent.com/dastardlyrat/workflows/bb0313fbd81bae7745bbc4b3f8ae2e39c1cc663d/three-structure-generative-build/300_BUILDING/README.md",
+          "source_bytes": 1880,
+          "source_sha256": "1cd0b8ba41e7bbc66504b7361d2efb11d2197e806d0903ffe673ea24e573f891"
+        }
+      ],
+      "name": "300_BUILDING",
+      "browse_url": "https://github.com/dastardlyrat/workflows/tree/bb0313fbd81bae7745bbc4b3f8ae2e39c1cc663d/three-structure-generative-build/300_BUILDING"
+    }
+  ]
+}

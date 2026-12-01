@@ -60,8 +60,9 @@
     .stage-top, .stage-bottom { position: relative; z-index: 1; display: flex; align-items: center; justify-content: space-between; gap: 15px; }
     .stage-top { color: var(--copper-bright); text-transform: uppercase; font-size: 12px; font-weight: 650; letter-spacing: .13em; }
     .stage-top::after { content: "✦"; color: rgba(243, 184, 107, .9); font-size: 24px; }
-    .pet-frame { display: grid; place-items: center; min-height: min(440px, 53vw); position: relative; z-index: 1; }
+    .pet-frame { display: grid; place-items: center; min-height: min(480px, 55vw); position: relative; z-index: 1; }
     .pet-frame img { display: block; width: min(100%, 415px); max-height: 440px; height: auto; object-fit: contain; filter: drop-shadow(0 26px 23px rgba(0, 0, 0, .23)); }
+    .pet-frame img.is-portrait { width: min(100%, 480px); max-height: 495px; }
     .stage-bottom { border-top: 1px solid var(--line); padding-top: 18px; min-height: 61px; }
     .state-readout { display: grid; gap: 2px; }
     .state-readout strong { color: #f8e0b6; font-size: 15px; line-height: 1.3; }
@@ -103,7 +104,7 @@
       .hero { padding-top: 44px; padding-bottom: 44px; min-height: 0; }
       .stage { border-radius: 24px; padding: 18px 13px; }
       .pet-frame { min-height: 310px; }
-      .pet-frame img { width: min(100%, 310px); }
+      .pet-frame img, .pet-frame img.is-portrait { width: min(100%, 310px); }
       .stage-bottom { flex-wrap: wrap; }
       .section-head { display: block; }
       .section-note { margin-top: 12px; }
@@ -131,21 +132,21 @@
           <p class="intro-note">Copper-gold feathers, bright eyes, peacock wings, and an instinct to look twice before deciding. A small guardian for thoughtful work.</p>
           <div class="actions">
             <a class="button" href="#animations">Meet the motions</a>
-            <a class="button secondary" href="assets/quill-spritesheet.png" download="quill-simurgh-spritesheet.png">Download sprite sheet</a>
+            <a class="button secondary" href="assets/quill-hd-portrait.png" download="quill-simurgh-hd-portrait.png">Download high-res portrait</a>
           </div>
         </div>
 
-        <figure class="stage" id="pet-stage" aria-label="Animated Quill character preview">
-          <div class="stage-top"><span>THE COMPANION</span></div>
+        <figure class="stage" id="pet-stage" aria-label="Quill high-resolution portrait and animation preview">
+          <div class="stage-top"><span>HIGH-RESOLUTION QUILL</span></div>
           <div class="pet-frame">
-            <img id="quill-animation" src="assets/idle.gif" alt="Quill, a copper-crested Simurgh with blue-green wings, golden paws and a red ledger" width="192" height="208">
+            <img id="quill-animation" class="is-portrait" src="assets/quill-hd-portrait.webp" alt="Detailed high-resolution portrait of Quill, a copper-crested Simurgh with blue-green wings, golden paws and a red ledger" width="1205" height="1306" fetchpriority="high">
           </div>
           <figcaption class="stage-bottom">
             <div class="state-readout" aria-live="polite" aria-atomic="true">
-              <strong id="state-title">At ease</strong>
-              <span id="state-description">A quiet blink, a steady breath.</span>
+              <strong id="state-title">High-detail portrait</strong>
+              <span id="state-description">Every copper curl and peacock feather in focus.</span>
             </div>
-            <button class="quiet-button" id="motion-toggle" type="button" aria-pressed="false">Pause motion</button>
+            <button class="quiet-button" id="motion-toggle" type="button" aria-pressed="false">Play motion</button>
           </figcaption>
         </figure>
       </section>
@@ -156,10 +157,11 @@
             <div class="section-kicker">A little life in every pose</div>
             <h2 class="section-title" id="animations-heading">Meet the motions</h2>
           </div>
-          <p class="section-note">Choose a motion to preview it above. Each sequence is part of the downloadable character atlas.</p>
+          <p class="section-note">Explore the detailed new portrait or select an original animated motion. The animations remain part of the downloadable sprite atlas.</p>
         </div>
         <div class="state-grid" role="group" aria-label="Animation state">
-          <button type="button" class="state-choice" data-state="idle" aria-pressed="true">At ease</button>
+          <button type="button" class="state-choice" data-state="portrait" aria-pressed="true">High-res portrait</button>
+          <button type="button" class="state-choice" data-state="idle" aria-pressed="false">At ease</button>
           <button type="button" class="state-choice" data-state="waving" aria-pressed="false">Greetings</button>
           <button type="button" class="state-choice" data-state="waiting" aria-pressed="false">Waiting</button>
           <button type="button" class="state-choice" data-state="running" aria-pressed="false">Thinking</button>
@@ -182,8 +184,9 @@
         </div>
         <aside class="asset-box" aria-label="Download details">
           <h3>Character files</h3>
-          <p>The transparent sprite atlas contains 73 frames across nine activity states and sixteen looking directions.</p>
+          <p>The new high-resolution portrait is 1205 × 1306 pixels. The original transparent sprite atlas contains 73 frames across nine activity states and sixteen looking directions.</p>
           <ul>
+            <li><a href="assets/quill-hd-portrait.png" download="quill-simurgh-hd-portrait.png">Download the detailed transparent portrait</a></li>
             <li><a href="assets/quill-spritesheet.png" download="quill-simurgh-spritesheet.png">Download the PNG sprite atlas</a></li>
             <li><a href="assets/all-states.gif" download="quill-all-states.gif">Download the animated preview</a></li>
             <li><a href="assets/look-loop.gif" download="quill-look-directions.gif">Download the look-direction loop</a></li>
@@ -200,6 +203,7 @@
   <script>
     (() => {
       const states = {
+        portrait: ["High-detail portrait", "Every copper curl and peacock feather in focus."],
         idle: ["At ease", "A quiet blink, a steady breath."],
         waving: ["Greetings", "One wing lifts to say hello."],
         waiting: ["Waiting", "A patient pause for the next word."],
@@ -217,18 +221,23 @@
       const description = document.getElementById("state-description");
       const toggle = document.getElementById("motion-toggle");
       const choices = [...document.querySelectorAll("[data-state]")];
-      let state = "idle";
+      let state = "portrait";
       let paused = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
       function render() {
+        const portrait = state === "portrait";
         const extension = paused ? "webp" : "gif";
         const name = paused ? `still-${state}` : state;
-        image.src = `assets/${name}.${extension}`;
-        image.alt = `Quill the Simurgh — ${states[state][0].toLowerCase()}`;
+        const src = portrait ? "assets/quill-hd-portrait.webp" : `assets/${name}.${extension}`;
+        if (image.getAttribute("src") !== src) image.src = src;
+        image.classList.toggle("is-portrait", portrait);
+        image.alt = portrait ? "High-resolution transparent portrait of Quill the Simurgh" : `Quill the Simurgh — ${states[state][0].toLowerCase()}`;
+        image.width = portrait ? 1205 : 192;
+        image.height = portrait ? 1306 : 208;
         title.textContent = states[state][0];
         description.textContent = states[state][1];
-        toggle.textContent = paused ? "Play motion" : "Pause motion";
-        toggle.setAttribute("aria-pressed", String(paused));
+        toggle.textContent = portrait || paused ? "Play motion" : "Pause motion";
+        toggle.setAttribute("aria-pressed", String(!portrait && paused));
         choices.forEach(button => button.setAttribute("aria-pressed", String(button.dataset.state === state)));
       }
 
@@ -240,7 +249,15 @@
           document.getElementById("pet-stage").scrollIntoView({behavior: reduceMotion ? "auto" : "smooth", block: "center"});
         }
       }));
-      toggle.addEventListener("click", () => { paused = !paused; render(); });
+      toggle.addEventListener("click", () => {
+        if (state === "portrait") {
+          state = "idle";
+          paused = false;
+        } else {
+          paused = !paused;
+        }
+        render();
+      });
       render();
     })();
   </script>

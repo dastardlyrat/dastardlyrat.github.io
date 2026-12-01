@@ -6,7 +6,11 @@ This directory contains only the public display page and stripped artwork assets
 - Public URL path: `/pets/codex-pets/quill/`
 - Animated previews: `assets/*.gif`
 - Reduced-motion stills: `assets/still-*.webp`
+- Detailed high-resolution transparent portrait: `assets/quill-hd-portrait.png` (1205 × 1306 pixels)
+- Browser-optimized portrait: `assets/quill-hd-portrait.webp` (default preview)
 - Complete transparent v2 sprite atlas: `assets/quill-spritesheet.png`
+
+The high-resolution portrait is a new, detailed interpretation guided by Quill's original design, with its copper-gold crest, pale face, jeweled peacock feathers, and red ledger. It is a static illustration, not a replacement for the animation frames. The browser initially displays the portrait; the original animation buttons remain available.
 
 The atlas has 73 frames in an eight-column, eleven-row grid of 192 × 208 pixel cells. It was validated before publication. The public PNG has been re-encoded without metadata; a lossless pixel comparison to the validated source was identical.
 

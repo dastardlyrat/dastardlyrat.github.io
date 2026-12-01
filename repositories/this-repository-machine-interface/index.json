@@ -1,0 +1,88 @@
+{
+  "schema": "repository-navigation-map/1",
+  "repository": "dastardlyrat/this-repository-machine-interface",
+  "repository_url": "https://github.com/dastardlyrat/this-repository-machine-interface",
+  "revision": "76e3e4639c591877ba796c6f7b0cafdf32e676c6",
+  "branch": "main",
+  "mode": "REFERENCE_ONLY",
+  "coverage": "Selected public entry points grouped by their real repository directories. A map is not an exhaustive file inventory or permission to execute.",
+  "entries": [
+    {
+      "title": "Interface overview",
+      "path": "README.md",
+      "url": "https://github.com/dastardlyrat/this-repository-machine-interface/blob/76e3e4639c591877ba796c6f7b0cafdf32e676c6/README.md"
+    },
+    {
+      "title": "Heuristic landing pad",
+      "path": "ai.landing.pad.json",
+      "url": "https://github.com/dastardlyrat/this-repository-machine-interface/blob/76e3e4639c591877ba796c6f7b0cafdf32e676c6/ai.landing.pad.json",
+      "raw_json_url": "https://raw.githubusercontent.com/dastardlyrat/this-repository-machine-interface/76e3e4639c591877ba796c6f7b0cafdf32e676c6/ai.landing.pad.json"
+    },
+    {
+      "title": "Compact AI germ",
+      "path": "ai.landing.pad.low-mem.json",
+      "url": "https://github.com/dastardlyrat/this-repository-machine-interface/blob/76e3e4639c591877ba796c6f7b0cafdf32e676c6/ai.landing.pad.low-mem.json",
+      "raw_json_url": "https://raw.githubusercontent.com/dastardlyrat/this-repository-machine-interface/76e3e4639c591877ba796c6f7b0cafdf32e676c6/ai.landing.pad.low-mem.json"
+    },
+    {
+      "title": "Ingress",
+      "path": "ai.ingress.json",
+      "url": "https://github.com/dastardlyrat/this-repository-machine-interface/blob/76e3e4639c591877ba796c6f7b0cafdf32e676c6/ai.ingress.json",
+      "raw_json_url": "https://raw.githubusercontent.com/dastardlyrat/this-repository-machine-interface/76e3e4639c591877ba796c6f7b0cafdf32e676c6/ai.ingress.json"
+    },
+    {
+      "title": "Launch",
+      "path": "ai.launch.pad.json",
+      "url": "https://github.com/dastardlyrat/this-repository-machine-interface/blob/76e3e4639c591877ba796c6f7b0cafdf32e676c6/ai.launch.pad.json",
+      "raw_json_url": "https://raw.githubusercontent.com/dastardlyrat/this-repository-machine-interface/76e3e4639c591877ba796c6f7b0cafdf32e676c6/ai.launch.pad.json"
+    },
+    {
+      "title": "Egress",
+      "path": "ai.egress.json",
+      "url": "https://github.com/dastardlyrat/this-repository-machine-interface/blob/76e3e4639c591877ba796c6f7b0cafdf32e676c6/ai.egress.json",
+      "raw_json_url": "https://raw.githubusercontent.com/dastardlyrat/this-repository-machine-interface/76e3e4639c591877ba796c6f7b0cafdf32e676c6/ai.egress.json"
+    }
+  ],
+  "areas": [
+    {
+      "name": ".ai.system.logic",
+      "path": ".ai.system.logic",
+      "browse_url": "https://github.com/dastardlyrat/this-repository-machine-interface/tree/76e3e4639c591877ba796c6f7b0cafdf32e676c6/.ai.system.logic",
+      "entries": [
+        {
+          "title": "Audited JSON map",
+          "path": ".ai.system.logic/human.PROJECT_JSON_MAP.md",
+          "url": "https://github.com/dastardlyrat/this-repository-machine-interface/blob/76e3e4639c591877ba796c6f7b0cafdf32e676c6/.ai.system.logic/human.PROJECT_JSON_MAP.md"
+        }
+      ],
+      "areas": []
+    },
+    {
+      "name": "reference",
+      "path": "reference",
+      "browse_url": "https://github.com/dastardlyrat/this-repository-machine-interface/tree/76e3e4639c591877ba796c6f7b0cafdf32e676c6/reference",
+      "entries": [],
+      "areas": [
+        {
+          "name": "ethical-and-intellectual-theory",
+          "path": "reference/ethical-and-intellectual-theory",
+          "browse_url": "https://github.com/dastardlyrat/this-repository-machine-interface/tree/76e3e4639c591877ba796c6f7b0cafdf32e676c6/reference/ethical-and-intellectual-theory",
+          "entries": [
+            {
+              "title": "Opt-in theory reference bundle (non-executing)",
+              "path": "reference/ethical-and-intellectual-theory/README.md",
+              "url": "https://github.com/dastardlyrat/this-repository-machine-interface/blob/76e3e4639c591877ba796c6f7b0cafdf32e676c6/reference/ethical-and-intellectual-theory/README.md"
+            },
+            {
+              "title": "Opt-in theory manifest",
+              "path": "reference/ethical-and-intellectual-theory/manifest.json",
+              "url": "https://github.com/dastardlyrat/this-repository-machine-interface/blob/76e3e4639c591877ba796c6f7b0cafdf32e676c6/reference/ethical-and-intellectual-theory/manifest.json",
+              "raw_json_url": "https://raw.githubusercontent.com/dastardlyrat/this-repository-machine-interface/76e3e4639c591877ba796c6f7b0cafdf32e676c6/reference/ethical-and-intellectual-theory/manifest.json"
+            }
+          ],
+          "areas": []
+        }
+      ]
+    }
+  ]
+}

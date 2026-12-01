@@ -1,0 +1,28 @@
+{
+  "schema": "repository-navigation-map/1",
+  "repository": "dastardlyrat/WindowsPowerPlanExplorer",
+  "repository_url": "https://github.com/dastardlyrat/WindowsPowerPlanExplorer",
+  "revision": "195922ae08d848e6a73944c7feff1be95b359381",
+  "branch": "main",
+  "mode": "REFERENCE_ONLY",
+  "coverage": "Selected public entry points grouped by their real repository directories. A map is not an exhaustive file inventory or permission to execute.",
+  "entries": [
+    {
+      "title": "Project overview",
+      "path": "README.md",
+      "url": "https://github.com/dastardlyrat/WindowsPowerPlanExplorer/blob/195922ae08d848e6a73944c7feff1be95b359381/README.md"
+    },
+    {
+      "title": "Detailed manual",
+      "path": "PowerExplorer_README.txt",
+      "url": "https://github.com/dastardlyrat/WindowsPowerPlanExplorer/blob/195922ae08d848e6a73944c7feff1be95b359381/PowerExplorer_README.txt"
+    },
+    {
+      "title": "Reference knowledge file",
+      "path": "PowerExplorer_Knowledge.json",
+      "url": "https://github.com/dastardlyrat/WindowsPowerPlanExplorer/blob/195922ae08d848e6a73944c7feff1be95b359381/PowerExplorer_Knowledge.json",
+      "raw_json_url": "https://raw.githubusercontent.com/dastardlyrat/WindowsPowerPlanExplorer/195922ae08d848e6a73944c7feff1be95b359381/PowerExplorer_Knowledge.json"
+    }
+  ],
+  "areas": []
+}

@@ -1,0 +1,45 @@
+{
+  "schema": "repository-navigation-map/1",
+  "repository": "dastardlyrat/m.A.R.S.-Persistent-Tool-less-Amorphous-Workspace",
+  "repository_url": "https://github.com/dastardlyrat/m.A.R.S.-Persistent-Tool-less-Amorphous-Workspace",
+  "revision": "286a373d5cd8fd6e7ae4f38eb538c386f0a08377",
+  "branch": "main",
+  "mode": "REFERENCE_ONLY",
+  "coverage": "Selected public entry points grouped by their real repository directories. A map is not an exhaustive file inventory or permission to execute.",
+  "entries": [
+    {
+      "title": "Workspace overview",
+      "path": "README.md",
+      "url": "https://github.com/dastardlyrat/m.A.R.S.-Persistent-Tool-less-Amorphous-Workspace/blob/286a373d5cd8fd6e7ae4f38eb538c386f0a08377/README.md"
+    }
+  ],
+  "areas": [
+    {
+      "name": "seed",
+      "path": "seed",
+      "browse_url": "https://github.com/dastardlyrat/m.A.R.S.-Persistent-Tool-less-Amorphous-Workspace/tree/286a373d5cd8fd6e7ae4f38eb538c386f0a08377/seed",
+      "entries": [
+        {
+          "title": "Workspace seed",
+          "path": "seed/WORKSPACE_SEED.json",
+          "url": "https://github.com/dastardlyrat/m.A.R.S.-Persistent-Tool-less-Amorphous-Workspace/blob/286a373d5cd8fd6e7ae4f38eb538c386f0a08377/seed/WORKSPACE_SEED.json",
+          "raw_json_url": "https://raw.githubusercontent.com/dastardlyrat/m.A.R.S.-Persistent-Tool-less-Amorphous-Workspace/286a373d5cd8fd6e7ae4f38eb538c386f0a08377/seed/WORKSPACE_SEED.json"
+        }
+      ],
+      "areas": []
+    },
+    {
+      "name": "resources",
+      "path": "resources",
+      "browse_url": "https://github.com/dastardlyrat/m.A.R.S.-Persistent-Tool-less-Amorphous-Workspace/tree/286a373d5cd8fd6e7ae4f38eb538c386f0a08377/resources",
+      "entries": [
+        {
+          "title": "Error-and-lesson registry proposal",
+          "path": "resources/EXTERNAL_ERROR_LESSON_REGISTRY.md",
+          "url": "https://github.com/dastardlyrat/m.A.R.S.-Persistent-Tool-less-Amorphous-Workspace/blob/286a373d5cd8fd6e7ae4f38eb538c386f0a08377/resources/EXTERNAL_ERROR_LESSON_REGISTRY.md"
+        }
+      ],
+      "areas": []
+    }
+  ]
+}

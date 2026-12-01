@@ -1,0 +1,81 @@
+{
+  "schema": "repository-navigation-map/1",
+  "repository": "dastardlyrat/Occult-Box",
+  "repository_url": "https://github.com/dastardlyrat/Occult-Box",
+  "revision": "bbc29c97e033dd3f2d034e57556c162477c82999",
+  "branch": "main",
+  "mode": "REFERENCE_ONLY",
+  "coverage": "Selected public entry points grouped by their real repository directories. A map is not an exhaustive file inventory or permission to execute.",
+  "entries": [
+    {
+      "title": "Complete shader catalog",
+      "path": "README.md",
+      "url": "https://github.com/dastardlyrat/Occult-Box/blob/bbc29c97e033dd3f2d034e57556c162477c82999/README.md"
+    }
+  ],
+  "areas": [
+    {
+      "name": "black_wand",
+      "path": "black_wand",
+      "browse_url": "https://github.com/dastardlyrat/Occult-Box/tree/bbc29c97e033dd3f2d034e57556c162477c82999/black_wand",
+      "entries": [],
+      "areas": [
+        {
+          "name": "effects",
+          "path": "black_wand/effects",
+          "browse_url": "https://github.com/dastardlyrat/Occult-Box/tree/bbc29c97e033dd3f2d034e57556c162477c82999/black_wand/effects",
+          "entries": [
+            {
+              "title": "Black Wand example",
+              "path": "black_wand/effects/BlackWand_01_SmartAA_EdgeClean.fx",
+              "url": "https://github.com/dastardlyrat/Occult-Box/blob/bbc29c97e033dd3f2d034e57556c162477c82999/black_wand/effects/BlackWand_01_SmartAA_EdgeClean.fx"
+            }
+          ],
+          "areas": []
+        }
+      ]
+    },
+    {
+      "name": "book_of_death",
+      "path": "book_of_death",
+      "browse_url": "https://github.com/dastardlyrat/Occult-Box/tree/bbc29c97e033dd3f2d034e57556c162477c82999/book_of_death",
+      "entries": [],
+      "areas": [
+        {
+          "name": "effects",
+          "path": "book_of_death/effects",
+          "browse_url": "https://github.com/dastardlyrat/Occult-Box/tree/bbc29c97e033dd3f2d034e57556c162477c82999/book_of_death/effects",
+          "entries": [
+            {
+              "title": "Book of Death example",
+              "path": "book_of_death/effects/BlueSmoke.fx",
+              "url": "https://github.com/dastardlyrat/Occult-Box/blob/bbc29c97e033dd3f2d034e57556c162477c82999/book_of_death/effects/BlueSmoke.fx"
+            }
+          ],
+          "areas": []
+        }
+      ]
+    },
+    {
+      "name": "API",
+      "path": "API",
+      "browse_url": "https://github.com/dastardlyrat/Occult-Box/tree/bbc29c97e033dd3f2d034e57556c162477c82999/API",
+      "entries": [],
+      "areas": [
+        {
+          "name": "0.1.0",
+          "path": "API/0.1.0",
+          "browse_url": "https://github.com/dastardlyrat/Occult-Box/tree/bbc29c97e033dd3f2d034e57556c162477c82999/API/0.1.0",
+          "entries": [
+            {
+              "title": "0.1.0 overview",
+              "path": "API/0.1.0/README.md",
+              "url": "https://github.com/dastardlyrat/Occult-Box/blob/bbc29c97e033dd3f2d034e57556c162477c82999/API/0.1.0/README.md"
+            }
+          ],
+          "areas": []
+        }
+      ]
+    }
+  ]
+}

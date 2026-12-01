@@ -1,0 +1,31 @@
+{
+  "schema": "repository-navigation-map/1",
+  "repository": "dastardlyrat/lazara",
+  "repository_url": "https://github.com/dastardlyrat/lazara",
+  "revision": "f9bd52ea438f69235bf25265b60dd83dd6e17935",
+  "branch": "main",
+  "mode": "REFERENCE_ONLY",
+  "coverage": "Selected public entry points grouped by their real repository directories. A map is not an exhaustive file inventory or permission to execute.",
+  "entries": [
+    {
+      "title": "Core overview, processing and controls",
+      "path": "README.md",
+      "url": "https://github.com/dastardlyrat/lazara/blob/f9bd52ea438f69235bf25265b60dd83dd6e17935/README.md"
+    }
+  ],
+  "areas": [
+    {
+      "name": "docs",
+      "path": "docs",
+      "browse_url": "https://github.com/dastardlyrat/lazara/tree/f9bd52ea438f69235bf25265b60dd83dd6e17935/docs",
+      "entries": [
+        {
+          "title": "Recorded validation and live-test limits",
+          "path": "docs/VALIDATION.md",
+          "url": "https://github.com/dastardlyrat/lazara/blob/f9bd52ea438f69235bf25265b60dd83dd6e17935/docs/VALIDATION.md"
+        }
+      ],
+      "areas": []
+    }
+  ]
+}

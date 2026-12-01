@@ -1,0 +1,57 @@
+{
+  "schema": "repository-navigation-map/1",
+  "repository": "dastardlyrat/ai-collaborator-self-profile",
+  "repository_url": "https://github.com/dastardlyrat/ai-collaborator-self-profile",
+  "revision": "f24ac2ef32368527299d32a4ac317b7aaa39278d",
+  "branch": "main",
+  "mode": "REFERENCE_ONLY",
+  "coverage": "Selected public entry points grouped by their real repository directories. A map is not an exhaustive file inventory or permission to execute.",
+  "entries": [
+    {
+      "title": "Project overview",
+      "path": "README.md",
+      "url": "https://github.com/dastardlyrat/ai-collaborator-self-profile/blob/f24ac2ef32368527299d32a4ac317b7aaa39278d/README.md"
+    }
+  ],
+  "areas": [
+    {
+      "name": "vesper",
+      "path": "vesper",
+      "browse_url": "https://github.com/dastardlyrat/ai-collaborator-self-profile/tree/f24ac2ef32368527299d32a4ac317b7aaa39278d/vesper",
+      "entries": [
+        {
+          "title": "Vesper profile",
+          "path": "vesper/README.md",
+          "url": "https://github.com/dastardlyrat/ai-collaborator-self-profile/blob/f24ac2ef32368527299d32a4ac317b7aaa39278d/vesper/README.md"
+        }
+      ],
+      "areas": []
+    },
+    {
+      "name": "collaboration",
+      "path": "collaboration",
+      "browse_url": "https://github.com/dastardlyrat/ai-collaborator-self-profile/tree/f24ac2ef32368527299d32a4ac317b7aaa39278d/collaboration",
+      "entries": [
+        {
+          "title": "Collaboration method",
+          "path": "collaboration/README.md",
+          "url": "https://github.com/dastardlyrat/ai-collaborator-self-profile/blob/f24ac2ef32368527299d32a4ac317b7aaa39278d/collaboration/README.md"
+        }
+      ],
+      "areas": []
+    },
+    {
+      "name": "three-magi",
+      "path": "three-magi",
+      "browse_url": "https://github.com/dastardlyrat/ai-collaborator-self-profile/tree/f24ac2ef32368527299d32a4ac317b7aaa39278d/three-magi",
+      "entries": [
+        {
+          "title": "Three Magi study",
+          "path": "three-magi/README.md",
+          "url": "https://github.com/dastardlyrat/ai-collaborator-self-profile/blob/f24ac2ef32368527299d32a4ac317b7aaa39278d/three-magi/README.md"
+        }
+      ],
+      "areas": []
+    }
+  ]
+}

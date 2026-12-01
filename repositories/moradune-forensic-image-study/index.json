@@ -1,0 +1,23 @@
+{
+  "schema": "repository-navigation-map/1",
+  "repository": "dastardlyrat/moradune-forensic-image-study",
+  "repository_url": "https://github.com/dastardlyrat/moradune-forensic-image-study",
+  "revision": "291681fa1d6c11a9a51a2c382d22234978be0fed",
+  "branch": "main",
+  "mode": "REFERENCE_ONLY",
+  "coverage": "Selected public entry points grouped by their real repository directories. A map is not an exhaustive file inventory or permission to execute.",
+  "entries": [
+    {
+      "title": "Study overview and attribution",
+      "path": "README.md",
+      "url": "https://github.com/dastardlyrat/moradune-forensic-image-study/blob/291681fa1d6c11a9a51a2c382d22234978be0fed/README.md"
+    },
+    {
+      "title": "Cross-study record",
+      "path": "moradune_cross_study.json",
+      "url": "https://github.com/dastardlyrat/moradune-forensic-image-study/blob/291681fa1d6c11a9a51a2c382d22234978be0fed/moradune_cross_study.json",
+      "raw_json_url": "https://raw.githubusercontent.com/dastardlyrat/moradune-forensic-image-study/291681fa1d6c11a9a51a2c382d22234978be0fed/moradune_cross_study.json"
+    }
+  ],
+  "areas": []
+}

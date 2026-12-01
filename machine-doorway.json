@@ -21,5 +21,6 @@
     "original_manifest": "https://raw.githubusercontent.com/dastardlyrat/this-repository-machine-interface/76e3e4639c591877ba796c6f7b0cafdf32e676c6/reference/ethical-and-intellectual-theory/manifest.json",
     "bounded_reading_index": "https://dastardlyrat.github.io/machine-reading/index.json",
     "max_range_bytes": 8192
-  }
+  },
+  "repository_navigation": "https://dastardlyrat.github.io/repository-navigation.json"
 }

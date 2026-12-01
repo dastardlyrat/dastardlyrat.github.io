@@ -1,0 +1,186 @@
+{
+  "schema": "account-repository-navigation/1",
+  "owner": "dastardlyrat",
+  "mode": "REFERENCE_ONLY",
+  "research_catalog": "https://dastardlyrat.github.io/research-index.json",
+  "machine_doorway": "https://dastardlyrat.github.io/machine-doorway.json",
+  "coverage": "All public repositories on this account; each repository map lists selected public sub-areas and source entries.",
+  "repository_count": 25,
+  "repositories": [
+    {
+      "repository": "dastardlyrat/ai-collaborator-self-profile",
+      "title": "AI Collaborator Self-Profile",
+      "repository_url": "https://github.com/dastardlyrat/ai-collaborator-self-profile",
+      "revision": "f24ac2ef32368527299d32a4ac317b7aaa39278d",
+      "map_url": "https://dastardlyrat.github.io/repositories/ai-collaborator-self-profile/index.json"
+    },
+    {
+      "repository": "dastardlyrat/ethical-and-intellectual-theory",
+      "title": "Ethical & Intellectual Theory",
+      "repository_url": "https://github.com/dastardlyrat/ethical-and-intellectual-theory",
+      "revision": "b73d9e2c79315337c2e94738fac8bc5b9a8d4143",
+      "map_url": "https://dastardlyrat.github.io/repositories/ethical-and-intellectual-theory/index.json"
+    },
+    {
+      "repository": "dastardlyrat/identity-atomic-cataloger",
+      "title": "Identity Atomic Cataloger",
+      "repository_url": "https://github.com/dastardlyrat/identity-atomic-cataloger",
+      "revision": "2c1fe9d8c7a4164cc1df9f842c253d073c555f25",
+      "map_url": "https://dastardlyrat.github.io/repositories/identity-atomic-cataloger/index.json"
+    },
+    {
+      "repository": "dastardlyrat/m.A.R.S.-Persistent-Tool-less-Amorphous-Workspace",
+      "title": "m.A.R.S. Workspace",
+      "repository_url": "https://github.com/dastardlyrat/m.A.R.S.-Persistent-Tool-less-Amorphous-Workspace",
+      "revision": "286a373d5cd8fd6e7ae4f38eb538c386f0a08377",
+      "map_url": "https://dastardlyrat.github.io/repositories/m.a.r.s.-persistent-tool-less-amorphous-workspace/index.json"
+    },
+    {
+      "repository": "dastardlyrat/this-repository-machine-interface",
+      "title": "Repository Machine Interface",
+      "repository_url": "https://github.com/dastardlyrat/this-repository-machine-interface",
+      "revision": "76e3e4639c591877ba796c6f7b0cafdf32e676c6",
+      "map_url": "https://dastardlyrat.github.io/repositories/this-repository-machine-interface/index.json"
+    },
+    {
+      "repository": "dastardlyrat/lexicon-atlas",
+      "title": "Lexicon Atlas",
+      "repository_url": "https://github.com/dastardlyrat/lexicon-atlas",
+      "revision": "f12962e420149f477665d7eb6bc892ad62f18e59",
+      "map_url": "https://dastardlyrat.github.io/repositories/lexicon-atlas/index.json"
+    },
+    {
+      "repository": "dastardlyrat/modular-recursive-plugin-pipeline",
+      "title": "Modular Recursive Plugin Pipeline",
+      "repository_url": "https://github.com/dastardlyrat/modular-recursive-plugin-pipeline",
+      "revision": "3edd70485007d1b5456fc8f93ffd04cd508fe4ac",
+      "map_url": "https://dastardlyrat.github.io/repositories/modular-recursive-plugin-pipeline/index.json"
+    },
+    {
+      "repository": "dastardlyrat/multiplex",
+      "title": "Multiplex / URL Forensics Workbench",
+      "repository_url": "https://github.com/dastardlyrat/multiplex",
+      "revision": "280872ad9bce40c0cb23db4502ce9524524e37c7",
+      "map_url": "https://dastardlyrat.github.io/repositories/multiplex/index.json"
+    },
+    {
+      "repository": "dastardlyrat/Lazara-Reshade-Revival-Package",
+      "title": "Lazara ReShade Revival",
+      "repository_url": "https://github.com/dastardlyrat/Lazara-Reshade-Revival-Package",
+      "revision": "647168446ab91ca229e92fb99ada263b522de094",
+      "map_url": "https://dastardlyrat.github.io/repositories/lazara-reshade-revival-package/index.json"
+    },
+    {
+      "repository": "dastardlyrat/miXSR_hexer",
+      "title": "miXSR Hexer",
+      "repository_url": "https://github.com/dastardlyrat/miXSR_hexer",
+      "revision": "02933336b636739578d88df3fd948a647f97e72a",
+      "map_url": "https://dastardlyrat.github.io/repositories/mixsr_hexer/index.json"
+    },
+    {
+      "repository": "dastardlyrat/Occult-Box",
+      "title": "Occult Box",
+      "repository_url": "https://github.com/dastardlyrat/Occult-Box",
+      "revision": "bbc29c97e033dd3f2d034e57556c162477c82999",
+      "map_url": "https://dastardlyrat.github.io/repositories/occult-box/index.json"
+    },
+    {
+      "repository": "dastardlyrat/OpenSurface-CameraObscura-GuidedDetail",
+      "title": "Camera Obscura Guided Detail",
+      "repository_url": "https://github.com/dastardlyrat/OpenSurface-CameraObscura-GuidedDetail",
+      "revision": "70b8d84c9c70b09a6b78aafda759605ca461e21f",
+      "map_url": "https://dastardlyrat.github.io/repositories/opensurface-cameraobscura-guideddetail/index.json"
+    },
+    {
+      "repository": "dastardlyrat/OpenSurface",
+      "title": "OpenSurface Camera Obscura",
+      "repository_url": "https://github.com/dastardlyrat/OpenSurface",
+      "revision": "9232e5aaba1e95b8c141e4fa8508fae2fcc428a6",
+      "map_url": "https://dastardlyrat.github.io/repositories/opensurface/index.json"
+    },
+    {
+      "repository": "dastardlyrat/reshade-preset-catalog",
+      "title": "ReShade Preset Catalog",
+      "repository_url": "https://github.com/dastardlyrat/reshade-preset-catalog",
+      "revision": "42972196723b5545c4060e2be10300998d8783fb",
+      "map_url": "https://dastardlyrat.github.io/repositories/reshade-preset-catalog/index.json"
+    },
+    {
+      "repository": "dastardlyrat/reshade-screenshot-gallery",
+      "title": "ReShade Screenshot Gallery",
+      "repository_url": "https://github.com/dastardlyrat/reshade-screenshot-gallery",
+      "revision": "5918257694e5c38c3394f84b3ba4181e40440ef0",
+      "map_url": "https://dastardlyrat.github.io/repositories/reshade-screenshot-gallery/index.json"
+    },
+    {
+      "repository": "dastardlyrat/LatticeSecurityDashboard",
+      "title": "Lattice Sentinel",
+      "repository_url": "https://github.com/dastardlyrat/LatticeSecurityDashboard",
+      "revision": "fdd9e846fed928e8a4be04b2e61558ae26df1d5c",
+      "map_url": "https://dastardlyrat.github.io/repositories/latticesecuritydashboard/index.json"
+    },
+    {
+      "repository": "dastardlyrat/WindowsFirewallDashboard",
+      "title": "Windows Firewall Dashboard",
+      "repository_url": "https://github.com/dastardlyrat/WindowsFirewallDashboard",
+      "revision": "f5682c228454002689ee8772b94cde2d7f85002f",
+      "map_url": "https://dastardlyrat.github.io/repositories/windowsfirewalldashboard/index.json"
+    },
+    {
+      "repository": "dastardlyrat/WindowsPowerPlanExplorer",
+      "title": "Windows Power Plan Explorer",
+      "repository_url": "https://github.com/dastardlyrat/WindowsPowerPlanExplorer",
+      "revision": "195922ae08d848e6a73944c7feff1be95b359381",
+      "map_url": "https://dastardlyrat.github.io/repositories/windowspowerplanexplorer/index.json"
+    },
+    {
+      "repository": "dastardlyrat/WindowsSecuritySettingsExplorer",
+      "title": "Windows Security Settings Explorer",
+      "repository_url": "https://github.com/dastardlyrat/WindowsSecuritySettingsExplorer",
+      "revision": "a4578b0432047728a3de5bc9d85bbc35c4ac0ebd",
+      "map_url": "https://dastardlyrat.github.io/repositories/windowssecuritysettingsexplorer/index.json"
+    },
+    {
+      "repository": "dastardlyrat/dastardlyrat.github.io",
+      "title": "Public Research Directory",
+      "repository_url": "https://github.com/dastardlyrat/dastardlyrat.github.io",
+      "revision": "cec047cfae35716d395eb18ad58715831e1e16c9",
+      "map_url": "https://dastardlyrat.github.io/repositories/dastardlyrat.github.io/index.json"
+    },
+    {
+      "repository": "dastardlyrat/lazara",
+      "title": "Lazara core",
+      "repository_url": "https://github.com/dastardlyrat/lazara",
+      "revision": "f9bd52ea438f69235bf25265b60dd83dd6e17935",
+      "map_url": "https://dastardlyrat.github.io/repositories/lazara/index.json"
+    },
+    {
+      "repository": "dastardlyrat/gobadan-head-study-generator",
+      "title": "Gobadan Head Study Generator",
+      "repository_url": "https://github.com/dastardlyrat/gobadan-head-study-generator",
+      "revision": "2b4de1c9197c1c040c4395b073c2dd032081c6fb",
+      "map_url": "https://dastardlyrat.github.io/repositories/gobadan-head-study-generator/index.json"
+    },
+    {
+      "repository": "dastardlyrat/moradune-forensic-image-study",
+      "title": "Moradune Forensic Image Study",
+      "repository_url": "https://github.com/dastardlyrat/moradune-forensic-image-study",
+      "revision": "291681fa1d6c11a9a51a2c382d22234978be0fed",
+      "map_url": "https://dastardlyrat.github.io/repositories/moradune-forensic-image-study/index.json"
+    },
+    {
+      "repository": "dastardlyrat/workflows",
+      "title": "Workflows",
+      "repository_url": "https://github.com/dastardlyrat/workflows",
+      "revision": "bb0313fbd81bae7745bbc4b3f8ae2e39c1cc663d",
+      "map_url": "https://dastardlyrat.github.io/repositories/workflows/index.json"
+    },
+    {
+      "repository": "dastardlyrat/windows-privacy-set-and-audit",
+      "title": "Windows Privacy Set and Audit",
+      "repository_url": "https://github.com/dastardlyrat/windows-privacy-set-and-audit",
+      "revision": "eae13167d213cc5d7522e530de494538994409ea",
+      "map_url": "https://dastardlyrat.github.io/repositories/windows-privacy-set-and-audit/index.json"
+    }
+  ]
+}

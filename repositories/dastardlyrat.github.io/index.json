@@ -1,0 +1,59 @@
+{
+  "schema": "repository-navigation-map/1",
+  "repository": "dastardlyrat/dastardlyrat.github.io",
+  "repository_url": "https://github.com/dastardlyrat/dastardlyrat.github.io",
+  "revision": "cec047cfae35716d395eb18ad58715831e1e16c9",
+  "branch": "main",
+  "mode": "REFERENCE_ONLY",
+  "coverage": "Selected public entry points grouped by their real repository directories. A map is not an exhaustive file inventory or permission to execute.",
+  "entries": [
+    {
+      "title": "Home",
+      "path": "index.html",
+      "url": "https://github.com/dastardlyrat/dastardlyrat.github.io/blob/cec047cfae35716d395eb18ad58715831e1e16c9/index.html"
+    },
+    {
+      "title": "Research map",
+      "path": "research.html",
+      "url": "https://github.com/dastardlyrat/dastardlyrat.github.io/blob/cec047cfae35716d395eb18ad58715831e1e16c9/research.html"
+    },
+    {
+      "title": "Machine navigation",
+      "path": "machine.html",
+      "url": "https://github.com/dastardlyrat/dastardlyrat.github.io/blob/cec047cfae35716d395eb18ad58715831e1e16c9/machine.html"
+    },
+    {
+      "title": "Public research catalog",
+      "path": "research-index.json",
+      "url": "https://github.com/dastardlyrat/dastardlyrat.github.io/blob/cec047cfae35716d395eb18ad58715831e1e16c9/research-index.json",
+      "raw_json_url": "https://raw.githubusercontent.com/dastardlyrat/dastardlyrat.github.io/cec047cfae35716d395eb18ad58715831e1e16c9/research-index.json"
+    },
+    {
+      "title": "Index audit",
+      "path": "INDEX_AUDIT_2026-11-23.md",
+      "url": "https://github.com/dastardlyrat/dastardlyrat.github.io/blob/cec047cfae35716d395eb18ad58715831e1e16c9/INDEX_AUDIT_2026-11-23.md"
+    },
+    {
+      "title": "Pinned machine doorway",
+      "path": "machine-doorway.json",
+      "url": "https://github.com/dastardlyrat/dastardlyrat.github.io/blob/cec047cfae35716d395eb18ad58715831e1e16c9/machine-doorway.json",
+      "raw_json_url": "https://raw.githubusercontent.com/dastardlyrat/dastardlyrat.github.io/cec047cfae35716d395eb18ad58715831e1e16c9/machine-doorway.json"
+    }
+  ],
+  "areas": [
+    {
+      "name": "machine-reading",
+      "path": "machine-reading",
+      "browse_url": "https://github.com/dastardlyrat/dastardlyrat.github.io/tree/cec047cfae35716d395eb18ad58715831e1e16c9/machine-reading",
+      "entries": [
+        {
+          "title": "Bounded theory reading tier",
+          "path": "machine-reading/index.json",
+          "url": "https://github.com/dastardlyrat/dastardlyrat.github.io/blob/cec047cfae35716d395eb18ad58715831e1e16c9/machine-reading/index.json",
+          "raw_json_url": "https://raw.githubusercontent.com/dastardlyrat/dastardlyrat.github.io/cec047cfae35716d395eb18ad58715831e1e16c9/machine-reading/index.json"
+        }
+      ],
+      "areas": []
+    }
+  ]
+}

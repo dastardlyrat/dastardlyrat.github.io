@@ -1,0 +1,36 @@
+{
+  "schema": "repository-navigation-map/1",
+  "repository": "dastardlyrat/miXSR_hexer",
+  "repository_url": "https://github.com/dastardlyrat/miXSR_hexer",
+  "revision": "02933336b636739578d88df3fd948a647f97e72a",
+  "branch": "main",
+  "mode": "REFERENCE_ONLY",
+  "coverage": "Selected public entry points grouped by their real repository directories. A map is not an exhaustive file inventory or permission to execute.",
+  "entries": [
+    {
+      "title": "Project overview",
+      "path": "README.md",
+      "url": "https://github.com/dastardlyrat/miXSR_hexer/blob/02933336b636739578d88df3fd948a647f97e72a/README.md"
+    },
+    {
+      "title": "Usage restrictions",
+      "path": "LICENSE.md",
+      "url": "https://github.com/dastardlyrat/miXSR_hexer/blob/02933336b636739578d88df3fd948a647f97e72a/LICENSE.md"
+    }
+  ],
+  "areas": [
+    {
+      "name": "Orchestrator",
+      "path": "Orchestrator",
+      "browse_url": "https://github.com/dastardlyrat/miXSR_hexer/tree/02933336b636739578d88df3fd948a647f97e72a/Orchestrator",
+      "entries": [
+        {
+          "title": "Shared-mask orchestrator",
+          "path": "Orchestrator/miXSR_FC_shared_mask_orchestrator.fx",
+          "url": "https://github.com/dastardlyrat/miXSR_hexer/blob/02933336b636739578d88df3fd948a647f97e72a/Orchestrator/miXSR_FC_shared_mask_orchestrator.fx"
+        }
+      ],
+      "areas": []
+    }
+  ]
+}

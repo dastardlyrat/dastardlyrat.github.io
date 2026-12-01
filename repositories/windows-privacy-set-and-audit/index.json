@@ -1,0 +1,27 @@
+{
+  "schema": "repository-navigation-map/1",
+  "repository": "dastardlyrat/windows-privacy-set-and-audit",
+  "repository_url": "https://github.com/dastardlyrat/windows-privacy-set-and-audit",
+  "revision": "eae13167d213cc5d7522e530de494538994409ea",
+  "branch": "main",
+  "mode": "REFERENCE_ONLY",
+  "coverage": "Selected public entry points grouped by their real repository directories. A map is not an exhaustive file inventory or permission to execute.",
+  "entries": [
+    {
+      "title": "Project overview",
+      "path": "README.md",
+      "url": "https://github.com/dastardlyrat/windows-privacy-set-and-audit/blob/eae13167d213cc5d7522e530de494538994409ea/README.md"
+    },
+    {
+      "title": "Validation and release checklist",
+      "path": "PUBLIC_RELEASE_CHECKLIST.md",
+      "url": "https://github.com/dastardlyrat/windows-privacy-set-and-audit/blob/eae13167d213cc5d7522e530de494538994409ea/PUBLIC_RELEASE_CHECKLIST.md"
+    },
+    {
+      "title": "License status",
+      "path": "LICENSE_STATUS.md",
+      "url": "https://github.com/dastardlyrat/windows-privacy-set-and-audit/blob/eae13167d213cc5d7522e530de494538994409ea/LICENSE_STATUS.md"
+    }
+  ],
+  "areas": []
+}

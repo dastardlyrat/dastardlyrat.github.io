@@ -1,0 +1,63 @@
+{
+  "schema": "repository-navigation-map/1",
+  "repository": "dastardlyrat/lexicon-atlas",
+  "repository_url": "https://github.com/dastardlyrat/lexicon-atlas",
+  "revision": "f12962e420149f477665d7eb6bc892ad62f18e59",
+  "branch": "main",
+  "mode": "REFERENCE_ONLY",
+  "coverage": "Selected public entry points grouped by their real repository directories. A map is not an exhaustive file inventory or permission to execute.",
+  "entries": [
+    {
+      "title": "Project and build status",
+      "path": "README.md",
+      "url": "https://github.com/dastardlyrat/lexicon-atlas/blob/f12962e420149f477665d7eb6bc892ad62f18e59/README.md"
+    },
+    {
+      "title": "Data installation",
+      "path": "DATA_INSTALLATION.md",
+      "url": "https://github.com/dastardlyrat/lexicon-atlas/blob/f12962e420149f477665d7eb6bc892ad62f18e59/DATA_INSTALLATION.md"
+    }
+  ],
+  "areas": [
+    {
+      "name": "dist",
+      "path": "dist",
+      "browse_url": "https://github.com/dastardlyrat/lexicon-atlas/tree/f12962e420149f477665d7eb6bc892ad62f18e59/dist",
+      "entries": [
+        {
+          "title": "Lexical source ledger",
+          "path": "dist/resources.html",
+          "url": "https://github.com/dastardlyrat/lexicon-atlas/blob/f12962e420149f477665d7eb6bc892ad62f18e59/dist/resources.html"
+        }
+      ],
+      "areas": [
+        {
+          "name": "data",
+          "path": "dist/data",
+          "browse_url": "https://github.com/dastardlyrat/lexicon-atlas/tree/f12962e420149f477665d7eb6bc892ad62f18e59/dist/data",
+          "entries": [
+            {
+              "title": "data overview",
+              "path": "dist/data/README.md",
+              "url": "https://github.com/dastardlyrat/lexicon-atlas/blob/f12962e420149f477665d7eb6bc892ad62f18e59/dist/data/README.md"
+            }
+          ],
+          "areas": []
+        }
+      ]
+    },
+    {
+      "name": "desktop",
+      "path": "desktop",
+      "browse_url": "https://github.com/dastardlyrat/lexicon-atlas/tree/f12962e420149f477665d7eb6bc892ad62f18e59/desktop",
+      "entries": [
+        {
+          "title": "desktop overview",
+          "path": "desktop/README.md",
+          "url": "https://github.com/dastardlyrat/lexicon-atlas/blob/f12962e420149f477665d7eb6bc892ad62f18e59/desktop/README.md"
+        }
+      ],
+      "areas": []
+    }
+  ]
+}

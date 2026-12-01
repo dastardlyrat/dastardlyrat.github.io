@@ -1,0 +1,39 @@
+{
+  "schema": "repository-navigation-map/1",
+  "repository": "dastardlyrat/Lazara-Reshade-Revival-Package",
+  "repository_url": "https://github.com/dastardlyrat/Lazara-Reshade-Revival-Package",
+  "revision": "647168446ab91ca229e92fb99ada263b522de094",
+  "branch": "main",
+  "mode": "REFERENCE_ONLY",
+  "coverage": "Selected public entry points grouped by their real repository directories. A map is not an exhaustive file inventory or permission to execute.",
+  "entries": [
+    {
+      "title": "Project overview",
+      "path": "README.md",
+      "url": "https://github.com/dastardlyrat/Lazara-Reshade-Revival-Package/blob/647168446ab91ca229e92fb99ada263b522de094/README.md"
+    }
+  ],
+  "areas": [
+    {
+      "name": "docs",
+      "path": "docs",
+      "browse_url": "https://github.com/dastardlyrat/Lazara-Reshade-Revival-Package/tree/647168446ab91ca229e92fb99ada263b522de094/docs",
+      "entries": [],
+      "areas": [
+        {
+          "name": "images",
+          "path": "docs/images",
+          "browse_url": "https://github.com/dastardlyrat/Lazara-Reshade-Revival-Package/tree/647168446ab91ca229e92fb99ada263b522de094/docs/images",
+          "entries": [
+            {
+              "title": "Image evidence ledger",
+              "path": "docs/images/README.md",
+              "url": "https://github.com/dastardlyrat/Lazara-Reshade-Revival-Package/blob/647168446ab91ca229e92fb99ada263b522de094/docs/images/README.md"
+            }
+          ],
+          "areas": []
+        }
+      ]
+    }
+  ]
+}

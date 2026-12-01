@@ -1,0 +1,22 @@
+{
+  "schema": "repository-navigation-map/1",
+  "repository": "dastardlyrat/WindowsFirewallDashboard",
+  "repository_url": "https://github.com/dastardlyrat/WindowsFirewallDashboard",
+  "revision": "f5682c228454002689ee8772b94cde2d7f85002f",
+  "branch": "main",
+  "mode": "REFERENCE_ONLY",
+  "coverage": "Selected public entry points grouped by their real repository directories. A map is not an exhaustive file inventory or permission to execute.",
+  "entries": [
+    {
+      "title": "Project overview",
+      "path": "README.md",
+      "url": "https://github.com/dastardlyrat/WindowsFirewallDashboard/blob/f5682c228454002689ee8772b94cde2d7f85002f/README.md"
+    },
+    {
+      "title": "PowerShell collector",
+      "path": "collect.ps1",
+      "url": "https://github.com/dastardlyrat/WindowsFirewallDashboard/blob/f5682c228454002689ee8772b94cde2d7f85002f/collect.ps1"
+    }
+  ],
+  "areas": []
+}

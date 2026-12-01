@@ -1,0 +1,22 @@
+{
+  "schema": "account-compact-navigation/1",
+  "owner": "dastardlyrat",
+  "max_navigation_bytes": 8192,
+  "mode": "REFERENCE_ONLY",
+  "full_map": "https://dastardlyrat.github.io/repository-navigation.json",
+  "repository_count": 25,
+  "pages": [
+    {
+      "page": 1,
+      "url": "https://dastardlyrat.github.io/compact-navigation/93a60a76d787e3f2/page-01.json",
+      "bytes": 8031,
+      "sha256": "2d091eaea63bc19814414124be0de36bc4da9e4be7e01e6e2a6e507a9f5acd1c"
+    },
+    {
+      "page": 2,
+      "url": "https://dastardlyrat.github.io/compact-navigation/93a60a76d787e3f2/page-02.json",
+      "bytes": 2093,
+      "sha256": "cd6368bc0944ea4d8bc709322dc0108eb9882d24fd3fcc029f1c6bb586c1a727"
+    }
+  ]
+}

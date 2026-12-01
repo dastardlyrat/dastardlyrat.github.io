@@ -1,0 +1,208 @@
+{
+  "schema": "account-compact-navigation-page/1",
+  "owner": "dastardlyrat",
+  "page": 1,
+  "mode": "REFERENCE_ONLY",
+  "repositories": [
+    {
+      "repository": "dastardlyrat/ai-collaborator-self-profile",
+      "revision": "f24ac2ef32368527299d32a4ac317b7aaa39278d",
+      "map_kind": "DIRECT",
+      "map": {
+        "url": "https://dastardlyrat.github.io/repositories/ai-collaborator-self-profile/index.json",
+        "bytes": 2986,
+        "sha256": "8136af85fa0861234d20dfb231ddec918d09b5f1b6bab8ab097918450b73ab52"
+      }
+    },
+    {
+      "repository": "dastardlyrat/ethical-and-intellectual-theory",
+      "revision": "b73d9e2c79315337c2e94738fac8bc5b9a8d4143",
+      "map_kind": "DIRECT",
+      "map": {
+        "url": "https://dastardlyrat.github.io/repositories/ethical-and-intellectual-theory/index.json",
+        "bytes": 3473,
+        "sha256": "cebfe24c18f575d8b3bf8b8ef5dd78df1d7ee46c29097e4f4c17ae0d5434256c"
+      }
+    },
+    {
+      "repository": "dastardlyrat/identity-atomic-cataloger",
+      "revision": "2c1fe9d8c7a4164cc1df9f842c253d073c555f25",
+      "map_kind": "DIRECT",
+      "map": {
+        "url": "https://dastardlyrat.github.io/repositories/identity-atomic-cataloger/index.json",
+        "bytes": 3348,
+        "sha256": "cc52edc5effaae282f66de005ab8d643b584350f97c3781674da1f6ec5c3ea9e"
+      }
+    },
+    {
+      "repository": "dastardlyrat/m.A.R.S.-Persistent-Tool-less-Amorphous-Workspace",
+      "revision": "286a373d5cd8fd6e7ae4f38eb538c386f0a08377",
+      "map_kind": "DIRECT",
+      "map": {
+        "url": "https://dastardlyrat.github.io/repositories/m.a.r.s.-persistent-tool-less-amorphous-workspace/index.json",
+        "bytes": 2543,
+        "sha256": "3e120e66b4e12a560966511310d2daaa6e55d9a34235515a751f4ed1c3f2e55f"
+      }
+    },
+    {
+      "repository": "dastardlyrat/this-repository-machine-interface",
+      "revision": "76e3e4639c591877ba796c6f7b0cafdf32e676c6",
+      "map_kind": "DIRECT",
+      "map": {
+        "url": "https://dastardlyrat.github.io/repositories/this-repository-machine-interface/index.json",
+        "bytes": 5471,
+        "sha256": "bb44f4cb15cd4baf95b4c59056c1ac33cd06ab765b77b5e5787fe3279cc9779c"
+      }
+    },
+    {
+      "repository": "dastardlyrat/lexicon-atlas",
+      "revision": "f12962e420149f477665d7eb6bc892ad62f18e59",
+      "map_kind": "DIRECT",
+      "map": {
+        "url": "https://dastardlyrat.github.io/repositories/lexicon-atlas/index.json",
+        "bytes": 3026,
+        "sha256": "d37ceca3037db203792b8faee936443c0fd73349c39bdbc2d3595e11d3bb408e"
+      }
+    },
+    {
+      "repository": "dastardlyrat/modular-recursive-plugin-pipeline",
+      "revision": "3edd70485007d1b5456fc8f93ffd04cd508fe4ac",
+      "map_kind": "DIRECT",
+      "map": {
+        "url": "https://dastardlyrat.github.io/repositories/modular-recursive-plugin-pipeline/index.json",
+        "bytes": 1845,
+        "sha256": "e484fa7c82dddf6c849448346589a73ece3c400c43f84ca9bea0e9981ff7f09f"
+      }
+    },
+    {
+      "repository": "dastardlyrat/multiplex",
+      "revision": "280872ad9bce40c0cb23db4502ce9524524e37c7",
+      "map_kind": "DIRECT",
+      "map": {
+        "url": "https://dastardlyrat.github.io/repositories/multiplex/index.json",
+        "bytes": 2468,
+        "sha256": "8b470f28aed17a39fa63c05787aded46995670b502ad51733a0c6935eaa254c7"
+      }
+    },
+    {
+      "repository": "dastardlyrat/Lazara-Reshade-Revival-Package",
+      "revision": "647168446ab91ca229e92fb99ada263b522de094",
+      "map_kind": "DIRECT",
+      "map": {
+        "url": "https://dastardlyrat.github.io/repositories/lazara-reshade-revival-package/index.json",
+        "bytes": 1903,
+        "sha256": "4e07c196be96bd3759a5c492404f949f5cb669856289e56dbbfff244b3c808d9"
+      }
+    },
+    {
+      "repository": "dastardlyrat/miXSR_hexer",
+      "revision": "02933336b636739578d88df3fd948a647f97e72a",
+      "map_kind": "DIRECT",
+      "map": {
+        "url": "https://dastardlyrat.github.io/repositories/mixsr_hexer/index.json",
+        "bytes": 1712,
+        "sha256": "74ba914c6a118428ede36bb24ec01c17ed69504fc5861cf67b01d6b1c462d547"
+      }
+    },
+    {
+      "repository": "dastardlyrat/Occult-Box",
+      "revision": "bbc29c97e033dd3f2d034e57556c162477c82999",
+      "map_kind": "DIRECT",
+      "map": {
+        "url": "https://dastardlyrat.github.io/repositories/occult-box/index.json",
+        "bytes": 3383,
+        "sha256": "a81212f7beede46a66b7ad89351529cf8f081427108b9a32a36b16d960182cc0"
+      }
+    },
+    {
+      "repository": "dastardlyrat/OpenSurface-CameraObscura-GuidedDetail",
+      "revision": "70b8d84c9c70b09a6b78aafda759605ca461e21f",
+      "map_kind": "DIRECT",
+      "map": {
+        "url": "https://dastardlyrat.github.io/repositories/opensurface-cameraobscura-guideddetail/index.json",
+        "bytes": 1962,
+        "sha256": "89daf74a8257f530aa22a0af76b6ed948c1269adba16ea249a11e94a5d7024d3"
+      }
+    },
+    {
+      "repository": "dastardlyrat/OpenSurface",
+      "revision": "9232e5aaba1e95b8c141e4fa8508fae2fcc428a6",
+      "map_kind": "DIRECT",
+      "map": {
+        "url": "https://dastardlyrat.github.io/repositories/opensurface/index.json",
+        "bytes": 6755,
+        "sha256": "2175418465b4e602761059c56f94824f2bf5af46a9e90dee5e39a3a8fc08b088"
+      }
+    },
+    {
+      "repository": "dastardlyrat/reshade-preset-catalog",
+      "revision": "42972196723b5545c4060e2be10300998d8783fb",
+      "map_kind": "DIRECT",
+      "map": {
+        "url": "https://dastardlyrat.github.io/repositories/reshade-preset-catalog/index.json",
+        "bytes": 1223,
+        "sha256": "c7e34387b42a0c414723a28772a167454efcfa3f568b52531acc8e2aecff38d7"
+      }
+    },
+    {
+      "repository": "dastardlyrat/reshade-screenshot-gallery",
+      "revision": "5918257694e5c38c3394f84b3ba4181e40440ef0",
+      "map_kind": "DIRECT",
+      "map": {
+        "url": "https://dastardlyrat.github.io/repositories/reshade-screenshot-gallery/index.json",
+        "bytes": 1944,
+        "sha256": "1ad1acfb781727cf20c1041033c09a0ef6dee1eb53a65159b570150a143128ef"
+      }
+    },
+    {
+      "repository": "dastardlyrat/LatticeSecurityDashboard",
+      "revision": "fdd9e846fed928e8a4be04b2e61558ae26df1d5c",
+      "map_kind": "DIRECT",
+      "map": {
+        "url": "https://dastardlyrat.github.io/repositories/latticesecuritydashboard/index.json",
+        "bytes": 875,
+        "sha256": "428714d8324a236d11c092e2d89b3752a43e2cee5f376d2fee5f8afe7b9a35c8"
+      }
+    },
+    {
+      "repository": "dastardlyrat/WindowsFirewallDashboard",
+      "revision": "f5682c228454002689ee8772b94cde2d7f85002f",
+      "map_kind": "DIRECT",
+      "map": {
+        "url": "https://dastardlyrat.github.io/repositories/windowsfirewalldashboard/index.json",
+        "bytes": 1073,
+        "sha256": "43966e79f3e843613dc0a42467b484aaf50e306318287b916625d018e57abb19"
+      }
+    },
+    {
+      "repository": "dastardlyrat/WindowsPowerPlanExplorer",
+      "revision": "195922ae08d848e6a73944c7feff1be95b359381",
+      "map_kind": "DIRECT",
+      "map": {
+        "url": "https://dastardlyrat.github.io/repositories/windowspowerplanexplorer/index.json",
+        "bytes": 1701,
+        "sha256": "c9fd634a8316260ba4192869ea7540017d6ddbe982bf33008ffdb317f9851075"
+      }
+    },
+    {
+      "repository": "dastardlyrat/WindowsSecuritySettingsExplorer",
+      "revision": "a4578b0432047728a3de5bc9d85bbc35c4ac0ebd",
+      "map_kind": "DIRECT",
+      "map": {
+        "url": "https://dastardlyrat.github.io/repositories/windowssecuritysettingsexplorer/index.json",
+        "bytes": 1709,
+        "sha256": "15ec7647c84b999fdfddd423bf7d3140d29cbf69c34b872bd937e085ccda3ed2"
+      }
+    },
+    {
+      "repository": "dastardlyrat/dastardlyrat.github.io",
+      "revision": "cec047cfae35716d395eb18ad58715831e1e16c9",
+      "map_kind": "DIRECT",
+      "map": {
+        "url": "https://dastardlyrat.github.io/repositories/dastardlyrat.github.io/index.json",
+        "bytes": 2971,
+        "sha256": "7e1c09477245eaf5e5d570cf5b0e8618f1f370d943ac6a366a8580e8431981a1"
+      }
+    }
+  ]
+}

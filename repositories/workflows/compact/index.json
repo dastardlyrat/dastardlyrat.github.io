@@ -19,7 +19,8 @@
         "magic-box",
         "generic-llm-workspace",
         "todo-workspace"
-      ]
+      ],
+      "sha256": "d751c71f68734d62e1330650807092826a85e54336b026ebb55360e8114f9202"
     },
     {
       "page": 2,
@@ -37,7 +38,8 @@
         "downloads",
         "callable-registry",
         "callable-registry/extraction"
-      ]
+      ],
+      "sha256": "6852f499fbfe550915e623326932ad97ce65c8c54d1563294508558e1bd70e13"
     },
     {
       "page": 3,
@@ -52,7 +54,8 @@
         "three-structure-generative-build/100_SCAFFOLD",
         "three-structure-generative-build/200_SHADOW",
         "three-structure-generative-build/300_BUILDING"
-      ]
+      ],
+      "sha256": "cac37902c6f76d8283488ff0c3430b1ab82cdfd9aeff4eafe884cd5e3e0c9684"
     }
   ],
   "coverage": "Same curated folder and file routes as the full map. Each page is independent JSON. The byte cap applies to discovery pages, not to destination files."

@@ -22,5 +22,10 @@
     "bounded_reading_index": "https://dastardlyrat.github.io/machine-reading/index.json",
     "max_range_bytes": 8192
   },
-  "repository_navigation": "https://dastardlyrat.github.io/repository-navigation.json"
+  "repository_navigation": "https://dastardlyrat.github.io/repository-navigation.json",
+  "compact_navigation": {
+    "url": "https://dastardlyrat.github.io/compact-navigation/93a60a76d787e3f2/index.json",
+    "bytes": 712,
+    "sha256": "e3a18a19f51576b3f5c4d3788d0eef5ec3f2f8fcc14b8a0b418d8b143860644a"
+  }
 }

@@ -1,0 +1,58 @@
+{
+  "schema": "account-compact-navigation-page/1",
+  "owner": "dastardlyrat",
+  "page": 2,
+  "mode": "REFERENCE_ONLY",
+  "repositories": [
+    {
+      "repository": "dastardlyrat/lazara",
+      "revision": "f9bd52ea438f69235bf25265b60dd83dd6e17935",
+      "map_kind": "DIRECT",
+      "map": {
+        "url": "https://dastardlyrat.github.io/repositories/lazara/index.json",
+        "bytes": 1453,
+        "sha256": "1bc81f72f2af5c9a7235461f250c78dd36ae1cbb0a8b585633a03048922bdf83"
+      }
+    },
+    {
+      "repository": "dastardlyrat/gobadan-head-study-generator",
+      "revision": "2b4de1c9197c1c040c4395b073c2dd032081c6fb",
+      "map_kind": "DIRECT",
+      "map": {
+        "url": "https://dastardlyrat.github.io/repositories/gobadan-head-study-generator/index.json",
+        "bytes": 2303,
+        "sha256": "effbf6fb4df86f607d513b3f092d49c23f3ee1bb94523fcb268c0c2a2adccdc3"
+      }
+    },
+    {
+      "repository": "dastardlyrat/moradune-forensic-image-study",
+      "revision": "291681fa1d6c11a9a51a2c382d22234978be0fed",
+      "map_kind": "DIRECT",
+      "map": {
+        "url": "https://dastardlyrat.github.io/repositories/moradune-forensic-image-study/index.json",
+        "bytes": 1307,
+        "sha256": "5b56d11ebee666da27e6f928fbd9fd257097419d00a9304dac5037d24a68356f"
+      }
+    },
+    {
+      "repository": "dastardlyrat/workflows",
+      "revision": "bb0313fbd81bae7745bbc4b3f8ae2e39c1cc663d",
+      "map_kind": "PAGED",
+      "map": {
+        "url": "https://dastardlyrat.github.io/compact-navigation/93a60a76d787e3f2/workflows/index.json",
+        "bytes": 2228,
+        "sha256": "ae46169f855a4b766127bce51d9e53c53aac77c8b902bb11a9afeb51de9b634b"
+      }
+    },
+    {
+      "repository": "dastardlyrat/windows-privacy-set-and-audit",
+      "revision": "eae13167d213cc5d7522e530de494538994409ea",
+      "map_kind": "DIRECT",
+      "map": {
+        "url": "https://dastardlyrat.github.io/repositories/windows-privacy-set-and-audit/index.json",
+        "bytes": 1751,
+        "sha256": "97bff39a4124d77ce6df3f9ca897ad32fd7024ac94df2cc6724ff05cce7710c1"
+      }
+    }
+  ]
+}

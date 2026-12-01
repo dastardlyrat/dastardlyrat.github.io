@@ -7,7 +7,7 @@
   <meta name="description" content="Meet Verity, a midnight-blue owl-lion guardian and expressive companion.">
   <meta name="robots" content="noindex, nofollow, noarchive">
   <meta name="referrer" content="no-referrer">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' https://raw.githubusercontent.com/dastardlyrat/digital-pets/d0db1cdfc0b8ed34cc018ed4163126de8d5e067e/codex/verity/verity-spritesheet.webp; script-src 'self'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
   <title>Verity · An Owl-Lion Companion</title>
   <style>
     :root {
@@ -117,31 +117,13 @@
       *, *::before, *::after { transition: none !important; }
     }
   
-    .pose-input { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
-    .sprite { width: min(100%, 288px); aspect-ratio: 192 / 208; background: url('assets/idle-preview.webp') no-repeat 0 0 / 200% 100%; filter: drop-shadow(0 26px 23px rgba(0,0,0,.23)); }
-    .pose-caption, .pause-motion { display: none; }
-    #pose-attentive:checked ~ .hero .caption-attentive,
-    #pose-closed:checked ~ .hero .caption-closed,
-    #pose-blink:checked ~ .hero .caption-blink { display: grid; gap: 2px; }
-    #pose-closed:checked ~ .hero .sprite { background-position: 100% 0; }
-    #pose-blink:checked ~ .hero .sprite { animation: blink 4.8s steps(1,end) infinite; }
-    #pose-blink:checked ~ .hero .play-motion { display: none; }
-    #pose-blink:checked ~ .hero .pause-motion { display: inline-flex; }
-    #pose-attentive:checked ~ #animations label[for="pose-attentive"],
-    #pose-closed:checked ~ #animations label[for="pose-closed"],
-    #pose-blink:checked ~ #animations label[for="pose-blink"] { background: rgba(243,184,107,.17); border-color: var(--copper); color: #ffe3b2; }
-    #pose-attentive:focus-visible ~ #animations label[for="pose-attentive"],
-    #pose-closed:focus-visible ~ #animations label[for="pose-closed"],
-    #pose-blink:focus-visible ~ #animations label[for="pose-blink"] { outline: 3px solid var(--teal); outline-offset: 4px; }
-    .state-choice, .quiet-button { display: inline-flex; align-items: center; justify-content: center; }
-    .motion-note { color: var(--muted); font-size: 13px; margin: 16px 0 0; }
-    .reduced-note { display: none; }
-    @keyframes blink { 0%,92%,98%,100% { background-position: 0 0; } 93%,97% { background-position: 100% 0; } }
-    @media (prefers-reduced-motion: reduce) {
-      #pose-blink:checked ~ .hero .sprite { animation: none; }
-      .reduced-note { display: block; }
-    }
+    [hidden] { display: none !important; }
+    .sprite { width: 192px; height: 208px; background-image: url('https://raw.githubusercontent.com/dastardlyrat/digital-pets/d0db1cdfc0b8ed34cc018ed4163126de8d5e067e/codex/verity/verity-spritesheet.webp'); background-repeat: no-repeat; background-size: 1536px 2288px; background-position: 0 0; filter: drop-shadow(0 18px 16px rgba(0,0,0,.25)); }
+    .pet-frame img.is-portrait { width: min(100%, 480px); max-height: 495px; }
+    .stage-note { font-size: 13px; color: var(--muted); padding: 0 6px; }
+    .state-choice:disabled, .quiet-button:disabled { opacity: .5; cursor: not-allowed; }
   </style>
+  <script src="gallery.js" defer></script>
 </head>
 <body>
   <div class="shell">
@@ -150,9 +132,6 @@
       <span class="site-label">An owl-lion companion</span>
     </header>
     <main>
-      <input class="pose-input" type="radio" id="pose-attentive" name="pose" aria-label="Attentive pose" checked>
-      <input class="pose-input" type="radio" id="pose-closed" name="pose" aria-label="Eyes closed pose">
-      <input class="pose-input" type="radio" id="pose-blink" name="pose" aria-label="Blink loop">
       <section class="hero" aria-labelledby="verity-title">
         <div class="intro">
           <div class="eyebrow">An illustrated companion</div>
@@ -161,35 +140,44 @@
           <p class="intro-note">Golden eyes, intricate feather markings, a small golden heart, and a steady watch. Her gestures are a visual language, not proof of machine activity or authorization.</p>
           <div class="actions">
             <a class="button" href="#animations">Meet the motions</a>
-            <a class="button secondary" href="assets/idle-preview.webp" download="verity-idle-preview.webp">Download artwork preview</a>
+            <a class="button secondary" id="hero-download" href="https://github.com/dastardlyrat/digital-pets/blob/d0db1cdfc0b8ed34cc018ed4163126de8d5e067e/codex/verity/verity-spritesheet.webp">View original sprite atlas</a>
           </div>
         </div>
         <figure class="stage" id="pet-stage" aria-label="Verity character and animation preview">
-          <div class="stage-top"><span>VERITY · ORIGINAL ARTWORK</span></div>
-          <div class="pet-frame"><div class="sprite" role="img" aria-label="Verity, a midnight-blue owl-lion with golden eyes and a gold heart"></div></div>
+          <div class="stage-top"><span id="stage-heading">VERITY · ORIGINAL ARTWORK</span></div>
+          <div class="pet-frame">
+            <div id="sprite" class="sprite" role="img" aria-label="Verity, a midnight-blue owl-lion with golden eyes and a gold heart"></div>
+            <img id="portrait" class="is-portrait" alt="High-detail illustration of Verity the Hypogryph" width="1223" height="1286" hidden>
+            <p id="artwork-error" class="stage-note" hidden>The original atlas could not be loaded. Please use the character files link below.</p>
+          </div>
           <figcaption class="stage-bottom">
-            <div class="state-readout">
-              <div class="pose-caption caption-attentive"><strong>At ease</strong><span>A steady, attentive gaze.</span></div>
-              <div class="pose-caption caption-closed"><strong>Eyes closed</strong><span>A quiet moment of rest.</span></div>
-              <div class="pose-caption caption-blink"><strong>Blink loop</strong><span>Two original poses in a gentle loop.</span></div>
+            <div class="state-readout" aria-live="polite" aria-atomic="true">
+              <strong id="state-title">At ease</strong>
+              <span id="state-description">Original native-resolution sprite.</span>
             </div>
-            <label class="quiet-button play-motion" for="pose-blink">Play motion</label>
-            <label class="quiet-button pause-motion" for="pose-attentive">Pause motion</label>
+            <button class="quiet-button" id="motion-toggle" type="button" aria-pressed="false" disabled>Play motion</button>
           </figcaption>
         </figure>
       </section>
       <section class="section" id="animations" aria-labelledby="animations-heading">
         <div class="section-head">
           <div><div class="section-kicker">A little life in every pose</div><h2 class="section-title" id="animations-heading">Meet the motions</h2></div>
-          <p class="section-note">Explore the original attentive and eyes-closed poses, or choose a gentle blink loop. This compact preview is not the full sprite atlas.</p>
+          <p class="section-note" id="gallery-note">Original sprite frames displayed at their native 192 × 208 resolution, rather than enlarging the previous reduced-resolution preview.</p>
         </div>
-        <div class="state-grid" role="group" aria-label="Expression choices">
-          <label class="state-choice" for="pose-attentive">At ease</label>
-          <label class="state-choice" for="pose-closed">Eyes closed</label>
-          <label class="state-choice" for="pose-blink">Blink loop</label>
+        <div class="state-grid" role="group" aria-label="Animation state">
+          <button type="button" class="state-choice" data-state="portrait" aria-pressed="false" hidden disabled>High-res portrait</button>
+          <button type="button" class="state-choice" data-state="idle" aria-pressed="true">At ease</button>
+          <button type="button" class="state-choice" data-state="wave" aria-pressed="false">Greetings</button>
+          <button type="button" class="state-choice" data-state="waiting" aria-pressed="false">Waiting</button>
+          <button type="button" class="state-choice" data-state="work" aria-pressed="false">Working</button>
+          <button type="button" class="state-choice" data-state="review" aria-pressed="false">Reviewing</button>
+          <button type="button" class="state-choice" data-state="jump" aria-pressed="false">Leaping</button>
+          <button type="button" class="state-choice" data-state="concern" aria-pressed="false">Concern</button>
+          <button type="button" class="state-choice" data-state="run-right" aria-pressed="false">Moving right</button>
+          <button type="button" class="state-choice" data-state="run-left" aria-pressed="false">Moving left</button>
+          <button type="button" class="state-choice" data-state="look-around" aria-pressed="false">Looking around</button>
         </div>
-        <p class="motion-note">Motion is opt-in. Select a still pose to stop it. <a href="#pet-stage">Return to preview</a>.</p>
-        <p class="motion-note reduced-note">Your reduced-motion preference is active; the blink loop is displayed as a still pose.</p>
+        <p class="stage-note">Motion is opt-in and respects reduced-motion settings. <a href="#pet-stage">Return to preview</a>.</p>
       </section>
       <section class="section details" aria-labelledby="about-heading">
         <div>
@@ -200,9 +188,10 @@
         </div>
         <aside class="asset-box" aria-label="Character files">
           <h3>Character files</h3>
-          <p>The available artwork is a compact WebP preview of two original poses, with a combined size of 192 × 104 pixels. The full atlas and high-resolution artwork are not yet hosted on this page.</p>
+          <p id="asset-description">The original transparent sprite atlas is 1536 × 2288 pixels. The native sprite cells are 192 × 208 pixels.</p>
           <ul>
-            <li><a href="assets/idle-preview.webp" download="verity-idle-preview.webp">Download the two-pose artwork preview</a></li>
+            <li id="portrait-file" hidden><a href="assets/verity-hd-portrait.webp" download>High-resolution transparent portrait (WebP)</a></li>
+            <li><a href="https://github.com/dastardlyrat/digital-pets/blob/d0db1cdfc0b8ed34cc018ed4163126de8d5e067e/codex/verity/verity-spritesheet.webp">Original native sprite atlas in Digital Pets</a></li>
             <li><a href="https://github.com/dastardlyrat/digital-pets/tree/main/codex/verity">Native pet source and distribution status</a></li>
             <li><a href="../quill/">Meet Quill</a></li>
             <li><a href="../../">All companions</a></li>
@@ -212,9 +201,9 @@
     </main>
     <footer class="footer">
       <span>Verity · An independent illustrated companion.</span>
-      <span>Static page · No scripts, analytics, cookies or sign-in.</span>
+      <span>Static gallery · No analytics, cookies, sign-in or external scripts.</span>
     </footer>
-    <p class="motion-note">Hosting infrastructure may record ordinary access logs. Search-engine exclusion is best-effort, not an anonymity guarantee.</p>
+    <p class="stage-note">Original artwork is served from the same owner's public GitHub distribution repository. GitHub hosting may record ordinary access logs; search-engine exclusion is not an anonymity guarantee.</p>
   </div>
 </body>
 </html>

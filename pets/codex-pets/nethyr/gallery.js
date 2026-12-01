@@ -1,0 +1,19 @@
+(() => {
+"use strict";
+const raw="https://raw.githubusercontent.com/dastardlyrat/digital-pets/5cdb060e4c5ffdc4f8f300d6933e5e3630b5c05f/codex/nethyr/";
+const states=new Map([["idle",{"label":"At ease","description":"A quiet, inquisitive expression.","row":0,"count":6,"delay":280}],["running-right",{"label":"Moving right","description":"A directional gait study.","row":1,"count":8,"delay":150}],["running-left",{"label":"Moving left","description":"A directional gait study.","row":2,"count":8,"delay":150}],["waving",{"label":"Greetings","description":"A small gesture of welcome.","row":3,"count":4,"delay":180}],["jumping",{"label":"Leaping","description":"A play sequence adapted into a leap.","row":4,"count":5,"delay":160}],["failed",{"label":"Trying again","description":"A moment of difficulty, followed by recovery.","row":5,"count":8,"delay":200}],["waiting",{"label":"Waiting","description":"A patient pause.","row":6,"count":6,"delay":200}],["running",{"label":"Working","description":"A grounded task-expression study.","row":7,"count":6,"delay":180}],["review",{"label":"Reviewing","description":"A careful second look.","row":8,"count":6,"delay":200}],["look-study-1",{"label":"Look study I","description":"Inherited legacy look poses, not verified tracking.","row":9,"count":8,"delay":300}],["look-study-2",{"label":"Look study II","description":"Inherited legacy look poses, not verified tracking.","row":10,"count":8,"delay":300}]]);
+const $=id=>document.getElementById(id), sprite=$("sprite"), still=$("idle-preview"), toggle=$("motion-toggle");
+const buttons=[...document.querySelectorAll("[data-state]")], reduced=window.matchMedia("(prefers-reduced-motion: reduce)");
+const ready={primary:false,legacy:false};let state="idle",frame=0,playing=false,timer;
+const variant=s=>states.get(s).row>=9?"legacy":"primary";
+const url=v=>raw+(v==="legacy"?"legacy-v2":"primary")+"/spritesheet.webp";
+function stop(){clearInterval(timer);playing=false}
+function draw(){const s=states.get(state);sprite.style.backgroundPosition=(-192*frame)+"px "+(-208*s.row)+"px"}
+function render(){const s=states.get(state),v=variant(state),ok=ready[v];sprite.hidden=!ok;still.hidden=ok;if(ok){sprite.style.backgroundImage="url("+url(v)+")";sprite.style.backgroundSize="1536px "+(v==="legacy"?2288:1872)+"px";draw()}$("state-title").textContent=s.label;$("state-description").textContent=s.description;toggle.disabled=!ok||reduced.matches;toggle.textContent=playing?"Pause motion":"Play motion";toggle.setAttribute("aria-pressed",String(playing));buttons.forEach(b=>{b.disabled=!ready[variant(b.dataset.state)];b.setAttribute("aria-pressed",String(b.dataset.state===state))});}
+buttons.forEach(b=>b.addEventListener("click",()=>{const n=b.dataset.state;if(!states.has(n)||!ready[variant(n)])return;stop();state=n;frame=0;render();if(window.matchMedia("(max-width: 880px)").matches)$("pet-stage").scrollIntoView({behavior:reduced.matches?"auto":"smooth",block:"center"})}));
+toggle.addEventListener("click",()=>{if(!ready[variant(state)]||reduced.matches)return;if(playing){stop();frame=0;render();return}const s=states.get(state);frame=0;playing=true;render();timer=setInterval(()=>{frame=(frame+1)%s.count;draw()},s.delay)});
+reduced.addEventListener("change",()=>{if(reduced.matches){stop();frame=0}render()});
+let settled=0;function done(){settled++;$("load-status").textContent=settled===2?(ready.primary&&ready.legacy?"Both original atlases loaded.":ready.primary||ready.legacy?"One atlas is unavailable; corresponding controls are disabled.":"Atlases unavailable; original still remains visible."):"Loading remaining atlas…";render()}
+for(const v of ["primary","legacy"]){const im=new Image();im.onload=()=>{ready[v]=im.naturalWidth===1536&&im.naturalHeight===(v==="legacy"?2288:1872);done()};im.onerror=done;im.src=url(v)}
+render();
+})();

@@ -338,8 +338,8 @@
           "url": "https://github.com/dastardlyrat/Occult-Box/blob/main/book_of_death/effects/BlueSmoke.fx"
         }
       ],
-      "source_commit": "e382d9487600b718289257b8c58f92a8c89b858d",
-      "source_checked_on": "2026-11-30"
+      "source_commit": "bbc29c97e033dd3f2d034e57556c162477c82999",
+      "source_checked_on": "2026-12-01"
     },
     {
       "repository": "dastardlyrat/OpenSurface-CameraObscura-GuidedDetail",
@@ -659,6 +659,12 @@
           "url": "https://github.com/dastardlyrat/workflows/blob/main/atlas/README.md"
         },
         {
+          "title": "Software Stack Language (library checkout example)",
+          "path": "software-stack-language/README.md",
+          "kind": "guide",
+          "url": "https://github.com/dastardlyrat/workflows/blob/main/software-stack-language/README.md"
+        },
+        {
           "title": "Magic Box v0.8.0 (offline research)",
           "path": "magic-box/README.md",
           "kind": "research",
@@ -701,8 +707,8 @@
           "url": "https://github.com/dastardlyrat/workflows/blob/main/downloads/SHA256SUMS"
         }
       ],
-      "source_commit": "a75bff0c79e34ee1d2b96ec916b882d314129f27",
-      "source_checked_on": "2026-11-30"
+      "source_commit": "bb0313fbd81bae7745bbc4b3f8ae2e39c1cc663d",
+      "source_checked_on": "2026-12-01"
     },
     {
       "repository": "dastardlyrat/windows-privacy-set-and-audit",

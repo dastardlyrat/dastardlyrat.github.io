@@ -1,0 +1,24 @@
+{
+  "schema": "repository-reference-ranges/1",
+  "title": "Legal theory",
+  "source": {
+    "url": "https://raw.githubusercontent.com/dastardlyrat/this-repository-machine-interface/76e3e4639c591877ba796c6f7b0cafdf32e676c6/reference/ethical-and-intellectual-theory/chunks/04-legal-theory.md",
+    "bytes": 15496,
+    "sha256": "05dc2eff78413c89e24b1e0b80a3b17bcc06b52581461c69ea014977443cb038"
+  },
+  "max_range_bytes": 8192,
+  "ranges": [
+    {
+      "first_byte": 0,
+      "last_byte": 8025,
+      "bytes": 8026,
+      "sha256": "63c4fe10c7540a191d8c39a7ab39b79c37892fa539dbbdd89759c5dbaf42abf4"
+    },
+    {
+      "first_byte": 8026,
+      "last_byte": 15495,
+      "bytes": 7470,
+      "sha256": "cabbdccbc6a911d615310b51c73868c84f29307de3d6b11885d329aeee301a6a"
+    }
+  ]
+}

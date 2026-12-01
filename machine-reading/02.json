@@ -1,0 +1,24 @@
+{
+  "schema": "repository-reference-ranges/1",
+  "title": "AI collaboration and attribution",
+  "source": {
+    "url": "https://raw.githubusercontent.com/dastardlyrat/this-repository-machine-interface/76e3e4639c591877ba796c6f7b0cafdf32e676c6/reference/ethical-and-intellectual-theory/chunks/02-ai-collaboration-and-attribution.md",
+    "bytes": 16067,
+    "sha256": "a4ab656fccc0cd1a81421c4d2ee4d6b14e79be7d4869edc5648d708e618008b9"
+  },
+  "max_range_bytes": 8192,
+  "ranges": [
+    {
+      "first_byte": 0,
+      "last_byte": 8162,
+      "bytes": 8163,
+      "sha256": "75cc3d9b69c2a0e26ff0600bd0753fb7f9e9dc8029b422adabd296a14a6ae0dd"
+    },
+    {
+      "first_byte": 8163,
+      "last_byte": 16066,
+      "bytes": 7904,
+      "sha256": "46db1acfa18adf1215541010fe007b11ed922b690ce1a2b0cb4d311e93ca1ef0"
+    }
+  ]
+}

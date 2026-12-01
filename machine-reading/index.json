@@ -1,0 +1,58 @@
+{
+  "schema": "repository-reference-reading-tier/1",
+  "owner": "dastardlyrat",
+  "source_revision": "76e3e4639c591877ba796c6f7b0cafdf32e676c6",
+  "original_manifest": "https://raw.githubusercontent.com/dastardlyrat/this-repository-machine-interface/76e3e4639c591877ba796c6f7b0cafdf32e676c6/reference/ethical-and-intellectual-theory/manifest.json",
+  "access_mode": "OPT_IN_REFERENCE_ONLY",
+  "automatic_ingestion": false,
+  "runtime_effect": "NONE_CONFERRED",
+  "max_range_bytes": 8192,
+  "range_rule": "Request one byte range. Accept only HTTP 206 with the exact Content-Range, length and SHA-256. If a server ignores ranges, abort without consuming the full body. Parts are sequential UTF-8 slices, not standalone documents. Reassemble in order and verify the source SHA-256.",
+  "chapters": [
+    {
+      "order": 1,
+      "title": "Research ethics and provenance",
+      "range_map": "/machine-reading/01.json",
+      "bytes": 2858,
+      "sha256": "3bf39ee48cf8e43a5e428daeafd95ae1f158aeb638e321484df3e2d80d4d3796",
+      "source_bytes": 109204,
+      "range_count": 14
+    },
+    {
+      "order": 2,
+      "title": "AI collaboration and attribution",
+      "range_map": "/machine-reading/02.json",
+      "bytes": 818,
+      "sha256": "bb9c609971106412ffdee94b356a8d943a50ebb11fd3b91984f9ce7c3bf2b0dd",
+      "source_bytes": 16067,
+      "range_count": 2
+    },
+    {
+      "order": 3,
+      "title": "Programming doctrine",
+      "range_map": "/machine-reading/03.json",
+      "bytes": 5074,
+      "sha256": "b755233c5fe2988dfdb41cfb62f234141e0b216e9b1514acdbc69704bca67988",
+      "source_bytes": 218527,
+      "range_count": 27
+    },
+    {
+      "order": 4,
+      "title": "Legal theory",
+      "range_map": "/machine-reading/04.json",
+      "bytes": 778,
+      "sha256": "91c7009d2164b94a96afd708a981dedd478b94cab232a1886447ad9df70bf9ba",
+      "source_bytes": 15496,
+      "range_count": 2
+    },
+    {
+      "order": 5,
+      "title": "Public outreach",
+      "range_map": "/machine-reading/05.json",
+      "bytes": 954,
+      "sha256": "2fb89a500888cd8eb0b3b84671a82aa785e8a54d2fd704bdacea7f6cdcd8f6f0",
+      "source_bytes": 21764,
+      "range_count": 3
+    }
+  ]
+}

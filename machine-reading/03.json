@@ -1,0 +1,174 @@
+{
+  "schema": "repository-reference-ranges/1",
+  "title": "Programming doctrine",
+  "source": {
+    "url": "https://raw.githubusercontent.com/dastardlyrat/this-repository-machine-interface/76e3e4639c591877ba796c6f7b0cafdf32e676c6/reference/ethical-and-intellectual-theory/chunks/03-programming-doctrine.md",
+    "bytes": 218527,
+    "sha256": "96622d4d3d1a8eae01096ac682f818379e8decd6913a00494c52e504152eb5d4"
+  },
+  "max_range_bytes": 8192,
+  "ranges": [
+    {
+      "first_byte": 0,
+      "last_byte": 8190,
+      "bytes": 8191,
+      "sha256": "60e0fe4266bbd5162de3147583b921f9ad104d469d8fb9e482f25c221198cd1c"
+    },
+    {
+      "first_byte": 8191,
+      "last_byte": 16227,
+      "bytes": 8037,
+      "sha256": "3d67e4a3d0e9ec3bc0ba3106a89b88584329fa6096a37a42a4c93ad4212ec899"
+    },
+    {
+      "first_byte": 16228,
+      "last_byte": 24271,
+      "bytes": 8044,
+      "sha256": "66391c53afcbd23753e76177d7fc85535e6b1fd3756188baededd68e5fc612b7"
+    },
+    {
+      "first_byte": 24272,
+      "last_byte": 32441,
+      "bytes": 8170,
+      "sha256": "ee7cb80236cbcaa2ea3234773f9bd9c63768bcb7e5777e81391101bbb5350fe3"
+    },
+    {
+      "first_byte": 32442,
+      "last_byte": 40632,
+      "bytes": 8191,
+      "sha256": "d5edcbf1cdd80aafe84791c9ff379cf61657649f278bce91b65a5a30a6dc7c13"
+    },
+    {
+      "first_byte": 40633,
+      "last_byte": 48793,
+      "bytes": 8161,
+      "sha256": "6d105ec324fd5668fed7ea088a5ee95af00ab27c03033c7f2bad84b005bb1c87"
+    },
+    {
+      "first_byte": 48794,
+      "last_byte": 56979,
+      "bytes": 8186,
+      "sha256": "c2b87f26d9b6b604006fa840d9dea9e943d76ae3d53392377429762b18b3736b"
+    },
+    {
+      "first_byte": 56980,
+      "last_byte": 65126,
+      "bytes": 8147,
+      "sha256": "6426e1bb622d7f5dc7c5257f32796ffd2d47d5a19c6acb2dd300ebf8b4a1f1fe"
+    },
+    {
+      "first_byte": 65127,
+      "last_byte": 73270,
+      "bytes": 8144,
+      "sha256": "48808b648da66bdd1bde721639594737dd5bb57b5181c21a56b81d6d7dfe27c5"
+    },
+    {
+      "first_byte": 73271,
+      "last_byte": 81389,
+      "bytes": 8119,
+      "sha256": "d3b47d6a8e93b7f5e896a7f2b2432c69c3afea1efe7c6f7ba1540b162f8f0968"
+    },
+    {
+      "first_byte": 81390,
+      "last_byte": 89386,
+      "bytes": 7997,
+      "sha256": "5ea2c51dc1c265fe68fabb5ffe5bc43ddfb65d26fec4e6b61d89d300db0c3e2e"
+    },
+    {
+      "first_byte": 89387,
+      "last_byte": 97133,
+      "bytes": 7747,
+      "sha256": "d3bf73286acbed9cc936551a6d1e604cb17774d8c9aadc2d27d5b00a0de52c34"
+    },
+    {
+      "first_byte": 97134,
+      "last_byte": 105324,
+      "bytes": 8191,
+      "sha256": "e940a5451c2afe34bff6ca0637159c89a6b0d7b65201c43ec77c2b1ce0082bc0"
+    },
+    {
+      "first_byte": 105325,
+      "last_byte": 113474,
+      "bytes": 8150,
+      "sha256": "009126e0eb19835da5b77ba74637fafbc2be667eb6f7afcf6fb5fb36bfe341e4"
+    },
+    {
+      "first_byte": 113475,
+      "last_byte": 121518,
+      "bytes": 8044,
+      "sha256": "6cd02807a7ddd5dabb0757330c241ee37b43f6609744215326ff0141f473b53b"
+    },
+    {
+      "first_byte": 121519,
+      "last_byte": 129658,
+      "bytes": 8140,
+      "sha256": "4ba2f3b27297ae3b3ecebb3b96d057738ceeb708ec766a45d15cef7570f5fbb2"
+    },
+    {
+      "first_byte": 129659,
+      "last_byte": 137622,
+      "bytes": 7964,
+      "sha256": "4de09b6f7deff504ff93801c06e67effb24640e6e50108c3b08b2211cbe7f63b"
+    },
+    {
+      "first_byte": 137623,
+      "last_byte": 145740,
+      "bytes": 8118,
+      "sha256": "64e3833b4917ea36004350cf28112e480ea80d8eb2d08fa15d962ba1d7a3f4e7"
+    },
+    {
+      "first_byte": 145741,
+      "last_byte": 153811,
+      "bytes": 8071,
+      "sha256": "188a3183e8b9c85b99aeb1c5678a919e3900c22edbd5560c266b1e9b0847bd9c"
+    },
+    {
+      "first_byte": 153812,
+      "last_byte": 162002,
+      "bytes": 8191,
+      "sha256": "a9c0fadffd0483d66151fd618749aa35d94f09a92031d07b571172d3d12020c1"
+    },
+    {
+      "first_byte": 162003,
+      "last_byte": 170177,
+      "bytes": 8175,
+      "sha256": "aa433425bf4baece2d9594c7c147fffd7e04fa2d27356b0d12c93f03de400361"
+    },
+    {
+      "first_byte": 170178,
+      "last_byte": 178316,
+      "bytes": 8139,
+      "sha256": "9b2b1b7b4eb6451dbc813c1bfbb6c05bcab051359a9880e069126337f001c658"
+    },
+    {
+      "first_byte": 178317,
+      "last_byte": 186116,
+      "bytes": 7800,
+      "sha256": "44b5f89432e4f996a99a98ab26b538c31493ee7e006ad826baa0937025eb088b"
+    },
+    {
+      "first_byte": 186117,
+      "last_byte": 194262,
+      "bytes": 8146,
+      "sha256": "914df74c2370059c452eb986070eef7e6478422989fe8b86a83c6084f1cbdf57"
+    },
+    {
+      "first_byte": 194263,
+      "last_byte": 202344,
+      "bytes": 8082,
+      "sha256": "86062a40a136d1c4cf69fd9e1710fcf022a5959c40373436e81ca345782733c7"
+    },
+    {
+      "first_byte": 202345,
+      "last_byte": 210487,
+      "bytes": 8143,
+      "sha256": "80ebfeabbc7cc96ca459059716665a0177e2d4a42b7d92f6bfda0e42213a6a3f"
+    },
+    {
+      "first_byte": 210488,
+      "last_byte": 218526,
+      "bytes": 8039,
+      "sha256": "de2da8ddfce3f7b8ab5ef873cbf0460d7178a531b78a2cd773aa05156c95e31d"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "schema": "repository-reference-ranges/1",
+  "title": "Public outreach",
+  "source": {
+    "url": "https://raw.githubusercontent.com/dastardlyrat/this-repository-machine-interface/76e3e4639c591877ba796c6f7b0cafdf32e676c6/reference/ethical-and-intellectual-theory/chunks/10-public-outreach.md",
+    "bytes": 21764,
+    "sha256": "e729b911b579075447ab22b273f2abba87f3fab7e41080fc28706376a7cb7b40"
+  },
+  "max_range_bytes": 8192,
+  "ranges": [
+    {
+      "first_byte": 0,
+      "last_byte": 8155,
+      "bytes": 8156,
+      "sha256": "9f69128fb63329b9ce232d044fdd23b9f2a64657e363dddefa5622c10dec7fb9"
+    },
+    {
+      "first_byte": 8156,
+      "last_byte": 16248,
+      "bytes": 8093,
+      "sha256": "5bb085d0a76509df713bc043c09f9f86b49d4069687f6f6af89be58b51cbe22d"
+    },
+    {
+      "first_byte": 16249,
+      "last_byte": 21763,
+      "bytes": 5515,
+      "sha256": "11ca00cfc2817b752b6d616045d99bc6dc9c03154ed1808836c0fdcebeb54fab"
+    }
+  ]
+}

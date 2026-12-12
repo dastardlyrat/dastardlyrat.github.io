@@ -1,0 +1,36 @@
+{
+  "schema": "repository-navigation-map/1",
+  "repository": "dastardlyrat/tool-up",
+  "repository_url": "https://github.com/dastardlyrat/tool-up",
+  "revision": "fd22cc3e477ddc622838e5fd28222bbf666728d3",
+  "branch": "main",
+  "mode": "REFERENCE_ONLY",
+  "coverage": "Selected public documentation and evidence routes only; no permission to execute or ingest.",
+  "entries": [
+    {
+      "title": "Start here",
+      "path": "README.md",
+      "url": "https://github.com/dastardlyrat/tool-up/blob/fd22cc3e477ddc622838e5fd28222bbf666728d3/README.md",
+      "raw_text_url": "https://raw.githubusercontent.com/dastardlyrat/tool-up/fd22cc3e477ddc622838e5fd28222bbf666728d3/README.md",
+      "source_bytes": 3493,
+      "source_sha256": "655f87fc9b8600d1e244d91f70c823236632c437f47eaf4c32489b8dcc8ff550"
+    },
+    {
+      "title": "Human catalog",
+      "path": "CATALOG.md",
+      "url": "https://github.com/dastardlyrat/tool-up/blob/fd22cc3e477ddc622838e5fd28222bbf666728d3/CATALOG.md",
+      "raw_text_url": "https://raw.githubusercontent.com/dastardlyrat/tool-up/fd22cc3e477ddc622838e5fd28222bbf666728d3/CATALOG.md",
+      "source_bytes": 73562,
+      "source_sha256": "802a760c7f2613d39ce33108f7d6b9a6c2c8d5ba865c73778bf7de4f3eb2ab90"
+    },
+    {
+      "title": "Structured catalog",
+      "path": "catalog.json",
+      "url": "https://github.com/dastardlyrat/tool-up/blob/fd22cc3e477ddc622838e5fd28222bbf666728d3/catalog.json",
+      "raw_text_url": "https://raw.githubusercontent.com/dastardlyrat/tool-up/fd22cc3e477ddc622838e5fd28222bbf666728d3/catalog.json",
+      "source_bytes": 72091,
+      "source_sha256": "b0d8e3fe166b8bc79898ac6d94decad1b216b045f94b96dac3827322d81bd648"
+    }
+  ],
+  "areas": []
+}

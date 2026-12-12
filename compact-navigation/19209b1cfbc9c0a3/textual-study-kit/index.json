@@ -1,0 +1,77 @@
+{
+  "schema": "repository-navigation-map/1",
+  "repository": "dastardlyrat/textual-study-kit",
+  "repository_url": "https://github.com/dastardlyrat/textual-study-kit",
+  "revision": "1c2fa4864390586fa66f381eb7508af412b0eca2",
+  "branch": "main",
+  "mode": "REFERENCE_ONLY",
+  "coverage": "Selected public documentation and evidence routes only; no permission to execute or ingest.",
+  "entries": [
+    {
+      "title": "Overview",
+      "path": "README.md",
+      "url": "https://github.com/dastardlyrat/textual-study-kit/blob/1c2fa4864390586fa66f381eb7508af412b0eca2/README.md",
+      "raw_text_url": "https://raw.githubusercontent.com/dastardlyrat/textual-study-kit/1c2fa4864390586fa66f381eb7508af412b0eca2/README.md",
+      "source_bytes": 8294,
+      "source_sha256": "3b752f3b77984ec9db58cc480e24c1f89df24c2f607b2a1ffbba8e8e6dfb1d47"
+    },
+    {
+      "title": "Getting started",
+      "path": "GETTING_STARTED.md",
+      "url": "https://github.com/dastardlyrat/textual-study-kit/blob/1c2fa4864390586fa66f381eb7508af412b0eca2/GETTING_STARTED.md",
+      "raw_text_url": "https://raw.githubusercontent.com/dastardlyrat/textual-study-kit/1c2fa4864390586fa66f381eb7508af412b0eca2/GETTING_STARTED.md",
+      "source_bytes": 1473,
+      "source_sha256": "2a7525bedd4eb0377d612bc645ae5a0376f7d5e728208a9c500234f3746e5b75"
+    }
+  ],
+  "areas": [
+    {
+      "name": "synthetic-examples",
+      "path": "synthetic-examples",
+      "browse_url": "https://github.com/dastardlyrat/textual-study-kit/tree/1c2fa4864390586fa66f381eb7508af412b0eca2/synthetic-examples",
+      "entries": [
+        {
+          "title": "Synthetic worked study",
+          "path": "synthetic-examples/WORKED_STUDY.md",
+          "url": "https://github.com/dastardlyrat/textual-study-kit/blob/1c2fa4864390586fa66f381eb7508af412b0eca2/synthetic-examples/WORKED_STUDY.md",
+          "raw_text_url": "https://raw.githubusercontent.com/dastardlyrat/textual-study-kit/1c2fa4864390586fa66f381eb7508af412b0eca2/synthetic-examples/WORKED_STUDY.md",
+          "source_bytes": 1636,
+          "source_sha256": "4ee66eb323868e486a1bf62ba4f325f4e2e2a376dbee871945aa40bcf5e7a0bc"
+        }
+      ],
+      "areas": []
+    },
+    {
+      "name": "qualification-evidence",
+      "path": "recovery/qualification-evidence",
+      "browse_url": "https://github.com/dastardlyrat/textual-study-kit/tree/1c2fa4864390586fa66f381eb7508af412b0eca2/recovery/qualification-evidence",
+      "entries": [
+        {
+          "title": "Historical replay receipt",
+          "path": "recovery/qualification-evidence/REPRODUCIBILITY_RECEIPT.json",
+          "url": "https://github.com/dastardlyrat/textual-study-kit/blob/1c2fa4864390586fa66f381eb7508af412b0eca2/recovery/qualification-evidence/REPRODUCIBILITY_RECEIPT.json",
+          "raw_text_url": "https://raw.githubusercontent.com/dastardlyrat/textual-study-kit/1c2fa4864390586fa66f381eb7508af412b0eca2/recovery/qualification-evidence/REPRODUCIBILITY_RECEIPT.json",
+          "source_bytes": 3095,
+          "source_sha256": "71b23a5b4c3e70db984314ea56f15585230e17f8511617b7c85d756f8d7c9db1"
+        }
+      ],
+      "areas": []
+    },
+    {
+      "name": "twin-suns",
+      "path": "published-fingerprints/twin-suns",
+      "browse_url": "https://github.com/dastardlyrat/textual-study-kit/tree/1c2fa4864390586fa66f381eb7508af412b0eca2/published-fingerprints/twin-suns",
+      "entries": [
+        {
+          "title": "Twin Suns scope and rights",
+          "path": "published-fingerprints/twin-suns/README.md",
+          "url": "https://github.com/dastardlyrat/textual-study-kit/blob/1c2fa4864390586fa66f381eb7508af412b0eca2/published-fingerprints/twin-suns/README.md",
+          "raw_text_url": "https://raw.githubusercontent.com/dastardlyrat/textual-study-kit/1c2fa4864390586fa66f381eb7508af412b0eca2/published-fingerprints/twin-suns/README.md",
+          "source_bytes": 3161,
+          "source_sha256": "aa43b1ae20597845cd150d59d1e5e4c20c1bbb8ac4a3e4797b8b63b166874aa9"
+        }
+      ],
+      "areas": []
+    }
+  ]
+}

@@ -4,8 +4,8 @@
   "mode": "REFERENCE_ONLY",
   "research_catalog": "https://dastardlyrat.github.io/research-index.json",
   "machine_doorway": "https://dastardlyrat.github.io/machine-doorway.json",
-  "coverage": "All public repositories on this account; each repository map lists selected public sub-areas and source entries.",
-  "repository_count": 25,
+  "coverage": "29 of 30 public repositories are in the research maps as of 12 December 2026. Digital Pets is listed separately for readers; companion source and individual pet pages are not in the machine maps. Routes select entry points, not every branch, release, or file. Earlier routes keep their recorded revisions.",
+  "repository_count": 29,
   "repositories": [
     {
       "repository": "dastardlyrat/ai-collaborator-self-profile",
@@ -182,6 +182,34 @@
       "repository_url": "https://github.com/dastardlyrat/windows-privacy-set-and-audit",
       "revision": "eae13167d213cc5d7522e530de494538994409ea",
       "map_url": "https://dastardlyrat.github.io/repositories/windows-privacy-set-and-audit/index.json"
+    },
+    {
+      "repository": "dastardlyrat/textual-study-kit",
+      "title": "Textual Study Kit",
+      "repository_url": "https://github.com/dastardlyrat/textual-study-kit",
+      "revision": "1c2fa4864390586fa66f381eb7508af412b0eca2",
+      "map_url": "https://dastardlyrat.github.io/repositories/textual-study-kit/index.json"
+    },
+    {
+      "repository": "dastardlyrat/visual-analysis-workflow",
+      "title": "Visual Analysis Workflow",
+      "repository_url": "https://github.com/dastardlyrat/visual-analysis-workflow",
+      "revision": "80a084dc10425b18033629a750530f1aefe83d1b",
+      "map_url": "https://dastardlyrat.github.io/repositories/visual-analysis-workflow/index.json"
+    },
+    {
+      "repository": "dastardlyrat/tool-up",
+      "title": "Tool-Up: workflows",
+      "repository_url": "https://github.com/dastardlyrat/tool-up",
+      "revision": "fd22cc3e477ddc622838e5fd28222bbf666728d3",
+      "map_url": "https://dastardlyrat.github.io/repositories/tool-up/index.json"
+    },
+    {
+      "repository": "dastardlyrat/dastardlyrat",
+      "title": "Field Station",
+      "repository_url": "https://github.com/dastardlyrat/dastardlyrat",
+      "revision": "7ccec4455b965cd08a4c9e405116614b6567f1c2",
+      "map_url": "https://dastardlyrat.github.io/repositories/dastardlyrat/index.json"
     }
   ]
 }

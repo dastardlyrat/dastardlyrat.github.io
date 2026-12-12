@@ -1,9 +1,9 @@
 {
   "schema": "dastardlyrat.public-research-index.v1",
-  "snapshot_date": "2026-11-30",
+  "snapshot_date": "2026-12-12",
   "owner": "dastardlyrat",
   "scope": "Public repository entry points only. Private repositories, credentials, unpublished materials and personal information outside already-public source records are excluded.",
-  "coverage": "Curated public entry-point directory, not exhaustive of every object, branch, commit, or release.",
+  "coverage": "29 of 30 public repositories are in the research maps as of 12 December 2026. Digital Pets is listed separately for readers; companion source and individual pet pages are not in the machine maps. Routes select entry points, not every branch, release, or file. Earlier routes keep their recorded revisions.",
   "research_ethics": "Read source and applicable licenses; preserve provenance; public availability is not consent to build person-level fingerprints, methodological profiles or unauthorized derivatives.",
   "authority": "No discovery record, source mention, author profile or AI/tooling blueprint grants execution authority or verifies production deployment.",
   "relation_to_alia_june": "The dastardlyrat and alia-june repositories may contain distinct versions of similarly named theory. Do not silently treat one as a synchronized copy of the other.",
@@ -739,6 +739,136 @@
       ],
       "source_commit": "eae13167d213cc5d7522e530de494538994409ea",
       "source_checked_on": "2026-11-30"
+    },
+    {
+      "repository": "dastardlyrat/textual-study-kit",
+      "repository_url": "https://github.com/dastardlyrat/textual-study-kit",
+      "title": "Textual Study Kit",
+      "public": true,
+      "group": "language",
+      "subject": "Engine-independent guides and a synthetic study for vocabulary, grammar, register, and rhythm.",
+      "evidence_boundary": "Public research preview. Historical replay is separate from current qualification; only expressly released fingerprints may be redistributed on their own terms.",
+      "entries": [
+        {
+          "title": "Overview",
+          "path": "README.md",
+          "url": "https://github.com/dastardlyrat/textual-study-kit/blob/1c2fa4864390586fa66f381eb7508af412b0eca2/README.md",
+          "kind": "front-door"
+        },
+        {
+          "title": "Getting started",
+          "path": "GETTING_STARTED.md",
+          "url": "https://github.com/dastardlyrat/textual-study-kit/blob/1c2fa4864390586fa66f381eb7508af412b0eca2/GETTING_STARTED.md",
+          "kind": "reference"
+        },
+        {
+          "title": "Synthetic worked study",
+          "path": "synthetic-examples/WORKED_STUDY.md",
+          "url": "https://github.com/dastardlyrat/textual-study-kit/blob/1c2fa4864390586fa66f381eb7508af412b0eca2/synthetic-examples/WORKED_STUDY.md",
+          "kind": "reference"
+        },
+        {
+          "title": "Historical replay receipt",
+          "path": "recovery/qualification-evidence/REPRODUCIBILITY_RECEIPT.json",
+          "url": "https://github.com/dastardlyrat/textual-study-kit/blob/1c2fa4864390586fa66f381eb7508af412b0eca2/recovery/qualification-evidence/REPRODUCIBILITY_RECEIPT.json",
+          "kind": "reference"
+        },
+        {
+          "title": "Twin Suns scope and rights",
+          "path": "published-fingerprints/twin-suns/README.md",
+          "url": "https://github.com/dastardlyrat/textual-study-kit/blob/1c2fa4864390586fa66f381eb7508af412b0eca2/published-fingerprints/twin-suns/README.md",
+          "kind": "reference"
+        }
+      ],
+      "source_commit": "1c2fa4864390586fa66f381eb7508af412b0eca2",
+      "source_checked_on": "2026-12-12"
+    },
+    {
+      "repository": "dastardlyrat/visual-analysis-workflow",
+      "repository_url": "https://github.com/dastardlyrat/visual-analysis-workflow",
+      "title": "Visual Analysis Workflow",
+      "public": true,
+      "group": "rendering",
+      "subject": "Preserve an image, examine its construction, and compare a reconstruction to the recorded source.",
+      "evidence_boundary": "Public research preview. Component evidence does not qualify the complete workflow.",
+      "entries": [
+        {
+          "title": "Overview",
+          "path": "README.md",
+          "url": "https://github.com/dastardlyrat/visual-analysis-workflow/blob/80a084dc10425b18033629a750530f1aefe83d1b/README.md",
+          "kind": "front-door"
+        },
+        {
+          "title": "Operational specification",
+          "path": "specifications/VISUAL_WORKFLOW.md",
+          "url": "https://github.com/dastardlyrat/visual-analysis-workflow/blob/80a084dc10425b18033629a750530f1aefe83d1b/specifications/VISUAL_WORKFLOW.md",
+          "kind": "reference"
+        },
+        {
+          "title": "Project status",
+          "path": "PROJECT_STATUS.md",
+          "url": "https://github.com/dastardlyrat/visual-analysis-workflow/blob/80a084dc10425b18033629a750530f1aefe83d1b/PROJECT_STATUS.md",
+          "kind": "reference"
+        },
+        {
+          "title": "Bounded qualification record",
+          "path": "controllers/contradiction-reconciliation/QUALIFICATION.json",
+          "url": "https://github.com/dastardlyrat/visual-analysis-workflow/blob/80a084dc10425b18033629a750530f1aefe83d1b/controllers/contradiction-reconciliation/QUALIFICATION.json",
+          "kind": "reference"
+        }
+      ],
+      "source_commit": "80a084dc10425b18033629a750530f1aefe83d1b",
+      "source_checked_on": "2026-12-12"
+    },
+    {
+      "repository": "dastardlyrat/tool-up",
+      "repository_url": "https://github.com/dastardlyrat/tool-up",
+      "title": "Tool-Up: workflows",
+      "public": true,
+      "group": "language",
+      "subject": "Find a workflow, its entry point, and the record it should leave behind.",
+      "evidence_boundary": "An index of workflow choices and prerequisites, not an execution grant.",
+      "entries": [
+        {
+          "title": "Start here",
+          "path": "README.md",
+          "url": "https://github.com/dastardlyrat/tool-up/blob/fd22cc3e477ddc622838e5fd28222bbf666728d3/README.md",
+          "kind": "front-door"
+        },
+        {
+          "title": "Human catalog",
+          "path": "CATALOG.md",
+          "url": "https://github.com/dastardlyrat/tool-up/blob/fd22cc3e477ddc622838e5fd28222bbf666728d3/CATALOG.md",
+          "kind": "reference"
+        },
+        {
+          "title": "Structured catalog",
+          "path": "catalog.json",
+          "url": "https://github.com/dastardlyrat/tool-up/blob/fd22cc3e477ddc622838e5fd28222bbf666728d3/catalog.json",
+          "kind": "reference"
+        }
+      ],
+      "source_commit": "fd22cc3e477ddc622838e5fd28222bbf666728d3",
+      "source_checked_on": "2026-12-12"
+    },
+    {
+      "repository": "dastardlyrat/dastardlyrat",
+      "repository_url": "https://github.com/dastardlyrat/dastardlyrat",
+      "title": "Field Station",
+      "public": true,
+      "group": "site",
+      "subject": "Illustrated GitHub profile and selected entrances into worked studies and prototypes.",
+      "evidence_boundary": "Editorial orientation, not a runtime or complete inventory.",
+      "entries": [
+        {
+          "title": "GitHub profile source",
+          "path": "README.md",
+          "url": "https://github.com/dastardlyrat/dastardlyrat/blob/7ccec4455b965cd08a4c9e405116614b6567f1c2/README.md",
+          "kind": "front-door"
+        }
+      ],
+      "source_commit": "7ccec4455b965cd08a4c9e405116614b6567f1c2",
+      "source_checked_on": "2026-12-12"
     }
   ],
   "previous_snapshot": "snapshots/research-index-2026-11-28.json",
@@ -756,5 +886,5 @@
     "open_proofs": 11,
     "open_unknowns": 14
   },
-  "edition_relationship": "The two accounts maintain separately pinned, asymmetric editions. Shared source or duplicate bytes are not independent corroboration; no automatic synchronization is implied."
+  "edition_relationship": "Coverage expansion only. Earlier entries retain their own source check dates; listed commits are snapshots, not live HEAD."
 }

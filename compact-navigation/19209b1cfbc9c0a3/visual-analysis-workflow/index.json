@@ -1,0 +1,61 @@
+{
+  "schema": "repository-navigation-map/1",
+  "repository": "dastardlyrat/visual-analysis-workflow",
+  "repository_url": "https://github.com/dastardlyrat/visual-analysis-workflow",
+  "revision": "80a084dc10425b18033629a750530f1aefe83d1b",
+  "branch": "main",
+  "mode": "REFERENCE_ONLY",
+  "coverage": "Selected public documentation and evidence routes only; no permission to execute or ingest.",
+  "entries": [
+    {
+      "title": "Overview",
+      "path": "README.md",
+      "url": "https://github.com/dastardlyrat/visual-analysis-workflow/blob/80a084dc10425b18033629a750530f1aefe83d1b/README.md",
+      "raw_text_url": "https://raw.githubusercontent.com/dastardlyrat/visual-analysis-workflow/80a084dc10425b18033629a750530f1aefe83d1b/README.md",
+      "source_bytes": 9853,
+      "source_sha256": "7c4dc8bfbf561f39601deb39130a91c3143a7b04439bd03a61c1a690df3df704"
+    },
+    {
+      "title": "Project status",
+      "path": "PROJECT_STATUS.md",
+      "url": "https://github.com/dastardlyrat/visual-analysis-workflow/blob/80a084dc10425b18033629a750530f1aefe83d1b/PROJECT_STATUS.md",
+      "raw_text_url": "https://raw.githubusercontent.com/dastardlyrat/visual-analysis-workflow/80a084dc10425b18033629a750530f1aefe83d1b/PROJECT_STATUS.md",
+      "source_bytes": 2227,
+      "source_sha256": "4067a58e7fff40b9f4c5b8372c71166059efb5b60d69483d13ccb9e75806c8dd"
+    }
+  ],
+  "areas": [
+    {
+      "name": "specifications",
+      "path": "specifications",
+      "browse_url": "https://github.com/dastardlyrat/visual-analysis-workflow/tree/80a084dc10425b18033629a750530f1aefe83d1b/specifications",
+      "entries": [
+        {
+          "title": "Operational specification",
+          "path": "specifications/VISUAL_WORKFLOW.md",
+          "url": "https://github.com/dastardlyrat/visual-analysis-workflow/blob/80a084dc10425b18033629a750530f1aefe83d1b/specifications/VISUAL_WORKFLOW.md",
+          "raw_text_url": "https://raw.githubusercontent.com/dastardlyrat/visual-analysis-workflow/80a084dc10425b18033629a750530f1aefe83d1b/specifications/VISUAL_WORKFLOW.md",
+          "source_bytes": 22775,
+          "source_sha256": "c581a669721c75f6664204e79397e5367891062f00b6b8b22d4281389919e6bb"
+        }
+      ],
+      "areas": []
+    },
+    {
+      "name": "contradiction-reconciliation",
+      "path": "controllers/contradiction-reconciliation",
+      "browse_url": "https://github.com/dastardlyrat/visual-analysis-workflow/tree/80a084dc10425b18033629a750530f1aefe83d1b/controllers/contradiction-reconciliation",
+      "entries": [
+        {
+          "title": "Bounded qualification record",
+          "path": "controllers/contradiction-reconciliation/QUALIFICATION.json",
+          "url": "https://github.com/dastardlyrat/visual-analysis-workflow/blob/80a084dc10425b18033629a750530f1aefe83d1b/controllers/contradiction-reconciliation/QUALIFICATION.json",
+          "raw_text_url": "https://raw.githubusercontent.com/dastardlyrat/visual-analysis-workflow/80a084dc10425b18033629a750530f1aefe83d1b/controllers/contradiction-reconciliation/QUALIFICATION.json",
+          "source_bytes": 2233,
+          "source_sha256": "f94e9651c54ddfcc10fc3c1e868a75710da3e4049b9831649ee3b41d53b0afb4"
+        }
+      ],
+      "areas": []
+    }
+  ]
+}

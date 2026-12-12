@@ -1,0 +1,20 @@
+{
+  "schema": "repository-navigation-map/1",
+  "repository": "dastardlyrat/dastardlyrat",
+  "repository_url": "https://github.com/dastardlyrat/dastardlyrat",
+  "revision": "7ccec4455b965cd08a4c9e405116614b6567f1c2",
+  "branch": "main",
+  "mode": "REFERENCE_ONLY",
+  "coverage": "Selected public documentation and evidence routes only; no permission to execute or ingest.",
+  "entries": [
+    {
+      "title": "GitHub profile source",
+      "path": "README.md",
+      "url": "https://github.com/dastardlyrat/dastardlyrat/blob/7ccec4455b965cd08a4c9e405116614b6567f1c2/README.md",
+      "raw_text_url": "https://raw.githubusercontent.com/dastardlyrat/dastardlyrat/7ccec4455b965cd08a4c9e405116614b6567f1c2/README.md",
+      "source_bytes": 1523,
+      "source_sha256": "1130986d17dfb5c3c9284fd8be30463492659c7415a252d91313617dd175166e"
+    }
+  ],
+  "areas": []
+}
